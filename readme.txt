@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.17.119
+Stable tag: 0.17.120
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -844,6 +844,9 @@ They are answered before your theme loads, from small index files, so a redirect
 12. Every screen right to left in Arabic, and translated into 57 languages.
 
 == Changelog ==
+
+= 0.17.120 =
+* A busy or broken database connection no longer fills the error log: the visit counter logs one line and stops, and skips its write after a fatal error.
 
 = 0.17.119 =
 * The plan comparison lists SEO Guard, e-mail alerts, the one-click duplicate structured data fix, Bing Copilot snippet-only, self-updating AI model lists, the side menu and the MCP feature inventory. On the demo site the Writer and AI screens say the demo line instead of asking to set up AI.
