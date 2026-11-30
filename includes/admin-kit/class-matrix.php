@@ -29,7 +29,9 @@ final class Matrix {
 		'adm-3'     => 'free',
 		'adm-5'     => 'free',
 		'adm-6'     => 'free',
+		// dotorg-omit:begin
 		'adm-7'     => 'personal',
+		// dotorg-omit:end
 		'adm-9'     => 'free',
 		'adm-10'    => 'free',
 		'sh-r1'     => 'personal',
@@ -404,7 +406,9 @@ final class Matrix {
 		'adm-3'     => array( 0, true ),
 		'adm-5'     => array( 0, false ),
 		'adm-6'     => array( 0, false ),
+		// dotorg-omit:begin
 		'adm-7'     => array( 0, true ),
+		// dotorg-omit:end
 		'adm-9'     => array( 0, false ),
 		'adm-10'    => array( 0, false ),
 		'sh-r1'     => array( 1, true ),
@@ -822,7 +826,9 @@ final class Matrix {
 			'adm-3'     => __( 'Built-in help', 'zinn-seo' ),
 			'adm-5'     => __( 'Zinn Digital® hosting promotion', 'zinn-seo' ),
 			'adm-6'     => __( 'Pro licensing through Freemius (latest SDK)', 'zinn-seo' ),
+			// dotorg-omit:begin
 			'adm-7'     => __( 'Free trial of Pro', 'zinn-seo' ),
+			// dotorg-omit:end
 			'adm-9'     => __( 'Credited to Zinn Digital® Ltd', 'zinn-seo' ),
 			'adm-10'    => __( 'Synced to GitHub like our other plugins', 'zinn-seo' ),
 			'sh-r1'     => __( 'Staging and local sites don\'t use up a licence', 'zinn-seo' ),
