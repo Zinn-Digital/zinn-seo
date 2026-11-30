@@ -19,7 +19,7 @@ return array(
 	'description' => static fn() => __( 'Find themes and plugins that print a second title, description, sharing tags or structured data on your pages, and fix the common ones in one click, so search engines read one clear answer.', 'zinn-seo' ),
 	'tier'        => 'free',
 	'area'        => 'cleanup',
-	'features'    => array( 'zs-703' ),
+	'features'    => array( 'zs-703', 'zs-769' ),
 	'settings'    => require __DIR__ . '/settings.php',
 	'files'       => array( 'class-conflicts.php' ),
 	'contexts'    => array( 'front', 'admin', 'rest', 'cron', 'cli' ),

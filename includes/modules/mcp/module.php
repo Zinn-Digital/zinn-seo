@@ -24,7 +24,7 @@ return array(
 	'default'     => false,
 	'tier'        => 'free',
 	'area'        => 'tools',
-	'features'    => array( 'zs-210', 'zs-211', 'zs-213', 'zs-214', 'zs-215' ),
+	'features'    => array( 'zs-210', 'zs-211', 'zs-213', 'zs-214', 'zs-215', 'zs-771' ),
 	'settings'    => require __DIR__ . '/settings.php',
 	'contexts'    => array(),
 	// Its classes stay loadable while it is off: the AI agents tab (switch, approvals, log) is

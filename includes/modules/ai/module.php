@@ -18,7 +18,7 @@ return array(
 	'description' => static fn() => __( 'Let AI write SEO titles, descriptions, image alt text and structured data, and explain any issue in plain words. Use your own OpenAI, Anthropic, Google Gemini or other key, or pay as you go with Zinn® credits. Nothing changes until you accept it.', 'zinn-seo' ),
 	'tier'        => 'free',
 	'area'        => 'ai',
-	'features'    => array( 'zs-190', 'zs-197', 'zs-199', 'zs-200', 'zs-201', 'zs-433', 'zs-543', 'zs-545', 'zs-785' ),
+	'features'    => array( 'zs-190', 'zs-197', 'zs-199', 'zs-200', 'zs-201', 'zs-433', 'zs-543', 'zs-545', 'zs-752', 'zs-754', 'zs-785' ),
 	// Never on a visitor's page: AI runs only where a person asks for it.
 	'contexts'    => array( 'admin', 'rest', 'cli', 'cron' ),
 	'settings'    => array(

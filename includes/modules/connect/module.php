@@ -17,7 +17,7 @@ return array(
 	'description' => static fn() => __( 'Connect this site to a Zinn® account to check rankings, Google\'s index, AI answers and backlinks from here, paying only for what you run. Nothing is sent until you agree.', 'zinn-seo' ),
 	'tier'        => 'free',
 	'area'        => 'credits',
-	'features'    => array( 'zs-180' ),
+	'features'    => array( 'zs-180', 'zs-188', 'zs-330' ),
 	// Never on a visitor's page: the connection is read only where someone can act on it.
 	'contexts'    => array( 'admin', 'rest', 'cli', 'cron' ),
 	'boot'        => static function ( string $context ): void {

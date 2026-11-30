@@ -23,7 +23,7 @@ return array(
 	'area'        => 'appearance',
 	'locked'      => true,
 	'requires'    => array( 'templates' ),
-	'features'    => array( 'zs-027', 'zs-756', 'zs-757' ),
+	'features'    => array( 'zs-027', 'zs-756', 'zs-757', 'zs-780' ),
 	'settings'    => \ZinnDigital\ZinnSEO\Head\Head::settings(),
 	'meta'        => array(
 		// An author archive that moved: its 301 target (zs-756).

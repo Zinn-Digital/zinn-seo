@@ -462,6 +462,13 @@
             "compare": true
         },
         {
+            "id": "zs-780",
+            "area": "AI visibility",
+            "title": "Title and snippet only in Bing Copilot",
+            "min": "free",
+            "compare": true
+        },
+        {
             "id": "zs-060",
             "area": "Crawling and indexing",
             "title": "robots.txt editor with checks",
@@ -1624,6 +1631,20 @@
             "compare": true
         },
         {
+            "id": "zs-330",
+            "area": "Rankings, index and AI checks",
+            "title": "SEO Guard",
+            "min": "free",
+            "compare": true
+        },
+        {
+            "id": "zs-188",
+            "area": "Rankings, index and AI checks",
+            "title": "E-mail alerts that matter",
+            "min": "free",
+            "compare": true
+        },
+        {
             "id": "zs-240",
             "area": "Setup and screens",
             "title": "Guided setup",
@@ -1690,6 +1711,13 @@
             "id": "zs-661",
             "area": "Setup and screens",
             "title": "Resell SEO data under your brand",
+            "min": "free",
+            "compare": true
+        },
+        {
+            "id": "zs-770",
+            "area": "Setup and screens",
+            "title": "Side menu that works on phones",
             "min": "free",
             "compare": true
         },
@@ -2128,6 +2156,20 @@
             "compare": true
         },
         {
+            "id": "zs-752",
+            "area": "AI writing help",
+            "title": "AI model lists that stay current",
+            "min": "free",
+            "compare": true
+        },
+        {
+            "id": "zs-754",
+            "area": "AI writing help",
+            "title": "Your AI choice moves with the models",
+            "min": "free",
+            "compare": true
+        },
+        {
             "id": "zs-248",
             "area": "Agency and teams",
             "title": "White label and client logins",
@@ -2387,6 +2429,13 @@
             "compare": true
         },
         {
+            "id": "zs-769",
+            "area": "Clean-up and control",
+            "title": "Duplicate structured data, fixed in one click",
+            "min": "free",
+            "compare": true
+        },
+        {
             "id": "zs-600",
             "area": "Services from Zinn®",
             "title": "Offers beside what they fix",
@@ -2559,6 +2608,13 @@
             "area": "AI agents (MCP)",
             "title": "Optimise this site, in one run",
             "min": "personal",
+            "compare": true
+        },
+        {
+            "id": "zs-771",
+            "area": "AI agents (MCP)",
+            "title": "Your assistant knows every feature",
+            "min": "free",
             "compare": true
         }
     ]

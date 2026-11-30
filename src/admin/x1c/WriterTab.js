@@ -146,11 +146,15 @@ export default function WriterTab( { data, onPlan } ) {
 				<GuideLink data={ data } id="writer" />
 			</p>
 			{ ! ai.ready && (
-				<Notice status="warning" isDismissible={ false }>
-					{ __(
-						'Set up AI first: add your own AI key, or use Zinn® credits, under AI.',
-						'zinn-seo'
-					) }
+				<Notice
+					status={ ai.off ? 'info' : 'warning' }
+					isDismissible={ false }
+				>
+					{ ai.off ||
+						__(
+							'Set up AI first: add your own AI key, or use Zinn® credits, under AI.',
+							'zinn-seo'
+						) }
 				</Notice>
 			) }
 			<ModelPicker feature="writer" />

@@ -202,6 +202,11 @@ export function PaidBy( { ai } ) {
  * @return {Element} Card content.
  */
 export function SetUp( { ai } ) {
+	// A host that closes AI on purpose (the demo site) says so in its own words: no key or
+	// credit to set up there.
+	if ( ai && ai.off ) {
+		return <p className="zseo-lead">{ ai.off }</p>;
+	}
 	return (
 		<div className="zseo-stack">
 			<p className="zseo-lead">

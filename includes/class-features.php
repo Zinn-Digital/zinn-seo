@@ -53,6 +53,7 @@ final class Features {
 			// Stage X1A: module switches, the accessible admin, no-trace mode.
 			'zs-715'    => array( 'free', 'admin' ),
 			'zs-729'    => array( 'free', 'admin' ),
+			'zs-770'    => array( 'free', 'admin' ),
 			'zs-747'    => array( 'free', 'footprint' ),
 		);
 	}

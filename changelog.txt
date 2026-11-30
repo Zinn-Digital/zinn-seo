@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.119 =
+* The plan comparison lists SEO Guard, e-mail alerts, the one-click duplicate structured data fix, Bing Copilot snippet-only, self-updating AI model lists, the side menu and the MCP feature inventory. On the demo site the Writer and AI screens say the demo line instead of asking to set up AI.
+
 = 0.17.118 =
 * Articles by a writer and Index watch are no longer offered inside the plugin (owner ruling 2026-10-13); existing orders are unchanged.
 
