@@ -38,11 +38,6 @@ final class Copy {
 				$body  = __( 'Choose a guest post or link placement from sites in your niche, with your page and link text filled in for you. We check the link is live and keep watching it.', 'zinn-seo' );
 				$cta   = __( 'See link offers', 'zinn-seo' );
 				break;
-			case 'content':
-				$title = $b ? __( 'Have this article written for you', 'zinn-seo' ) : __( 'Get a better article for this page from a writer', 'zinn-seo' );
-				$body  = __( 'Order an article from a professional writer. Your brief goes with the order, so the writer knows what the page needs to cover.', 'zinn-seo' );
-				$cta   = __( 'See writers', 'zinn-seo' );
-				break;
 			case 'domains':
 				$title = $b ? __( 'Find the right domain name', 'zinn-seo' ) : __( 'Register a domain, or buy an aged one with history', 'zinn-seo' );
 				$body  = __( 'Search and register a new name, or choose an aged domain with its authority, trust and age shown. It appears in your Zinn® account straight away.', 'zinn-seo' );
@@ -87,12 +82,6 @@ final class Copy {
 				$title = $b ? __( 'Have the hack cleaned up by experts', 'zinn-seo' ) : __( 'Get this site cleaned and protected', 'zinn-seo' );
 				$body  = __( 'Our team removes the malware and spam, repairs the site and hardens it. Backups stored away from your server mean you can always go back.', 'zinn-seo' );
 				$cta   = __( 'Get it cleaned', 'zinn-seo' );
-				break;
-			case 'indexing':
-				$title = $b ? __( 'Know the day Google drops one of your pages', 'zinn-seo' ) : __( 'Watch your important pages stay in Google', 'zinn-seo' );
-				$body  = __( 'We check up to 50 of your pages in Google every week and tell you as soon as one drops out, so you can fix it before the traffic goes.', 'zinn-seo' );
-				$note  = __( 'Nobody can force Google to index a page. If a page is thin, duplicated or blocked, fix that first, then ask Google to look again from the Indexing tab.', 'zinn-seo' );
-				$cta   = __( 'Watch my pages', 'zinn-seo' );
 				break;
 			case 'experts':
 				$title = $b ? __( 'Let an SEO expert fix this for you', 'zinn-seo' ) : __( 'Hand this list to our SEO team', 'zinn-seo' );
@@ -162,7 +151,6 @@ final class Copy {
 	public static function product( string $offer, string $product ): string {
 		$names = array(
 			'links:links'          => __( 'Guest posts and link placements', 'zinn-seo' ),
-			'content:articles'     => __( 'Articles by a writer', 'zinn-seo' ),
 			'domains:register'     => __( 'Register a new domain', 'zinn-seo' ),
 			'domains:aged'         => __( 'Aged domains', 'zinn-seo' ),
 			'wayback:hosting'      => __( 'Hosting to restore it on', 'zinn-seo' ),
@@ -176,7 +164,6 @@ final class Copy {
 			'footprint:hosting'    => __( 'Footprint-free hosting', 'zinn-seo' ),
 			'security:cleanup'     => __( 'Malware clean-up and repair', 'zinn-seo' ),
 			'security:backups'     => __( 'Off-site backups', 'zinn-seo' ),
-			'indexing:boost'       => __( 'Index watch for 50 pages', 'zinn-seo' ),
 			'experts:audit'        => __( 'Expert SEO audit and fix plan', 'zinn-seo' ),
 			'experts:monthly'      => __( 'Monthly SEO done for you', 'zinn-seo' ),
 			'experts:migration'    => __( 'Done-for-you move from Yoast, Rank Math or another SEO plugin', 'zinn-seo' ),

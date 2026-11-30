@@ -2401,13 +2401,6 @@
             "compare": true
         },
         {
-            "id": "zs-602",
-            "area": "Services from Zinn®",
-            "title": "Articles by a writer",
-            "min": "free",
-            "compare": true
-        },
-        {
             "id": "zs-603",
             "area": "Services from Zinn®",
             "title": "Domains",
@@ -2467,13 +2460,6 @@
             "id": "zs-611",
             "area": "Services from Zinn®",
             "title": "Hack clean-up and backups",
-            "min": "free",
-            "compare": true
-        },
-        {
-            "id": "zs-612",
-            "area": "Services from Zinn®",
-            "title": "Index watch",
             "min": "free",
             "compare": true
         },

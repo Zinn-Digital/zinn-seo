@@ -251,7 +251,7 @@ export default function ServicesScreen( { data } ) {
 								<CardBody className="zseo-stack">
 									<h2 className="zseo-hero">
 										{ __(
-											'Links, writers, hosting and expert help, ordered from here',
+											'Links, hosting and expert help, ordered from here',
 											'zinn-seo'
 										) }
 									</h2>

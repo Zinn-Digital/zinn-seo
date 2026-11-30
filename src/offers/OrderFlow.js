@@ -73,7 +73,7 @@ export function Placed( { order } ) {
 }
 
 /**
- * Choose a marketplace package (links, articles, citations, monthly SEO).
+ * Choose a marketplace package (links, citations, monthly SEO).
  *
  * @param {Object}   props
  * @param {Object}   props.card    Card.

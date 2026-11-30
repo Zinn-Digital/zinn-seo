@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.118 =
+* Articles by a writer and Index watch are no longer offered inside the plugin (owner ruling 2026-10-13); existing orders are unchanged.
+
 = 0.17.117 =
 * Dependency security update (Renovate).
 
