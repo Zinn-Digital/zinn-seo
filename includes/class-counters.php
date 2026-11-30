@@ -47,6 +47,41 @@ final class Counters {
 	public const ALL_TIME = '1970-01-01';
 
 	/**
+	 * Set once a counter write met a connection another piece of code left mid-result
+	 * ("Commands out of sync"): every later hit in the same request is skipped, so one broken
+	 * connection costs one log line, not one per shutdown counter (DAY-0698).
+	 *
+	 * @var bool
+	 */
+	private static $connection_out_of_sync = false;
+
+	/**
+	 * Is the request dying of a fatal error? Most counters are written from a `shutdown` hook,
+	 * and after a fatal (a timeout, out of memory) the database connection can be anywhere,
+	 * including half way through another plugin's unbuffered result. A counter is best-effort
+	 * telemetry: it never queries a connection in that state (DAY-0698).
+	 *
+	 * @param array<string, mixed>|null $last What `error_get_last()` returned.
+	 * @return bool
+	 */
+	public static function request_died( ?array $last ): bool {
+		if ( null === $last || ! isset( $last['type'] ) ) {
+			return false;
+		}
+
+		return 0 !== ( (int) $last['type'] & ( E_ERROR | E_PARSE | E_CORE_ERROR | E_COMPILE_ERROR ) );
+	}
+
+	/**
+	 * Forget the out-of-sync latch (a new request; tests).
+	 *
+	 * @return void
+	 */
+	public static function reset_connection_state(): void {
+		self::$connection_out_of_sync = false;
+	}
+
+	/**
 	 * The table's full name.
 	 *
 	 * @return string
@@ -128,7 +163,7 @@ final class Counters {
 	 * @return bool Whether a NEW row was created.
 	 */
 	public static function hit( string $kind, string $key, string $sample = '', string $day = self::ALL_TIME ): bool {
-		if ( '' === $key || ! self::ensure_table() ) {
+		if ( '' === $key || self::$connection_out_of_sync || self::request_died( error_get_last() ) || ! self::ensure_table() ) {
 			return false;
 		}
 		global $wpdb;
@@ -147,6 +182,10 @@ final class Counters {
 				self::cut( $sample )
 			)
 		);
+		if ( false === $done && false !== stripos( (string) $wpdb->last_error, 'out of sync' ) ) {
+			self::$connection_out_of_sync = true;
+			return false;
+		}
 		// MySQL reports 1 affected row for an insert and 2 for an update of an existing row.
 		$created = 1 === (int) $done;
 		if ( $created ) {
