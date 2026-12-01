@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.121 =
+* The admin screens' plans table drops the trial row in the WordPress.org build.
+
 = 0.17.120 =
 * A busy or broken database connection no longer fills the error log: the visit counter logs one line and stops, and skips its write after a fatal error.
 
