@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.122 =
+* Translations: interface translations refreshed (brand names kept as written).
+
 = 0.17.121 =
 * The admin screens' plans table drops the trial row in the WordPress.org build.
 
