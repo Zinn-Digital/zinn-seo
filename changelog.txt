@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.124 =
+* The plugin screens can link upgrades to the product's own pricing page when no licensing service is loaded.
+
 = 0.17.123 =
 * Dependency security update (Renovate).
 
