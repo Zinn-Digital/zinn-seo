@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.17.124
+Stable tag: 0.17.125
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -845,6 +845,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.125 =
+* Translations: the translation template now lists every interface string at its current place.
+
 = 0.17.124 =
 * The plugin screens can link upgrades to the product's own pricing page when no licensing service is loaded.
 
@@ -870,9 +873,6 @@ They are answered before your theme loads, from small index files, so a redirect
 * Dependency security update (Renovate).
 
 = 0.17.116 =
-* Dependency security update (Renovate).
-
-= 0.17.115 =
 * Dependency security update (Renovate).
 
 The full history of every release is in changelog.txt, in the plugin's folder.
