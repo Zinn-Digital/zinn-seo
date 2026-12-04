@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.17.126
+Stable tag: 0.17.127
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -845,6 +845,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.127 =
+* Build tooling: cross-spawn 7.1.2 (security advisories GHSA-m6qr-m48x-3xhh and GHSA-ghv9-86vm-4v8m).
+
 = 0.17.126 =
 * Dependency security update (Renovate).
 
@@ -871,8 +874,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.118 =
 * Articles by a writer and Index watch are no longer offered inside the plugin (owner ruling 2026-10-13); existing orders are unchanged.
-
-= 0.17.117 =
-* Dependency security update (Renovate).
 
 The full history of every release is in changelog.txt, in the plugin's folder.

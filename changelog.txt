@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.127 =
+* Build tooling: cross-spawn 7.1.2 (security advisories GHSA-m6qr-m48x-3xhh and GHSA-ghv9-86vm-4v8m).
+
 = 0.17.126 =
 * Dependency security update (Renovate).
 
