@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.126 =
+* Dependency security update (Renovate).
+
 = 0.17.125 =
 * Translations: the translation template now lists every interface string at its current place.
 
