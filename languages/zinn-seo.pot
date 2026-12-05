@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Zinn® SEO 0.17.132\n"
+"Project-Id-Version: Zinn® SEO 0.17.133\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zinn-seo\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17275,7 +17275,7 @@ msgid "Hand this list to our SEO team"
 msgstr ""
 
 #: includes/modules/offers/class-copy.php:88
-msgid "An expert audit with a fix plan in priority order, monthly SEO done for you, or a done-for-you move from another SEO plugin, from the team led by Neil Lock, who has ranked thousands of sites over 35 years."
+msgid "An expert audit with a fix plan in priority order, monthly SEO done for you, or a done-for-you move from another SEO plugin, from the team led by Neil Lock, who has ranked thousands of sites over 27 years."
 msgstr ""
 
 #: includes/modules/offers/class-copy.php:89

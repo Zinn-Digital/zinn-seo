@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.133 =
+* Copy: the expert services offer and the plugin description say Neil Lock has over 27 years in SEO, the correct figure at the time of writing, in every language.
+
 = 0.17.132 =
 * New: keyword research can add related searches, its own add-on at the same price as in your Zinn® dashboard, shown on the tick box.
 
