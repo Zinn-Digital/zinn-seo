@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.17.133
+Stable tag: 0.17.134
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -841,9 +841,12 @@ They are answered before your theme loads, from small index files, so a redirect
 9. Rankings, Google index and AI answers: pay only for the checks you run.
 10. AI agents (MCP): connect Claude or ChatGPT, choose what happens to their changes, approve them.
 11. Guided setup: the plugin sets itself up for your kind of site, step by step.
-12. Every screen right to left in Arabic, and translated into 57 languages.
+12. Every screen right to left in Arabic, and translated into 58 languages.
 
 == Changelog ==
+
+= 0.17.134 =
+* The readme states 58 bundled languages (pt_PT, ANS-259; W012).
 
 = 0.17.133 =
 * Copy: the expert services offer and the plugin description say Neil Lock has over 27 years in SEO, the correct figure at the time of writing, in every language.
@@ -871,8 +874,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.125 =
 * Translations: the translation template now lists every interface string at its current place.
-
-= 0.17.124 =
-* The plugin screens can link upgrades to the product's own pricing page when no licensing service is loaded.
 
 The full history of every release is in changelog.txt, in the plugin's folder.

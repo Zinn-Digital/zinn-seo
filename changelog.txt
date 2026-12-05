@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.134 =
+* The readme states 58 bundled languages (pt_PT, ANS-259; W012).
+
 = 0.17.133 =
 * Copy: the expert services offer and the plugin description say Neil Lock has over 27 years in SEO, the correct figure at the time of writing, in every language.
 
