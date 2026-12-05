@@ -4,6 +4,12 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.131 =
+* The Zinn® Pro Membership and Zinn® Ads cards link the European Portuguese (pt-PT) page for pt-PT admins (ANS-259).
+
+= 0.17.130 =
+* European Portuguese (pt_PT) translation (ANS-259).
+
 = 0.17.129 =
 * Copy: the expert services offer and the plugin description now say Neil Lock has over 35 years in SEO, the correct figure, in every language.
 

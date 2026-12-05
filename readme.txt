@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.17.129
+Stable tag: 0.17.131
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -845,6 +845,12 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.131 =
+* The Zinn® Pro Membership and Zinn® Ads cards link the European Portuguese (pt-PT) page for pt-PT admins (ANS-259).
+
+= 0.17.130 =
+* European Portuguese (pt_PT) translation (ANS-259).
+
 = 0.17.129 =
 * Copy: the expert services offer and the plugin description now say Neil Lock has over 35 years in SEO, the correct figure, in every language.
 
@@ -868,11 +874,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.122 =
 * Translations: interface translations refreshed (brand names kept as written).
-
-= 0.17.121 =
-* The admin screens' plans table drops the trial row in the WordPress.org build.
-
-= 0.17.120 =
-* A busy or broken database connection no longer fills the error log: the visit counter logs one line and stops, and skips its write after a fatal error.
 
 The full history of every release is in changelog.txt, in the plugin's folder.

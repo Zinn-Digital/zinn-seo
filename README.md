@@ -23,7 +23,7 @@ Everything in Zinn® SEO keeps working without it.
 
 | | |
 |---|---|
-| Version | `0.17.129` |
+| Version | `0.17.131` |
 | Requires WordPress | 6.4 or later |
 | Tested up to | WordPress **7.1** |
 | Requires PHP | 7.4 or later |
@@ -57,7 +57,7 @@ All of them are free to download from https://zinndigital.com/wordpress-plugins.
 
 ## Languages
 
-This plugin ships **complete translations for 57 languages** — every label, notice, error and setting it adds to your admin, not a subset. The catalogues are bundled, so they work as soon as you set your site language; there is no separate language pack to install.
+This plugin ships **complete translations for 58 languages** — every label, notice, error and setting it adds to your admin, not a subset. The catalogues are bundled, so they work as soon as you set your site language; there is no separate language pack to install.
 
 5 of them are right-to-left (ar, fa_IR, he_IL, ps, ur) and every screen this plugin adds was rendered in a real WordPress install in each of those languages and checked.
 
