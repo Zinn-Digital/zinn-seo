@@ -85,7 +85,7 @@ final class Copy {
 				break;
 			case 'experts':
 				$title = $b ? __( 'Let an SEO expert fix this for you', 'zinn-seo' ) : __( 'Hand this list to our SEO team', 'zinn-seo' );
-				$body  = __( 'An expert audit with a fix plan in priority order, monthly SEO done for you, or a done-for-you move from another SEO plugin, from the team led by Neil Lock, who has ranked thousands of sites over 25 years.', 'zinn-seo' );
+				$body  = __( 'An expert audit with a fix plan in priority order, monthly SEO done for you, or a done-for-you move from another SEO plugin, from the team led by Neil Lock, who has ranked thousands of sites over 35 years.', 'zinn-seo' );
 				$cta   = __( 'See expert help', 'zinn-seo' );
 				break;
 			case 'referral':

@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.17.128
+Stable tag: 0.17.129
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,7 +15,7 @@ Search engine and AI visibility optimisation for WordPress, built for speed: not
 
 == Description ==
 
-Zinn® SEO is search and AI visibility for WordPress, built by Neil Lock (25+ years in SEO) for sites from one page to a million posts.
+Zinn® SEO is search and AI visibility for WordPress, built by Neil Lock (35+ years in SEO) for sites from one page to a million posts.
 
 Your pages stay as fast as they were: no front-end script or stylesheet (a few hundred bytes of style where you use a block), and no comment or generator tag in your source.
 
@@ -845,6 +845,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.129 =
+* Copy: the expert services offer and the plugin description now say Neil Lock has over 35 years in SEO, the correct figure, in every language.
+
 = 0.17.128 =
 * Support is free on every plan, free and Pro: premium, emergency-speed, 24/7 support in 58 languages, included free. The plan table and the Plans and Get help screens now say so to every user.
 
@@ -871,8 +874,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.120 =
 * A busy or broken database connection no longer fills the error log: the visit counter logs one line and stops, and skips its write after a fatal error.
-
-= 0.17.119 =
-* The plan comparison lists SEO Guard, e-mail alerts, the one-click duplicate structured data fix, Bing Copilot snippet-only, self-updating AI model lists, the side menu and the MCP feature inventory. On the demo site the Writer and AI screens say the demo line instead of asking to set up AI.
 
 The full history of every release is in changelog.txt, in the plugin's folder.

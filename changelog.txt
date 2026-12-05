@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.129 =
+* Copy: the expert services offer and the plugin description now say Neil Lock has over 35 years in SEO, the correct figure, in every language.
+
 = 0.17.128 =
 * Support is free on every plan, free and Pro: premium, emergency-speed, 24/7 support in 58 languages, included free. The plan table and the Plans and Get help screens now say so to every user.
 
