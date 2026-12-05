@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Zinn® SEO 0.17.134\n"
+"Project-Id-Version: Zinn® SEO 0.17.135\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zinn-seo\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-05T07:12:24+00:00\n"
+"POT-Creation-Date: 2026-12-05T15:11:58+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: zinn-seo\n"
@@ -39893,7 +39893,7 @@ msgid "Looking…"
 msgstr ""
 
 #: src/tools/KeywordFinder.js:287
-#: src/tools/tabs/KeywordsTab.js:352
+#: src/tools/tabs/KeywordsTab.js:355
 msgid "Find phrases"
 msgstr ""
 
@@ -39902,7 +39902,7 @@ msgid "Only someone allowed to spend the site’s credit can run research."
 msgstr ""
 
 #: src/tools/KeywordFinder.js:324
-#: src/tools/tabs/KeywordsTab.js:416
+#: src/tools/tabs/KeywordsTab.js:419
 msgid "Nothing came back for that. Try a broader topic."
 msgstr ""
 
@@ -40802,29 +40802,29 @@ msgstr ""
 msgid "Add related searches (+%s)"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:337
+#: src/tools/tabs/KeywordsTab.js:340
 msgid "Add related searches"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:339
+#: src/tools/tabs/KeywordsTab.js:342
 msgid "Also lists the searches shown as related to your phrase (or to your most searched one), two steps out. Paid from your Zinn® credit, and only when the results come back."
 msgstr ""
 
 #. translators: %s: a phrase or an address.
-#: src/tools/tabs/KeywordsTab.js:367
+#: src/tools/tabs/KeywordsTab.js:370
 #, js-format
 msgid "Phrases around “%s”"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:370
+#: src/tools/tabs/KeywordsTab.js:373
 msgid "Phrases found"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:386
+#: src/tools/tabs/KeywordsTab.js:389
 msgid "Earlier lists"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:420
+#: src/tools/tabs/KeywordsTab.js:423
 msgid "No list yet. Type a topic above and your first list appears here."
 msgstr ""
 

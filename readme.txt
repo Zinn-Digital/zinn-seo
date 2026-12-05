@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.17.134
+Stable tag: 0.17.135
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -845,6 +845,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.135 =
+* regenerated translation catalogue (main red: wp-pot-check / wp-catalogue-check)
+
 = 0.17.134 =
 * The readme states 58 bundled languages (pt_PT, ANS-259; W012).
 
@@ -871,8 +874,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.126 =
 * Dependency security update (Renovate).
-
-= 0.17.125 =
-* Translations: the translation template now lists every interface string at its current place.
 
 The full history of every release is in changelog.txt, in the plugin's folder.
