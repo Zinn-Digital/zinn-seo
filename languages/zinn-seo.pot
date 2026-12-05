@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Zinn® SEO 0.17.131\n"
+"Project-Id-Version: Zinn® SEO 0.17.132\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zinn-seo\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-04T02:52:47+00:00\n"
+"POT-Creation-Date: 2026-12-05T07:12:24+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: zinn-seo\n"
@@ -4025,7 +4025,7 @@ msgstr ""
 #: src/tools/CreditsScreen.js:378
 #: src/tools/KeywordFinder.js:308
 #: src/tools/tabs/IndexTab.js:225
-#: src/tools/tool.js:254
+#: src/tools/tool.js:260
 msgid "Cancel"
 msgstr ""
 
@@ -19699,36 +19699,36 @@ msgstr ""
 msgid "Waiting for Zinn® to answer a batch of pages."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:523
-#: includes/modules/tools/class-tools.php:645
-#: includes/modules/tools/class-tools.php:706
+#: includes/modules/tools/class-tools.php:532
+#: includes/modules/tools/class-tools.php:654
+#: includes/modules/tools/class-tools.php:719
 #: includes/pro__premium_only/modules/tools-pro/class-tools-pro-rest.php:183
 msgid "There is no check with that name."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:534
+#: includes/modules/tools/class-tools.php:543
 msgid "This check is part of a monthly plan in your Zinn® account, and that plan is not active there. Nothing was charged."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:563
+#: includes/modules/tools/class-tools.php:572
 msgid "There was nothing to save."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:580
+#: includes/modules/tools/class-tools.php:589
 msgid "That check does not run on a schedule."
 msgstr ""
 
 #. translators: %s: a number.
-#: includes/modules/tools/class-tools.php:611
+#: includes/modules/tools/class-tools.php:620
 #, php-format
 msgid "That is more than %s lines. Split the list, or track the phrases that matter most."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:623
+#: includes/modules/tools/class-tools.php:632
 msgid "That check has no list."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:732
+#: includes/modules/tools/class-tools.php:745
 msgid "That result could not be found."
 msgstr ""
 
@@ -22573,7 +22573,7 @@ msgstr ""
 #: src/indexing/IndexingScreen.js:469
 #: src/tools/tabs/GapTab.js:159
 #: src/tools/tabs/GapTab.js:324
-#: src/tools/tabs/KeywordsTab.js:97
+#: src/tools/tabs/KeywordsTab.js:108
 #: src/tools/tabs/LinksTab.js:377
 #: src/tools/tabs/MentionsTab.js:290
 #: src/tools/tabs/RankTab.js:472
@@ -25905,7 +25905,7 @@ msgstr ""
 
 #: src/admin/p5/SiteSearchTab.js:106
 #: src/tools/tabs/GapTab.js:273
-#: src/tools/tabs/KeywordsTab.js:70
+#: src/tools/tabs/KeywordsTab.js:71
 #: src/tools/tabs/MentionsTab.js:268
 #: src/tools/tabs/RankTab.js:321
 #: src/tools/tabs/RankTab.js:450
@@ -38361,7 +38361,7 @@ msgid "No test yet."
 msgstr ""
 
 #: src/toolbox/shared.js:181
-#: src/tools/tool.js:217
+#: src/tools/tool.js:223
 msgid "Only someone allowed to spend the site’s credit can run this."
 msgstr ""
 
@@ -38372,14 +38372,14 @@ msgstr ""
 #. translators: %s: an amount of money.
 #: src/toolbox/shared.js:206
 #: src/tools/KeywordFinder.js:294
-#: src/tools/tool.js:240
+#: src/tools/tool.js:246
 #, js-format
 msgid "This uses %s of your credit. Run it?"
 msgstr ""
 
 #: src/toolbox/shared.js:214
 #: src/tools/KeywordFinder.js:302
-#: src/tools/tool.js:248
+#: src/tools/tool.js:254
 msgid "Yes, run it"
 msgstr ""
 
@@ -39016,7 +39016,7 @@ msgstr ""
 
 #: src/toolbox/tabs/X1bTabs.js:202
 #: src/tools/tabs/GapTab.js:280
-#: src/tools/tabs/KeywordsTab.js:75
+#: src/tools/tabs/KeywordsTab.js:86
 msgid "Searches a month"
 msgstr ""
 
@@ -39875,12 +39875,12 @@ msgstr ""
 
 #: src/tools/KeywordFinder.js:229
 #: src/tools/tabs/GapTab.js:90
-#: src/tools/tabs/KeywordsTab.js:269
+#: src/tools/tabs/KeywordsTab.js:286
 msgid "Searches in"
 msgstr ""
 
 #: src/tools/KeywordFinder.js:242
-#: src/tools/tabs/KeywordsTab.js:283
+#: src/tools/tabs/KeywordsTab.js:300
 msgid "Language code"
 msgstr ""
 
@@ -39893,7 +39893,7 @@ msgid "Looking…"
 msgstr ""
 
 #: src/tools/KeywordFinder.js:287
-#: src/tools/tabs/KeywordsTab.js:316
+#: src/tools/tabs/KeywordsTab.js:352
 msgid "Find phrases"
 msgstr ""
 
@@ -39902,7 +39902,7 @@ msgid "Only someone allowed to spend the site’s credit can run research."
 msgstr ""
 
 #: src/tools/KeywordFinder.js:324
-#: src/tools/tabs/KeywordsTab.js:380
+#: src/tools/tabs/KeywordsTab.js:416
 msgid "Nothing came back for that. Try a broader topic."
 msgstr ""
 
@@ -39913,7 +39913,7 @@ msgid "%1$s searches a month · difficulty %2$s"
 msgstr ""
 
 #: src/tools/KeywordFinder.js:372
-#: src/tools/tabs/KeywordsTab.js:105
+#: src/tools/tabs/KeywordsTab.js:116
 msgid "Use as focus phrase"
 msgstr ""
 
@@ -39924,7 +39924,7 @@ msgid "Keep for %s"
 msgstr ""
 
 #: src/tools/KeywordFinder.js:400
-#: src/tools/tabs/KeywordsTab.js:118
+#: src/tools/tabs/KeywordsTab.js:129
 msgid "Track its ranking"
 msgstr ""
 
@@ -40721,92 +40721,110 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: a difficulty out of 100.
-#: src/tools/tabs/KeywordsTab.js:43
+#: src/tools/tabs/KeywordsTab.js:44
 #, js-format
 msgid "Within reach (%s)"
 msgstr ""
 
 #. translators: %s: a difficulty out of 100.
-#: src/tools/tabs/KeywordsTab.js:52
+#: src/tools/tabs/KeywordsTab.js:53
 #, js-format
 msgid "Takes work (%s)"
 msgstr ""
 
 #. translators: %s: a difficulty out of 100.
-#: src/tools/tabs/KeywordsTab.js:58
+#: src/tools/tabs/KeywordsTab.js:59
 #, js-format
 msgid "Very hard (%s)"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:64
+#: src/tools/tabs/KeywordsTab.js:65
 msgid "Phrases worth writing for"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:81
+#: src/tools/tabs/KeywordsTab.js:78
+msgid "Related search"
+msgstr ""
+
+#: src/tools/tabs/KeywordsTab.js:92
 msgid "Getting on page one"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:86
+#: src/tools/tabs/KeywordsTab.js:97
 msgid "Advertisers pay per click"
 msgstr ""
 
 #. translators: %s: a country name.
-#: src/tools/tabs/KeywordsTab.js:153
+#: src/tools/tabs/KeywordsTab.js:164
 #, js-format
 msgid "These numbers are for searches in the United States: %s is not a market we can measure yet."
 msgstr ""
 
 #. translators: 1: a country, 2: a language code.
-#: src/tools/tabs/KeywordsTab.js:166
+#: src/tools/tabs/KeywordsTab.js:177
 #, js-format
 msgid "Searches in %1$s, in %2$s."
 msgstr ""
 
 #. translators: %s: a search phrase.
-#: src/tools/tabs/KeywordsTab.js:223
+#: src/tools/tabs/KeywordsTab.js:240
 #, js-format
 msgid "“%s” is now tracked. See it under Rankings."
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:239
+#: src/tools/tabs/KeywordsTab.js:256
 msgid "Find the phrases worth writing for"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:247
+#: src/tools/tabs/KeywordsTab.js:264
 msgid "Type a topic and see what people actually search, how many of them, and how hard it is to reach page one — so you write the page that can win, not the one that cannot."
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:256
+#: src/tools/tabs/KeywordsTab.js:273
 msgid "A topic or phrase"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:257
+#: src/tools/tabs/KeywordsTab.js:274
 msgid "Leave empty for the phrases your whole site is already relevant for."
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:284
+#: src/tools/tabs/KeywordsTab.js:301
 msgid "Two letters, e.g. de for German."
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:303
+#: src/tools/tabs/KeywordsTab.js:320
 msgid "Numbers are for searches in the United States, in English. Pro researches each country and language you sell in — and brings research into the editor."
 msgstr ""
 
+#. translators: %s: an amount of money.
+#: src/tools/tabs/KeywordsTab.js:334
+#, js-format
+msgid "Add related searches (+%s)"
+msgstr ""
+
+#: src/tools/tabs/KeywordsTab.js:337
+msgid "Add related searches"
+msgstr ""
+
+#: src/tools/tabs/KeywordsTab.js:339
+msgid "Also lists the searches shown as related to your phrase (or to your most searched one), two steps out. Paid from your Zinn® credit, and only when the results come back."
+msgstr ""
+
 #. translators: %s: a phrase or an address.
-#: src/tools/tabs/KeywordsTab.js:331
+#: src/tools/tabs/KeywordsTab.js:367
 #, js-format
 msgid "Phrases around “%s”"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:334
+#: src/tools/tabs/KeywordsTab.js:370
 msgid "Phrases found"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:350
+#: src/tools/tabs/KeywordsTab.js:386
 msgid "Earlier lists"
 msgstr ""
 
-#: src/tools/tabs/KeywordsTab.js:384
+#: src/tools/tabs/KeywordsTab.js:420
 msgid "No list yet. Type a topic above and your first list appears here."
 msgstr ""
 
@@ -41240,46 +41258,46 @@ msgstr ""
 msgid "Add %s to your Zinn® account"
 msgstr ""
 
-#: src/tools/tool.js:189
+#: src/tools/tool.js:195
 msgid "Started. The result appears here in a moment — you can leave this page."
 msgstr ""
 
-#: src/tools/tool.js:293
+#: src/tools/tool.js:299
 msgid "every week"
 msgstr ""
 
-#: src/tools/tool.js:295
+#: src/tools/tool.js:301
 msgid "every day"
 msgstr ""
 
-#: src/tools/tool.js:297
+#: src/tools/tool.js:303
 msgid "every two weeks"
 msgstr ""
 
-#: src/tools/tool.js:299
+#: src/tools/tool.js:305
 msgid "every month"
 msgstr ""
 
-#: src/tools/tool.js:301
+#: src/tools/tool.js:307
 msgid "paused"
 msgstr ""
 
-#: src/tools/tool.js:307
+#: src/tools/tool.js:313
 msgid "Included in your Zinn® plan."
 msgstr ""
 
 #. translators: 1: how often, e.g. "every week", 2: an amount of money.
-#: src/tools/tool.js:314
+#: src/tools/tool.js:320
 #, js-format
 msgid "Runs %1$s; each run costs %2$s at today’s list. You are told before the credit runs low, and a run that cannot be paid for waits — it is never lost."
 msgstr ""
 
 #. translators: %s: an amount of money.
-#: src/tools/tool.js:372
+#: src/tools/tool.js:378
 #, js-format
 msgid "cost %s"
 msgstr ""
 
-#: src/tools/tool.js:380
+#: src/tools/tool.js:386
 msgid "Nothing was charged for a check that gave no answer."
 msgstr ""

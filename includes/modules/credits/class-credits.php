@@ -181,6 +181,8 @@ final class Credits {
 				'needed_micros' => (int) ( $account['holds']['needed_micros'] ?? 0 ),
 			),
 			'prices'         => $prices,
+			// P5-058 / A101: the related-searches add-on, at the dashboard's price (null: not known).
+			'related_price'  => isset( $account['related_keywords_price_micros'] ) ? (int) $account['related_keywords_price_micros'] : null,
 			'site'           => array(
 				'domain'           => sanitize_text_field( (string) ( $site['domain'] ?? '' ) ),
 				'funding'          => 'credits' === ( $site['funding'] ?? '' ) ? 'credits' : 'plan',

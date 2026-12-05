@@ -120,6 +120,7 @@ final class Tools_Rest {
 						array(
 							'seed'     => (string) $r['seed'],
 							'page_url' => (string) $r['page_url'],
+							'related'  => (bool) $r['related'],
 						)
 					)
 				),
@@ -134,6 +135,11 @@ final class Tools_Rest {
 						'type'      => 'string',
 						'default'   => '',
 						'maxLength' => 2000,
+					),
+					// P5-058: keyword research's related-searches add-on (its own price).
+					'related'  => array(
+						'type'    => 'boolean',
+						'default' => false,
 					),
 				),
 			)

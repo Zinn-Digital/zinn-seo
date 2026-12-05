@@ -8,6 +8,7 @@ import {
 	Button,
 	Card,
 	CardBody,
+	CheckboxControl,
 	Notice,
 	SelectControl,
 	TextControl,
@@ -16,7 +17,7 @@ import {
 import { seoFetch } from '../../admin/api';
 import GuideLink from '../../admin/p7/GuideLink';
 import { Refusal, Table, useAction } from '../parts';
-import { count, day, price } from '../pure';
+import { count, day, money, price } from '../pure';
 import { Empty, RunBar, RunLine, useResults } from '../tool';
 import { countryName, marketOptions } from '../markets';
 
@@ -68,7 +69,17 @@ export function IdeasTable( { ideas, onTrack, onUse, busy } ) {
 				{
 					id: 'phrase',
 					label: __( 'Phrase', 'zinn-seo' ),
-					render: ( r ) => <strong>{ r.keyword }</strong>,
+					render: ( r ) => (
+						<>
+							<strong>{ r.keyword }</strong>
+							{ 'related' === r.source && (
+								<span className="zseo-muted zseo-small">
+									{ ' ' }
+									{ __( 'Related search', 'zinn-seo' ) }
+								</span>
+							) }
+						</>
+					),
 				},
 				{
 					id: 'volume',
@@ -188,6 +199,9 @@ export default function KeywordsTab( { data, ctx } ) {
 	const [ country, setCountry ] = useState( ctx.market.country );
 	const [ language, setLanguage ] = useState( ctx.market.language );
 	const [ shown, setShown ] = useState( '' );
+	// P5-058 / A101: the related-searches add-on, at the price the dashboard shows.
+	const [ related, setRelated ] = useState( false );
+	const relatedPrice = state.related_price;
 	const done = results.audits.filter( ( a ) => 'running' !== a.status );
 	const run = done.find( ( a ) => a.id === shown ) || results.latest;
 	const summary = ( run && run.summary ) || {};
@@ -195,7 +209,10 @@ export default function KeywordsTab( { data, ctx } ) {
 	const tracked = new Set(
 		( ctx.target.keywords || [] ).map( ( k ) => k.phrase.toLowerCase() )
 	);
-	const body = pro ? { tool: 'keywords', seed, country, language } : { seed };
+	const body = {
+		...( pro ? { tool: 'keywords', seed, country, language } : { seed } ),
+		...( related ? { related: true } : {} ),
+	};
 	const onTrack = ! ctx.canSpend
 		? null
 		: ( row ) => {
@@ -306,11 +323,33 @@ export default function KeywordsTab( { data, ctx } ) {
 							) }
 						</p>
 					) }
+					<CheckboxControl
+						__nextHasNoMarginBottom
+						checked={ related }
+						onChange={ setRelated }
+						label={
+							relatedPrice
+								? sprintf(
+										/* translators: %s: an amount of money. */
+										__(
+											'Add related searches (+%s)',
+											'zinn-seo'
+										),
+										money( relatedPrice )
+									)
+								: __( 'Add related searches', 'zinn-seo' )
+						}
+						help={ __(
+							'Also lists the searches shown as related to your phrase (or to your most searched one), two steps out. Paid from your Zinn® credit, and only when the results come back.',
+							'zinn-seo'
+						) }
+					/>
 					<RunBar
 						tool="keywords"
 						state={ state }
 						units={ 1 }
 						ctx={ ctx }
+						extra={ related && relatedPrice ? relatedPrice : 0 }
 						path={ pro ? '/tools/research' : undefined }
 						body={ body }
 						label={ __( 'Find phrases', 'zinn-seo' ) }

@@ -408,7 +408,12 @@ final class Tools {
 			'target'    => self::target_view( $target ),
 			'plan'      => $plan,
 			'account'   => is_wp_error( $account ) ? null : $account,
-			'tools'     => self::states( $target, $plan, is_array( $account ) ? (array) ( $account['prices'] ?? array() ) : array() ),
+			'tools'     => self::states(
+				$target,
+				$plan,
+				is_array( $account ) ? (array) ( $account['prices'] ?? array() ) : array(),
+				is_array( $account ) && isset( $account['related_price'] ) ? (int) $account['related_price'] : null
+			),
 		);
 	}
 
@@ -419,9 +424,10 @@ final class Tools {
 	 * @param array<string, mixed> $target The target.
 	 * @param array<string, mixed> $plan   The plan.
 	 * @param array<string, int>   $prices unit => micros.
+	 * @param int|null             $related_price The related-searches add-on's price, micros (null: not known).
 	 * @return array<string, array<string, mixed>>
 	 */
-	public static function states( array $target, array $plan, array $prices ): array {
+	public static function states( array $target, array $plan, array $prices, ?int $related_price = null ): array {
 		$kinds = (array) ( $target['kinds'] ?? array() );
 		$holds = (array) ( $target['credit_holds'] ?? array() );
 		$out   = array();
@@ -441,6 +447,9 @@ final class Tools {
 				'run_cost'   => $in_plan ? 0 : Credits::cost( $prices, (string) $def['unit'], $units ),
 			);
 		}
+		// P5-058 / A101: keyword research's "Add related searches" tick is its own add-on, paid
+		// from credit even when the plan holds keyword research, at the price the dashboard shows.
+		$out['keywords']['related_price'] = $related_price;
 		// The index checker is not a product on the watch-list row: it is paid per page, always.
 		$out['index'] = array(
 			'kind'       => 'index',
@@ -635,7 +644,7 @@ final class Tools {
 	 * Run a check now.
 	 *
 	 * @param string               $tool Tool id.
-	 * @param array<string, mixed> $args `seed` and `page_url` (keyword research); `location` and
+	 * @param array<string, mixed> $args `seed`, `page_url` and `related` (keyword research); `location` and
 	 *                                   `language` (research); `competitor` (the gap report).
 	 * @return array<string, mixed>|\WP_Error `{started: true, kind}`.
 	 */
@@ -658,6 +667,10 @@ final class Tools {
 				}
 				if ( '' !== $page ) {
 					$body['page_url'] = $page;
+				}
+				// P5-058: the related-searches add-on, sent only when ticked (its own price).
+				if ( ! empty( $args['related'] ) ) {
+					$body['related'] = true;
 				}
 			}
 			// The market the question is asked in (Pro: research per country and language).

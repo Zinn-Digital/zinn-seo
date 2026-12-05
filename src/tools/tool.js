@@ -147,6 +147,7 @@ export function NeedsPlan( { kind, buyUrl, text } ) {
  * @param {string}   props.label    The button's words.
  * @param {Object}   props.body     Extra request fields.
  * @param {string}   props.path     Another route to post to.
+ * @param {number}   props.extra    An add-on ticked on this run (micros), paid on top.
  * @param {boolean}  props.disabled Nothing to run yet.
  * @param {string}   props.why      Why it is disabled.
  * @param {boolean}  props.running  A run is out.
@@ -161,6 +162,7 @@ export function RunBar( {
 	label,
 	body,
 	path,
+	extra,
 	disabled,
 	why,
 	running,
@@ -174,6 +176,10 @@ export function RunBar( {
 		cost = 0;
 	} else if ( state.unit_price !== null && state.unit_price !== undefined ) {
 		cost = state.unit_price * units;
+	}
+	// P5-058: an add-on ticked on this run (related searches) is paid on top, even in the plan.
+	if ( extra && null !== cost ) {
+		cost += extra;
 	}
 	const balance = ctx.account ? ctx.account.balance_micros : null;
 	const go = () => {
@@ -264,7 +270,7 @@ export function RunBar( {
 									: cost
 							}
 							balance={ 0 === units ? null : balance }
-							inPlan={ state.in_plan }
+							inPlan={ state.in_plan && ! extra }
 							each={ unitEach( state.unit ) }
 							unit={ state.unit_price }
 						/>
