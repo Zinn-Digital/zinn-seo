@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Zinn® SEO 0.17.135\n"
+"Project-Id-Version: Zinn® SEO 0.17.136\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zinn-seo\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-05T15:11:58+00:00\n"
+"POT-Creation-Date: 2026-12-05T23:45:05+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: zinn-seo\n"
@@ -84,7 +84,7 @@ msgstr ""
 #: src/admin/BulkScreen.js:342
 #: src/admin/BulkScreen.js:439
 #: src/blocks/Field.js:165
-#: src/tools/tabs/RankTab.js:460
+#: src/tools/tabs/RankTab.js:478
 msgid "Default"
 msgstr ""
 
@@ -19699,36 +19699,56 @@ msgstr ""
 msgid "Waiting for Zinn® to answer a batch of pages."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:532
-#: includes/modules/tools/class-tools.php:654
-#: includes/modules/tools/class-tools.php:719
+#: includes/modules/tools/class-pro-rank.php:146
+msgid "A trial does not include weekly rank checks: they start when the plan is paid. Until then each check is paid from credit."
+msgstr ""
+
+#: includes/modules/tools/class-pro-rank.php:150
+msgid "This licence belongs to another site, so this site has no included rank checks. Each check is paid from credit."
+msgstr ""
+
+#: includes/modules/tools/class-pro-rank.php:153
+msgid "The Pro licence has ended, so the included weekly rank checks have stopped. Renew it to get them back; until then each check is paid from credit."
+msgstr ""
+
+#: includes/modules/tools/class-pro-rank.php:157
+msgid "Zinn® could not check the licence just now and will try again within a day. Rank checks keep working; any not covered are paid from credit."
+msgstr ""
+
+#: includes/modules/tools/class-pro-rank.php:159
+msgid "Zinn® could not confirm a Pro licence for this site, so it has no included rank checks. Each check is paid from credit."
+msgstr ""
+
+#: includes/modules/tools/class-tools.php:534
+#: includes/modules/tools/class-tools.php:656
+#: includes/modules/tools/class-tools.php:721
 #: includes/pro__premium_only/modules/tools-pro/class-tools-pro-rest.php:183
 msgid "There is no check with that name."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:543
+#: includes/modules/tools/class-tools.php:545
 msgid "This check is part of a monthly plan in your Zinn® account, and that plan is not active there. Nothing was charged."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:572
+#: includes/modules/tools/class-tools.php:574
 msgid "There was nothing to save."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:589
+#: includes/modules/tools/class-tools.php:591
 msgid "That check does not run on a schedule."
 msgstr ""
 
 #. translators: %s: a number.
-#: includes/modules/tools/class-tools.php:620
+#: includes/modules/tools/class-tools.php:622
 #, php-format
 msgid "That is more than %s lines. Split the list, or track the phrases that matter most."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:632
+#: includes/modules/tools/class-tools.php:634
 msgid "That check has no list."
 msgstr ""
 
-#: includes/modules/tools/class-tools.php:745
+#: includes/modules/tools/class-tools.php:747
 msgid "That result could not be found."
 msgstr ""
 
@@ -20041,7 +20061,7 @@ msgstr ""
 #: src/search/InsightsTabs.js:563
 #: src/toolbox/tabs/GridTab.js:60
 #: src/tools/tabs/LocalTab.js:294
-#: src/tools/tabs/RankTab.js:345
+#: src/tools/tabs/RankTab.js:363
 msgid "Change"
 msgstr ""
 
@@ -22134,8 +22154,8 @@ msgstr ""
 
 #: src/admin/blocks/LibraryTab.js:118
 #: src/agency/AgencyScreen.js:532
-#: src/tools/tabs/RankTab.js:188
-#: src/tools/tabs/RankTab.js:464
+#: src/tools/tabs/RankTab.js:206
+#: src/tools/tabs/RankTab.js:482
 msgid "On"
 msgstr ""
 
@@ -22576,7 +22596,7 @@ msgstr ""
 #: src/tools/tabs/KeywordsTab.js:108
 #: src/tools/tabs/LinksTab.js:377
 #: src/tools/tabs/MentionsTab.js:290
-#: src/tools/tabs/RankTab.js:472
+#: src/tools/tabs/RankTab.js:490
 msgid "Action"
 msgstr ""
 
@@ -25907,8 +25927,8 @@ msgstr ""
 #: src/tools/tabs/GapTab.js:273
 #: src/tools/tabs/KeywordsTab.js:71
 #: src/tools/tabs/MentionsTab.js:268
-#: src/tools/tabs/RankTab.js:321
-#: src/tools/tabs/RankTab.js:450
+#: src/tools/tabs/RankTab.js:339
+#: src/tools/tabs/RankTab.js:468
 msgid "Phrase"
 msgstr ""
 
@@ -32269,7 +32289,7 @@ msgid "Put your page next to a competitor's that ranks above it. AI compares the
 msgstr ""
 
 #: src/ai/PlanTab.js:240
-#: src/tools/tabs/RankTab.js:350
+#: src/tools/tabs/RankTab.js:368
 msgid "Your page"
 msgstr ""
 
@@ -36920,7 +36940,7 @@ msgstr ""
 #: src/search/OverviewTab.js:257
 #: src/search/OverviewTab.js:446
 #: src/toolbox/tabs/X1bTabs.js:196
-#: src/tools/tabs/RankTab.js:338
+#: src/tools/tabs/RankTab.js:356
 msgid "Position"
 msgstr ""
 
@@ -37995,7 +38015,7 @@ msgid "%1$s to %2$s. Google’s figures settle after about two days, so the last
 msgstr ""
 
 #: src/search/OverviewTab.js:361
-#: src/tools/tabs/RankTab.js:307
+#: src/tools/tabs/RankTab.js:325
 msgid "Average position"
 msgstr ""
 
@@ -38669,14 +38689,14 @@ msgid "Seen on"
 msgstr ""
 
 #: src/toolbox/tabs/SearchTabs.js:198
-#: src/tools/tabs/RankTab.js:193
-#: src/tools/tabs/RankTab.js:468
+#: src/tools/tabs/RankTab.js:211
+#: src/tools/tabs/RankTab.js:486
 msgid "A computer"
 msgstr ""
 
 #: src/toolbox/tabs/SearchTabs.js:200
-#: src/tools/tabs/RankTab.js:200
-#: src/tools/tabs/RankTab.js:467
+#: src/tools/tabs/RankTab.js:218
+#: src/tools/tabs/RankTab.js:485
 msgid "A phone"
 msgstr ""
 
@@ -38713,7 +38733,7 @@ msgid "Also on the page:"
 msgstr ""
 
 #: src/toolbox/tabs/SearchTabs.js:311
-#: src/tools/tabs/RankTab.js:369
+#: src/tools/tabs/RankTab.js:387
 msgid "Google’s AI answer"
 msgstr ""
 
@@ -41028,7 +41048,7 @@ msgid "In the top 3 box"
 msgstr ""
 
 #: src/tools/tabs/LocalTab.js:520
-#: src/tools/tabs/RankTab.js:401
+#: src/tools/tabs/RankTab.js:419
 msgid "Above you"
 msgstr ""
 
@@ -41148,21 +41168,27 @@ msgstr ""
 msgid "Add the phrases your customers search for. We check your position for each, tell you when one moves, and show who ranks above you."
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:168
+#. translators: 1: rank checks included each week, 2: how many are left this week.
+#: src/tools/tabs/RankTab.js:158
+#, js-format
+msgid "Your Pro plan includes %1$s rank checks a week; %2$s are left this week. Checks after that are paid from credit."
+msgstr ""
+
+#: src/tools/tabs/RankTab.js:186
 msgid "Phrases to track (one per line)"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:180
-#: src/tools/tabs/RankTab.js:455
+#: src/tools/tabs/RankTab.js:198
+#: src/tools/tabs/RankTab.js:473
 msgid "Searched from"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:204
+#: src/tools/tabs/RankTab.js:222
 msgid "Both (counts as two checks)"
 msgstr ""
 
 #. translators: %s: a number of phrases.
-#: src/tools/tabs/RankTab.js:224
+#: src/tools/tabs/RankTab.js:242
 #, js-format
 msgid "Track %s phrase"
 msgid_plural "Track %s phrases"
@@ -41170,79 +41196,79 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: 1: an amount of money, 2: how it is counted.
-#: src/tools/tabs/RankTab.js:238
+#: src/tools/tabs/RankTab.js:256
 #, js-format
 msgid "%1$s %2$s"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:253
+#: src/tools/tabs/RankTab.js:271
 msgid "Check these phrases automatically"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:264
+#: src/tools/tabs/RankTab.js:282
 msgid "Check my rankings now"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:266
+#: src/tools/tabs/RankTab.js:284
 msgid "Add a phrase first: only you know which searches you want to win."
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:278
-#: src/tools/tabs/RankTab.js:315
+#: src/tools/tabs/RankTab.js:296
+#: src/tools/tabs/RankTab.js:333
 msgid "Your rankings"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:285
+#: src/tools/tabs/RankTab.js:303
 msgid "Ranking"
 msgstr ""
 
 #. translators: 1: how many phrases rank, 2: how many were checked.
-#: src/tools/tabs/RankTab.js:289
+#: src/tools/tabs/RankTab.js:307
 #, js-format
 msgid "%1$s of %2$s"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:296
+#: src/tools/tabs/RankTab.js:314
 msgid "On page one"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:301
+#: src/tools/tabs/RankTab.js:319
 msgid "In the top three"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:327
+#: src/tools/tabs/RankTab.js:345
 msgid "phone"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:377
+#: src/tools/tabs/RankTab.js:395
 msgid "none shown"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:386
+#: src/tools/tabs/RankTab.js:404
 msgid "quotes you"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:392
+#: src/tools/tabs/RankTab.js:410
 msgid "does not quote you"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:419
+#: src/tools/tabs/RankTab.js:437
 msgid "No reading yet. Add your phrases and run the first check — positions, changes and the sites above you appear here."
 msgstr ""
 
 #. translators: %s: a number of phrases.
-#: src/tools/tabs/RankTab.js:434
+#: src/tools/tabs/RankTab.js:452
 #, js-format
 msgid "%s phrase tracked"
 msgid_plural "%s phrases tracked"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/tools/tabs/RankTab.js:444
+#: src/tools/tabs/RankTab.js:462
 msgid "Phrases tracked"
 msgstr ""
 
-#: src/tools/tabs/RankTab.js:481
+#: src/tools/tabs/RankTab.js:499
 msgid "Stop tracking"
 msgstr ""
 

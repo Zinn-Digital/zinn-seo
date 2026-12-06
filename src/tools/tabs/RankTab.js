@@ -151,6 +151,24 @@ export default function RankTab( { data, ctx } ) {
 						) }
 					</p>
 					<Held state={ state } buyUrl={ ctx.buyUrl } />
+					{ state.pro && state.pro.weekly_allowance > 0 && (
+						<p className="zseo-pro-allowance">
+							{ sprintf(
+								/* translators: 1: rank checks included each week, 2: how many are left this week. */
+								__(
+									'Your Pro plan includes %1$s rank checks a week; %2$s are left this week. Checks after that are paid from credit.',
+									'zinn-seo'
+								),
+								count( state.pro.weekly_allowance ),
+								count( state.pro.remaining )
+							) }
+						</p>
+					) }
+					{ state.pro && state.pro.message && (
+						<p className="zseo-pro-allowance">
+							{ state.pro.message }
+						</p>
+					) }
 					<Refusal
 						error={ action.error }
 						buyUrl={ ctx.buyUrl }

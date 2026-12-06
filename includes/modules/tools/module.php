@@ -26,6 +26,9 @@ return array(
 		require_once __DIR__ . '/class-tools.php';
 		require_once __DIR__ . '/class-index.php';
 		\ZinnDigital\ZinnSEO\Tools\Index::register();
+		// P5-066: a Pro licence's weekly rank checks — the licence ids reported daily.
+		require_once __DIR__ . '/class-pro-rank.php';
+		\ZinnDigital\ZinnSEO\Tools\Pro_Rank::register();
 		// Credit is back: a whole-site check that paused for it carries on by itself.
 		add_action( 'zinn_seo_credit_resumed', array( \ZinnDigital\ZinnSEO\Tools\Index::class, 'resume' ) );
 		add_action(

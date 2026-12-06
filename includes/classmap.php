@@ -337,6 +337,7 @@ return array(
 	'ZinnDigital\\ZinnSEO\\Templates\\Templates_Rest' => 'includes/modules/templates/class-templates-rest.php',
 	'ZinnDigital\\ZinnSEO\\Templates\\Vars' => 'includes/modules/templates/class-vars.php',
 	'ZinnDigital\\ZinnSEO\\Tools\\Index' => 'includes/modules/tools/class-index.php',
+	'ZinnDigital\\ZinnSEO\\Tools\\Pro_Rank' => 'includes/modules/tools/class-pro-rank.php',
 	'ZinnDigital\\ZinnSEO\\Tools\\Tools' => 'includes/modules/tools/class-tools.php',
 	'ZinnDigital\\ZinnSEO\\Tools\\Tools_Cli' => 'includes/modules/tools/class-tools-cli.php',
 	'ZinnDigital\\ZinnSEO\\Tools\\Tools_Rest' => 'includes/modules/tools/class-tools-rest.php',

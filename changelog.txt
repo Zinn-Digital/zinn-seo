@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.136 =
+* Pro plans: the rank screen shows the weekly rank checks your licence includes and how many are left.
+
 = 0.17.135 =
 * regenerated translation catalogue (main red: wp-pot-check / wp-catalogue-check)
 

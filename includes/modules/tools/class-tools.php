@@ -450,6 +450,8 @@ final class Tools {
 		// P5-058 / A101: keyword research's "Add related searches" tick is its own add-on, paid
 		// from credit even when the plan holds keyword research, at the price the dashboard shows.
 		$out['keywords']['related_price'] = $related_price;
+		// P5-066: a Pro licence's included weekly rank checks, used before any credit.
+		$out['rank']['pro'] = class_exists( Pro_Rank::class ) ? Pro_Rank::view() : null;
 		// The index checker is not a product on the watch-list row: it is paid per page, always.
 		$out['index'] = array(
 			'kind'       => 'index',
