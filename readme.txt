@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.17.137
+Stable tag: 0.17.138
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -845,6 +845,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.138 =
+* Dependency security update (Renovate).
+
 = 0.17.137 =
 * The readme names the Pro weekly rank-check service it calls.
 
@@ -871,8 +874,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.129 =
 * Copy: the expert services offer and the plugin description changed the figure for Neil Lock's years in SEO (corrected in 0.17.132).
-
-= 0.17.128 =
-* Support is free on every plan, free and Pro: premium, emergency-speed, 24/7 support in 58 languages, included free. The plan table and the Plans and Get help screens now say so to every user.
 
 The full history of every release is in changelog.txt, in the plugin's folder.
