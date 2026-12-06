@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.137 =
+* The readme names the Pro weekly rank-check service it calls.
+
 = 0.17.136 =
 * Pro plans: the rank screen shows the weekly rank checks your licence includes and how many are left.
 

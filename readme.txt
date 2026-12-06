@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.17.136
+Stable tag: 0.17.137
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -159,11 +159,11 @@ Deleting the plugin removes every setting, field, table and role it created, unl
 
 == External services ==
 
-**Licensing (Freemius).** For the optional Pro edition and updates. Nothing is sent until you opt in after activation, start a trial or activate a licence; then it sends your site's URL, WordPress, PHP and plugin versions, language and the administrator's name and email to Freemius and checks for licence status and updates (a reachability check first requests `https://api.freemius.com/v1/ping.json`, sending nothing). Opt out from the Account page. [Terms](https://freemius.com/terms/), [privacy](https://freemius.com/privacy/).
+**Licensing (Freemius).** For Pro and its updates. Nothing is sent until you opt in after activation, start a trial or activate a licence; then it sends your site's URL, WordPress, PHP and plugin versions, language and the administrator's name and email to Freemius and checks for licence status and updates (a reachability check first requests `https://api.freemius.com/v1/ping.json`, sending nothing). Opt out from the Account page. [Terms](https://freemius.com/terms/), [privacy](https://freemius.com/privacy/).
 
 **Help and support from Zinn Digital® (off until you use it).** Get help → Connect sends the email and name you type, the plugin's name and version, this site's address and title, WordPress, PHP and your language to `https://api.zinndigital.com/v1/plugin-support/connections` (an encrypted token is kept; Disconnect deletes it). A request sends what you type, your language and your licence's plan to `/v1/plugin-support/tickets`, plus site details only if you tick "Include site details".
 
-**Rankings and checks from Zinn Digital® (off until you connect).** After you tick "I agree", SEO → Credit sends this site's address, an install id, plugin and WordPress versions and your language (and the email and name you type, to create an account) to `https://api.zinndigital.com/v1/seo-connect/start`, `/v1/seo-connect/signup` and `/v1/seo-connect/token`; you approve in a new tab; an encrypted token is kept. It reads your credit, notices and prices (`/v1/seo-connection/catalogue`, `/v1/seo-connection/account`, `/v1/seo-connection/target`, `/v1/seo-connection/notices`, `/v1/visibility/plan`); a check sends only what you entered (`/v1/seo-connection/index-checks/`, `/v1/seo-connection/research/`, `/v1/seo-connection/products/`, `/v1/seo-connection/products/places`, `/v1/seo-connection/products/runs/`, `/v1/seo-connection/products/watches/`, `/v1/seo-connection/offers/orders/`, `/v1/seo-connection/offers/domains/search`, `/v1/seo-connection/lab-tests`, `/v1/seo-connection/site-checks/`, `/v1/visibility/targets/`, `/v1/visibility/audits/`); on Zinn® hosting, SEO changes go to `/v1/seo-connection/edge`. Disconnecting or deleting the plugin retires the token.
+**Rankings and checks from Zinn Digital® (off until you connect).** After you tick "I agree", SEO → Credit sends this site's address, an install id, plugin and WordPress versions and your language (and, to sign up, your email and name) to `https://api.zinndigital.com/v1/seo-connect/start`, `/v1/seo-connect/signup` and `/v1/seo-connect/token`; you approve in a new tab; an encrypted token is kept. It reads credit, notices and prices (`/v1/seo-connection/catalogue`, `/v1/seo-connection/account`, `/v1/seo-connection/target`, `/v1/seo-connection/notices`, `/v1/visibility/plan`); a check sends only what you entered (`/v1/seo-connection/index-checks/`, `/v1/seo-connection/research/`, `/v1/seo-connection/products/`, `/v1/seo-connection/products/places`, `/v1/seo-connection/products/runs/`, `/v1/seo-connection/products/watches/`, `/v1/seo-connection/offers/orders/`, `/v1/seo-connection/offers/domains/search`, `/v1/seo-connection/lab-tests`, `/v1/seo-connection/site-checks/`, `/v1/visibility/targets/`, `/v1/visibility/audits/`); on Zinn® hosting, SEO changes go to `/v1/seo-connection/edge`. Pro sends licence ids daily to `/v1/seo-connection/pro-licence` (weekly rank checks). Disconnecting or uninstalling retires the token.
 
 **Zinn® CDN (off until switched on).** Status, switching and purge: `https://api.zinndigital.com/v1/seo-connection/cdn` and `/v1/seo-connection/cdn/purge` (token only). While on, visitors load static files from Bunny.net, which sees their IP. [Terms](https://bunny.net/tos/), [privacy](https://bunny.net/privacy/).
 
@@ -845,6 +845,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.137 =
+* The readme names the Pro weekly rank-check service it calls.
+
 = 0.17.136 =
 * Pro plans: the rank screen shows the weekly rank checks your licence includes and how many are left.
 
@@ -871,8 +874,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.128 =
 * Support is free on every plan, free and Pro: premium, emergency-speed, 24/7 support in 58 languages, included free. The plan table and the Plans and Get help screens now say so to every user.
-
-= 0.17.127 =
-* Build tooling: cross-spawn 7.1.2 (security advisories GHSA-m6qr-m48x-3xhh and GHSA-ghv9-86vm-4v8m).
 
 The full history of every release is in changelog.txt, in the plugin's folder.
