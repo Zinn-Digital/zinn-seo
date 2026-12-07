@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.17.138
+Stable tag: 0.17.139
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -845,6 +845,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.139 =
+* Translations: Tajik keeps the Facebook brand name; refreshed catalogues.
+
 = 0.17.138 =
 * Dependency security update (Renovate).
 
@@ -871,8 +874,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.130 =
 * European Portuguese (pt_PT) translation (ANS-259).
-
-= 0.17.129 =
-* Copy: the expert services offer and the plugin description changed the figure for Neil Lock's years in SEO (corrected in 0.17.132).
 
 The full history of every release is in changelog.txt, in the plugin's folder.

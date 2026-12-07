@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.139 =
+* Translations: Tajik keeps the Facebook brand name; refreshed catalogues.
+
 = 0.17.138 =
 * Dependency security update (Renovate).
 
