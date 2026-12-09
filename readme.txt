@@ -5,9 +5,9 @@ Author: Neil Lock — CEO, Zinn Digital® Ltd
 Author URI: https://zinndigital.com
 Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.17.140
+Stable tag: 0.17.141
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -845,6 +845,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.141 =
+* Tested up to WordPress 7.2.
+
 = 0.17.140 =
 * Dependency security update (Renovate).
 
@@ -871,8 +874,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.132 =
 * New: keyword research can add related searches, its own add-on at the same price as in your Zinn® dashboard, shown on the tick box.
-
-= 0.17.131 =
-* The Zinn® Pro Membership and Zinn® Ads cards link the European Portuguese (pt-PT) page for pt-PT admins (ANS-259).
 
 The full history of every release is in changelog.txt, in the plugin's folder.

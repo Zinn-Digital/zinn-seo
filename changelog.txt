@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.141 =
+* Tested up to WordPress 7.2.
+
 = 0.17.140 =
 * Dependency security update (Renovate).
 
