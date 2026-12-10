@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.142 =
+* AI assistants: an ability that changes settings also accepts its input as a JSON body, instead of silently ignoring it.
+
 = 0.17.141 =
 * Tested up to WordPress 7.2.
 
