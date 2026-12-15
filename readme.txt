@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.17.149
+Stable tag: 0.17.150
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -845,6 +845,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.150 =
+* Dependency security update (Renovate).
+
 = 0.17.149 =
 * MCP: the REST map names the agent console and Site Editor routes and the right capability for each tool; Google reCAPTCHA stays untranslated in every language.
 
@@ -871,8 +874,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.141 =
 * Tested up to WordPress 7.2.
-
-= 0.17.140 =
-* Dependency security update (Renovate).
 
 The full history of every release is in changelog.txt, in the plugin's folder.
