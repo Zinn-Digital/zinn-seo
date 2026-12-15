@@ -747,7 +747,7 @@ final class Rest_Map {
 				'label'       => __( 'Ask the SEO agent about a page', 'zinn-seo' ),
 				'description' => __( 'Asks the SEO agent about one post (id, ask). It answers with a reply and a proposed SEO title, meta description and focus phrase; nothing is changed. Falls back to the next AI provider with a key when the first is down.', 'zinn-seo' ),
 				'edition'     => 'free',
-				'capability'  => 'the REST route\'s own per-item permission check',
+				'capability'  => 'edit_post (the REST route\'s own check)',
 				'args'        => array(
 					'dry_run' => array(
 						'type'        => 'boolean',
@@ -3305,7 +3305,7 @@ final class Rest_Map {
 				'label'       => __( 'Sync the local pickup points (Pro)', 'zinn-seo' ),
 				'description' => __( 'Makes WooCommerce\'s local pickup points match the site\'s business locations now.', 'zinn-seo' ),
 				'edition'     => 'pro',
-				'capability'  => 'the REST route\'s own per-item permission check',
+				'capability'  => 'manage_options (the REST route\'s own check)',
 				'args'        => array(
 					'dry_run' => array(
 						'type'        => 'boolean',
