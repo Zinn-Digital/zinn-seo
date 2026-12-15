@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.17.150
+Stable tag: 0.17.151
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -845,6 +845,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.151 =
+* The MCP ability registry lists ask-seo-agent.
+
 = 0.17.150 =
 * Dependency security update (Renovate).
 
@@ -871,8 +874,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.142 =
 * AI assistants: an ability that changes settings also accepts its input as a JSON body, instead of silently ignoring it.
-
-= 0.17.141 =
-* Tested up to WordPress 7.2.
 
 The full history of every release is in changelog.txt, in the plugin's folder.

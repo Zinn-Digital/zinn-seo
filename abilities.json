@@ -196,6 +196,54 @@
             "mcp_tool": "zinn-seo-apply-schema-fill"
         },
         {
+            "name": "zinn-seo/ask-seo-agent",
+            "label": "Ask the SEO agent about a page",
+            "description": "Asks the SEO agent about one post (id, ask). It answers with a reply and a proposed SEO title, meta description and focus phrase; nothing is changed. Falls back to the next AI provider with a key when the first is down.",
+            "edition": "free",
+            "capability": "edit_post (the REST route's own check)",
+            "annotations": {
+                "readonly": false,
+                "destructive": false,
+                "idempotent": false
+            },
+            "input_schema": {
+                "type": "object",
+                "additionalProperties": true,
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "minimum": 1
+                    },
+                    "ask": {
+                        "type": "string"
+                    },
+                    "title": {
+                        "type": "string"
+                    },
+                    "desc": {
+                        "type": "string"
+                    },
+                    "focus": {
+                        "type": "string"
+                    },
+                    "dry_run": {
+                        "type": "boolean",
+                        "description": "True: change nothing, and answer what this call would send and what the site holds now."
+                    }
+                },
+                "required": [
+                    "id",
+                    "ask"
+                ]
+            },
+            "output_schema": {},
+            "rest": {
+                "method": "POST",
+                "path": "/wp-json/wp-abilities/v1/abilities/zinn-seo/ask-seo-agent/run"
+            },
+            "mcp_tool": "zinn-seo-ask-seo-agent"
+        },
+        {
             "name": "zinn-seo/assign-keyword-list",
             "label": "Give a keyword list to posts",
             "description": "Gives a keyword list to posts (add: post ids) or takes it off them (remove: post ids). Only posts the person may edit change.",
@@ -6474,6 +6522,10 @@
                     "page_url": {
                         "type": "string",
                         "default": ""
+                    },
+                    "related": {
+                        "type": "boolean",
+                        "default": false
                     },
                     "dry_run": {
                         "type": "boolean",
