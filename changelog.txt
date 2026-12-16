@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.154 =
+* The Freemius opt-in notice now re-renders in the site's language once its translations arrive, instead of staying in English.
+
 = 0.17.153 =
 * Matomo ecommerce (off by default): products and categories viewed, basket changes and each order sent to the Matomo tag already on your site, for WooCommerce and Easy Digital Downloads. Nothing is loaded and no tracker is added.
 
