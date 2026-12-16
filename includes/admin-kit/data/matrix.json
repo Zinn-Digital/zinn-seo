@@ -2422,6 +2422,13 @@
             "compare": true
         },
         {
+            "id": "zs-786",
+            "area": "Clean-up and control",
+            "title": "Matomo ecommerce events",
+            "min": "free",
+            "compare": true
+        },
+        {
             "id": "zs-783",
             "area": "Clean-up and control",
             "title": "Cookie consent banner",

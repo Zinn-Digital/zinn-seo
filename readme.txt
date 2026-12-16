@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.17.152
+Stable tag: 0.17.153
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -471,6 +471,7 @@ The same source and build tools are public at https://github.com/Zinn-Digital/zi
 * No-trace mode
 * Accessible admin
 * Cookie consent banner
+* Matomo ecommerce
 
 **Services from Zinn®**
 
@@ -844,6 +845,9 @@ They are answered before your theme loads, from small index files, so a redirect
 12. Every screen right to left in Arabic, and translated into 58 languages.
 
 == Changelog ==
+
+= 0.17.153 =
+* Matomo ecommerce (off by default): products and categories viewed, basket changes and each order sent to the Matomo tag already on your site, for WooCommerce and Easy Digital Downloads. Nothing is loaded and no tracker is added.
 
 = 0.17.152 =
 * Dependency security update (Renovate).

@@ -237,6 +237,7 @@ return array(
 	'ZinnDigital\\ZinnSEO\\Llms\\Llms_Rest' => 'includes/modules/llms/class-llms-rest.php',
 	'ZinnDigital\\ZinnSEO\\Llms\\Llms_Text' => 'includes/modules/llms/class-llms-text.php',
 	'ZinnDigital\\ZinnSEO\\Llms\\Markdown' => 'includes/modules/llms/class-markdown.php',
+	'ZinnDigital\\ZinnSEO\\Matomo\\Matomo' => 'includes/modules/matomo/class-matomo.php',
 	'ZinnDigital\\ZinnSEO\\McpKit\\Ability' => 'includes/mcp-kit/class-ability.php',
 	'ZinnDigital\\ZinnSEO\\McpKit\\Adapter' => 'includes/mcp-kit/class-adapter.php',
 	'ZinnDigital\\ZinnSEO\\McpKit\\OAuth' => 'includes/mcp-kit/class-oauth.php',
