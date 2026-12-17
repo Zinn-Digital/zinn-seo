@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 0.17.155 =
+* Dependency security update (Renovate).
+
 = 0.17.154 =
 * The Freemius opt-in notice now re-renders in the site's language once its translations arrive, instead of staying in English.
 

@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.17.154
+Stable tag: 0.17.155
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -846,6 +846,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 0.17.155 =
+* Dependency security update (Renovate).
+
 = 0.17.154 =
 * The Freemius opt-in notice now re-renders in the site's language once its translations arrive, instead of staying in English.
 
@@ -872,8 +875,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.146 =
 * Security: build tooling now uses css-what 8.1.0 (GHSA-4x64-245j-54h4, GHSA-9j36-46c5-8qff, GHSA-2xp8-p559-r942).
-
-= 0.17.145 =
-* Pashto: two mistranslated strings corrected.
 
 The full history of every release is in changelog.txt, in the plugin's folder.
