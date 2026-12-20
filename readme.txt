@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.17.156
+Stable tag: 1.0.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -846,6 +846,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 1.0.0 =
+* First WordPress.org release.
+
 = 0.17.156 =
 * Fix: an older plugin on the same site that shares these AI settings keeps its AI key. While such a copy is active, the shared key stays in the format it can read.
 
@@ -871,9 +874,6 @@ They are answered before your theme loads, from small index files, so a redirect
 * MCP: the REST map names the agent console and Site Editor routes and the right capability for each tool; Google reCAPTCHA stays untranslated in every language.
 
 = 0.17.148 =
-* Dependency security update (Renovate).
-
-= 0.17.147 =
 * Dependency security update (Renovate).
 
 The full history of every release is in changelog.txt, in the plugin's folder.
