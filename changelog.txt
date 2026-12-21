@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 1.0.3 =
+* Translation template refreshed.
+
 = 1.0.2 =
 * AI answers on OpenAI's reasoning models (gpt-5, gpt-6, o-series) no longer fail: the model's default temperature is used, and a model that refuses a temperature is retried once without it.
 

@@ -23,7 +23,7 @@ Everything in Zinn® SEO keeps working without it.
 
 | | |
 |---|---|
-| Version | `1.0.2` |
+| Version | `1.0.3` |
 | Requires WordPress | 6.4 or later |
 | Tested up to | WordPress **7.2** |
 | Requires PHP | 7.4 or later |
