@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -846,6 +846,12 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 1.0.2 =
+* AI answers on OpenAI's reasoning models (gpt-5, gpt-6, o-series) no longer fail: the model's default temperature is used, and a model that refuses a temperature is retried once without it.
+
+= 1.0.1 =
+* New: when your chosen AI provider fails (an outage, an empty balance, a bad key, its rate limit or a retired model), the request moves to another AI provider you have connected, on its lowest-cost recommended model. A provider picked for one request is never changed; turn it off with the zinn_ai_core_failover filter.
+
 = 1.0.0 =
 * First WordPress.org release.
 
@@ -868,12 +874,6 @@ They are answered before your theme loads, from small index files, so a redirect
 * The MCP ability registry lists ask-seo-agent.
 
 = 0.17.150 =
-* Dependency security update (Renovate).
-
-= 0.17.149 =
-* MCP: the REST map names the agent console and Site Editor routes and the right capability for each tool; Google reCAPTCHA stays untranslated in every language.
-
-= 0.17.148 =
 * Dependency security update (Renovate).
 
 The full history of every release is in changelog.txt, in the plugin's folder.
