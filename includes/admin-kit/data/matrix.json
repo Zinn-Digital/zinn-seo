@@ -1106,6 +1106,13 @@
             "compare": true
         },
         {
+            "id": "zs-781",
+            "area": "Redirects and protection",
+            "title": "Redirect visitors by country",
+            "min": "personal",
+            "compare": true
+        },
+        {
             "id": "zs-772",
             "area": "Redirects and protection",
             "title": "Malware scan and one-click clean-up",

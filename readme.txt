@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -276,6 +276,7 @@ The same source and build tools are public at https://github.com/Zinn-Digital/zi
 * Choose which AI crawlers may read the site
 * Say how your content may be used
 * AI agent readiness score
+* Title and snippet only in Bing Copilot
 
 **Crawling and indexing**
 
@@ -400,6 +401,8 @@ The same source and build tools are public at https://github.com/Zinn-Digital/zi
 * Report on any website
 * Google Trends
 * Top up before anything pauses
+* SEO Guard
+* E-mail alerts that matter
 
 **Setup and screens**
 
@@ -411,6 +414,7 @@ The same source and build tools are public at https://github.com/Zinn-Digital/zi
 * Zinn® price list
 * AI Webmaster and AI chat
 * Resell SEO data under your brand
+* Side menu that works on phones
 
 **Your data**
 
@@ -445,7 +449,10 @@ The same source and build tools are public at https://github.com/Zinn-Digital/zi
 * Every issue in plain words
 * Your own AI model
 * AI writer and content planner
+* SEO agent in the editor
 * Spelling, grammar and tone
+* AI model lists that stay current
+* Your AI choice moves with the models
 
 **Site authority**
 
@@ -470,14 +477,14 @@ The same source and build tools are public at https://github.com/Zinn-Digital/zi
 * One-click rollback
 * No-trace mode
 * Accessible admin
+* Matomo ecommerce events
 * Cookie consent banner
-* Matomo ecommerce
+* Duplicate structured data, fixed in one click
 
 **Services from Zinn®**
 
 * Offers beside what they fix
 * Links to a page
-* Articles by a writer
 * Domains
 * Bring back an old site
 * Domain checks before you buy
@@ -487,7 +494,6 @@ The same source and build tools are public at https://github.com/Zinn-Digital/zi
 * Faster hosting when the server is slow
 * Footprint check
 * Hack clean-up and backups
-* Index watch
 * Our plugins when you need them
 * Expert help
 * Referrals and reselling
@@ -504,6 +510,7 @@ The same source and build tools are public at https://github.com/Zinn-Digital/zi
 * Checks an assistant can run
 * Try first, approve, undo
 * Signed in, never anonymous
+* Your assistant knows every feature
 
 = What does Zinn® SEO Pro add? =
 
@@ -579,6 +586,7 @@ Pro adds these on top of everything above, from $49 a year for one site, with a 
 * Server-level redirect export
 * SEO lock
 * Conditional redirects
+* Redirect visitors by country
 * Malware scan and one-click clean-up
 
 **Works with your plugins**
@@ -846,6 +854,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 1.0.4 =
+* The plan comparison lists redirecting visitors by country as its own feature.
+
 = 1.0.3 =
 * Translation template refreshed.
 
@@ -872,8 +883,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.152 =
 * Dependency security update (Renovate).
-
-= 0.17.151 =
-* The MCP ability registry lists ask-seo-agent.
 
 The full history of every release is in changelog.txt, in the plugin's folder.
