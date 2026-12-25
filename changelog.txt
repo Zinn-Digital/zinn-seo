@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 1.0.6 =
+* Security: the build tooling's domutils dependency is updated to 4.1.2 (GHSA-qx47-vpjg-465w).
+
 = 1.0.5 =
 * The SEO agent in the editor replies in your own admin language, while the title, description and focus phrase it proposes stay in the page's language.
 

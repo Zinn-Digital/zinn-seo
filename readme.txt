@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -854,6 +854,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 1.0.6 =
+* Security: the build tooling's domutils dependency is updated to 4.1.2 (GHSA-qx47-vpjg-465w).
+
 = 1.0.5 =
 * The SEO agent in the editor replies in your own admin language, while the title, description and focus phrase it proposes stay in the page's language.
 
@@ -880,8 +883,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 0.17.154 =
 * The Freemius opt-in notice now re-renders in the site's language once its translations arrive, instead of staying in English.
-
-= 0.17.153 =
-* Matomo ecommerce (off by default): products and categories viewed, basket changes and each order sent to the Matomo tag already on your site, for WooCommerce and Easy Digital Downloads. Nothing is loaded and no tracker is added.
 
 The full history of every release is in changelog.txt, in the plugin's folder.
