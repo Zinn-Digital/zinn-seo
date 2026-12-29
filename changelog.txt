@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 1.0.11 =
+* Fix: the AI model you chose stays chosen when you save the AI settings, also when the model list no longer names it.
+
 = 1.0.10 =
 * Typing in a suggested title or description now replaces the suggestion.
 
