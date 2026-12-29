@@ -20,6 +20,9 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 final class Plugin {
 
+	/** The time limit on a switch from another SEO plugin (Switch_Guard); empty: none runs. */
+	public const SWITCH_GUARD = 'zseo_import_guard';
+
 	/** The REST namespace. */
 	public const REST_NS = 'zinn-seo/v1';
 
@@ -128,6 +131,16 @@ final class Plugin {
 			return;
 		}
 		Notrace::boot();
+		// is_callable(): during an update PHP may hold files of a version without it; next request.
+		if ( is_admin() && is_callable( array( Code_Cache::class, 'tell' ) ) ) {
+			Code_Cache::tell();
+		}
+		// A switch from another SEO plugin whose check was ended by the host: past its time, any
+		// request puts that plugin back (nothing but this read when no switch is under way).
+		// class_exists(): during an update PHP may hold the old class list a moment longer; next request.
+		if ( array() !== (array) get_option( self::SWITCH_GUARD, array() ) && class_exists( Switch_Guard::class ) ) {
+			Switch_Guard::check();
+		}
 		// Q377: a process holding a stale copy of the cron array (a long `wp cron event run`)
 		// must not drop the events that keep our jobs going. Late, so it sees the final array.
 		add_filter( 'pre_update_option_cron', array( Jobs_Pace::class, 'keep_events' ), 999, 2 );
@@ -141,6 +154,9 @@ final class Plugin {
 			Alert_Mail::boot( $context );
 			Freemius_I18n::register();
 			Notrace::adopt_platform_value();
+			if ( class_exists( Upkeep::class ) ) { // As above: a class the version before did not have.
+				Upkeep::boot( $context );
+			}
 		}
 		if ( 'admin' === $context ) {
 			Admin\Admin::register();
@@ -328,7 +344,7 @@ final class Plugin {
 	 * @return array<int, string>
 	 */
 	public static function front_options(): array {
-		return array( 'zseo_cdn' );
+		return array( 'zseo_cdn', self::SWITCH_GUARD );
 	}
 
 	/**
@@ -338,5 +354,6 @@ final class Plugin {
 	 */
 	public static function deactivate(): void {
 		wp_clear_scheduled_hook( Jobs::WATCHDOG );
+		Switch_Guard::on_deactivate();
 	}
 }

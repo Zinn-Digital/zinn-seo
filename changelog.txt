@@ -4,6 +4,26 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 1.0.10 =
+* Typing in a suggested title or description now replaces the suggestion.
+
+= 1.0.9 =
+* Deleting one edition keeps your data while the other is installed.
+
+= 1.0.7 =
+* Undoing a move now needs the right to switch plugins on.
+* A new move from Rank Math, Slim SEO, SureRank or Premium SEO Pack keeps the product ID your Facebook, Instagram or Pinterest catalogue already uses. With 1.0.6 and WooCommerce 11.4 such a move showed the product's SKU there instead; a shop that has already moved keeps what it shows today.
+* New switch under Social, Sharing: use the SKU as a product’s ID on shared links, or leave the ID to WooCommerce. It shows while a product has extra sharing tags; the update itself changes nothing.
+* A move from another SEO plugin never leaves your site without one: if the check after the switch stops with an error, is cut off by the host, or WordPress refuses to activate the other plugin again, that plugin is switched back on and the move is undone.
+* A move from Squirrly SEO on a WooCommerce 11.4 shop finishes instead of being undone, and date archives keep Squirrly's readable date ("March 2026").
+* After a move from WP Meta SEO on a WooCommerce 11.4 shop, products keep their large picture when shared on X.
+* A move from another SEO plugin can be tried on a staging copy: the copy is closed to search engines on purpose, and that no longer counts as something lost, so the move is not undone.
+* An update made from the command line or by a hosting panel no longer shows visitors an error while PHP still holds some of the old files; it could happen on llms.txt.
+* Disconnecting Google also deletes this site's copy of your Google Analytics reports, and so does the site when it finds that Google was disconnected somewhere else.
+* llms.txt tells AI assistants how to read a WooCommerce shop's products and use its cart (WooCommerce 11.4 and later).
+* llms.txt also lists the home page when it shows your latest posts.
+* A new move from Squirrly SEO or Premium SEO Pack keeps the words Facebook reads for a product's stock ("in stock"); a shop that has already moved keeps what it shows today.
+
 = 1.0.6 =
 * Security: the build tooling's domutils dependency is updated to 4.1.2 (GHSA-qx47-vpjg-465w).
 

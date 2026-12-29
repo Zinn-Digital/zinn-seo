@@ -4,7 +4,7 @@
  * Plugin Name:       Zinn® SEO
  * Plugin URI:        https://zinndigital.com/wordpress-plugins/
  * Description:       Complete search engine and AI visibility optimisation for WordPress, built for speed: nothing added to your visitors' pages except the tags search engines read, settings in one place, and a guided setup.
- * Version:           1.0.6
+ * Version:           1.0.10
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Neil Lock — CEO, Zinn Digital® Ltd
@@ -29,10 +29,24 @@ if ( function_exists( 'zinn_seo_fs' ) ) {
     zinn_seo_fs()->set_basename( false, __FILE__ );
     return;
 }
-define( 'ZINN_SEO_VERSION', '1.0.6' );
+// The update that brought this file is still being copied: the next request has the rest.
+if ( !is_readable( __DIR__ . '/includes/class-code-cache.php' ) && time() - (int) filectime( __FILE__ ) < 62 ) {
+    // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
+    error_log( 'Zinn® SEO: an update is still being copied, so this one request ran without the plugin.' );
+    return;
+}
+define( 'ZINN_SEO_VERSION', '1.0.10' );
 define( 'ZINN_SEO_FILE', __FILE__ );
 define( 'ZINN_SEO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ZINN_SEO_URL', plugin_dir_url( __FILE__ ) );
+// Before anything that may call a host-disableable function.
+require_once __DIR__ . '/includes/php-functions-guard.php';
+// Before any other file of ours is read: after an update PHP must not run old and new ones together.
+require_once __DIR__ . '/includes/class-code-cache.php';
+\ZinnDigital\ZinnSEO\Code_Cache::refresh( __FILE__ );
+if ( \ZinnDigital\ZinnSEO\Code_Cache::unsure( __FILE__ ) ) {
+    return;
+}
 if ( !function_exists( 'zinn_seo_fs' ) ) {
     /**
      * The licensing SDK instance for this plugin (Freemius product 41086).
@@ -86,6 +100,11 @@ if ( !function_exists( 'zinn_seo_fs' ) ) {
      */
     do_action( 'zinn_seo_fs_loaded' );
 }
-// Before anything that may call a host-disableable function.
-require_once __DIR__ . '/includes/php-functions-guard.php';
-require_once __DIR__ . '/includes/bootstrap.php';
+// Old and new files met during an update: this one request goes on without the plugin. Any other
+// error is thrown again and stays visible.
+try {
+    require_once __DIR__ . '/includes/bootstrap.php';
+    \ZinnDigital\ZinnSEO\Code_Cache::watch( __FILE__ );
+} catch ( \Error $zinn_seo_error ) {
+    \ZinnDigital\ZinnSEO\Code_Cache::step_aside( $zinn_seo_error );
+}

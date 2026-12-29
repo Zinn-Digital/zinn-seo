@@ -308,6 +308,7 @@ final class Slim_Seo extends Source {
 			// phpcs:enable WordPress.WP.I18n.TextDomainMismatch,WordPress.WP.I18n.MissingTranslatorsComment
 			'social_extras'     => array( 'updated_time', 'article_tags', 'product' ),
 		);
+		$out = array_merge( $out, self::catalogue_id() );
 		// Its trail runs an item through the `category` taxonomy only, whatever its type (its
 		// shortcode's default), and a WooCommerce product through its product category: a book
 		// shows no term at all.

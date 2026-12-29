@@ -9,6 +9,7 @@ declare( strict_types = 1 );
 
 namespace ZinnDigital\ZinnSEO\Import\Sources;
 
+use ZinnDigital\ZinnSEO\Import\Signature;
 use ZinnDigital\ZinnSEO\Import\Source;
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -96,9 +97,23 @@ final class Wp_Meta_Seo extends Source {
 				'x_title'   => $g( 'twitter-title' ),
 				'x_desc'    => $g( 'twitter-desc' ),
 				'x_image'   => self::image_id( $g( 'twitter-image' ) ),
+				'x_card'    => self::shop_card( (string) get_post_type( $post_id ), $g( 'twitter-title' ), Signature::shop_tags() ),
 				'focus'     => implode( "\n", array_filter( array_map( 'trim', explode( ',', $g( 'keywords' ) ) ) ) ),
 			)
 		);
+	}
+
+	/**
+	 * The X card of a product: it prints none on a page without an X title of its own, and there
+	 * WooCommerce (11.4 and later) prints its large one. Pure.
+	 *
+	 * @param string $type    Post type.
+	 * @param string $x_title The X title typed for the page.
+	 * @param bool   $shop    Whether WooCommerce prints sharing tags (Signature::shop_tags()).
+	 * @return string `summary_large_image`, or '' for the site-wide size.
+	 */
+	public static function shop_card( string $type, string $x_title, bool $shop ): string {
+		return $shop && 'product' === $type && '' === $x_title ? 'summary_large_image' : '';
 	}
 
 	/**
@@ -119,6 +134,8 @@ final class Wp_Meta_Seo extends Source {
 		return array(
 			'x_card'         => 'summary_large_image' === $card ? 'summary_large_image' : 'summary',
 			'adjacent_links' => false,
+			// WooCommerce printed the type of a shared product image, which it leaves out now.
+			'social_extras'  => Signature::shop_tags() ? array( 'image_type' ) : array(),
 			'templates'      => array( 'search' => array( 'title' => $search . ' %sep% %sitename%' ) ),
 		);
 	}

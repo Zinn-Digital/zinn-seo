@@ -4,7 +4,7 @@
  */
 import { __, sprintf } from '@wordpress/i18n';
 
-import { fillOnFocus, revertOnBlur } from './fill';
+import { fillOnFocus, revertOnBlur, selectFilled } from './fill';
 import './fields.scss';
 
 /**
@@ -100,6 +100,7 @@ function fill( field ) {
 			field.value = text;
 			filled = text;
 			field.dispatchEvent( new Event( 'input' ) );
+			selectFilled( field, text );
 		}
 	} );
 	field.addEventListener( 'blur', () => {

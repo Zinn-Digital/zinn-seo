@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.6
+Stable tag: 1.0.10
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -854,6 +854,30 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 1.0.10 =
+* Typing in a suggested title or description now replaces the suggestion.
+
+= 1.0.9 =
+* Deleting one edition keeps your data while the other is installed.
+
+= 1.0.7 =
+* Pro: with Safe updates on and Site care switched off, wp-admin no longer stops with an error.
+* Switching off one part of the plugin no longer stops another part that uses it. Saving a redirect with the CDN or account part switched off ended in an error.
+* A move from Rank Math no longer publishes the opening hours Rank Math fills in by itself where Rank Math does not show them. Where an earlier move did, they are taken back and a notice says so; for a local business the notice only asks you to check them.
+* Undoing a move now needs the right to switch plugins on.
+* A new move from Rank Math, Slim SEO, SureRank or Premium SEO Pack keeps the product ID your Facebook, Instagram or Pinterest catalogue already uses. With 1.0.6 and WooCommerce 11.4 such a move showed the product's SKU there instead; a shop that has already moved keeps what it shows today.
+* New switch under Social, Sharing: use the SKU as a product’s ID on shared links, or leave the ID to WooCommerce. It shows while a product has extra sharing tags; the update itself changes nothing.
+* A move from another SEO plugin never leaves your site without one: if the check after the switch stops with an error, is cut off by the host, or WordPress refuses to activate the other plugin again, that plugin is switched back on and the move is undone. When the host stops the check without a word, the first visit after 5 minutes (20 between two steps of the check) brings it back; nobody has to open the dashboard.
+* A move from Squirrly SEO on a WooCommerce 11.4 shop finishes instead of being undone, and date archives keep Squirrly's readable date ("March 2026").
+* After a move from WP Meta SEO on a WooCommerce 11.4 shop, products keep their large picture when shared on X.
+* A move from another SEO plugin can be tried on a staging copy: the copy is closed to search engines on purpose, and that no longer counts as something lost, so the move is not undone.
+* An update made from the command line or by a hosting panel no longer shows visitors an error while PHP still holds some of the old files; it could happen on llms.txt.
+* Pro, Safe updates: after an update that broke your site was put back, the next page could show an error and the e-mail about it was not sent. Both are repaired, and the e-mail is written in your site's language.
+* Disconnecting Google also deletes this site's copy of your Google Analytics reports, and so does the site when it finds that Google was disconnected somewhere else.
+* llms.txt tells AI assistants how to read a WooCommerce shop's products and use its cart (WooCommerce 11.4 and later).
+* llms.txt also lists the home page when it shows your latest posts.
+* A new move from Squirrly SEO or Premium SEO Pack keeps the words Facebook reads for a product's stock ("in stock"); a shop that has already moved keeps what it shows today.
+
 = 1.0.6 =
 * Security: the build tooling's domutils dependency is updated to 4.1.2 (GHSA-qx47-vpjg-465w).
 
@@ -874,14 +898,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 1.0.0 =
 * First WordPress.org release.
-
-= 0.17.156 =
-* Fix: an older plugin on the same site that shares these AI settings keeps its AI key. While such a copy is active, the shared key stays in the format it can read.
-
-= 0.17.155 =
-* Dependency security update (Renovate).
-
-= 0.17.154 =
-* The Freemius opt-in notice now re-renders in the site's language once its translations arrive, instead of staying in English.
 
 The full history of every release is in changelog.txt, in the plugin's folder.

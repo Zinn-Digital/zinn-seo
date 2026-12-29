@@ -101,11 +101,21 @@ final class Connection {
 	}
 
 	/**
-	 * The opened token, or empty when the site is not connected.
+	 * The opened token, or empty when the site is not connected or the account part is switched off
+	 * (another part may still hold a button that asks the account: it is told "not connected").
 	 *
 	 * @return string
 	 */
 	public static function token(): string {
+		return \ZinnDigital\ZinnSEO\Modules::enabled( 'connect' ) ? self::stored_token() : '';
+	}
+
+	/**
+	 * The opened token, whether or not the account part is switched on.
+	 *
+	 * @return string
+	 */
+	private static function stored_token(): string {
 		$row = self::row();
 		if ( 'active' !== $row['status'] || '' === (string) $row['token'] ) {
 			return '';
@@ -423,7 +433,7 @@ final class Connection {
 	 * @return array<string, mixed>
 	 */
 	public static function disconnect(): array {
-		$token = self::token();
+		$token = self::stored_token(); // Switched off or not, a token given up is retired at Zinn® too.
 		if ( '' !== $token ) {
 			Client::call( 'DELETE', '/v1/seo-connection', null, $token );
 		}

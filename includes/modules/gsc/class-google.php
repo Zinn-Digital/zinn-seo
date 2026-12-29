@@ -64,6 +64,11 @@ final class Google {
 			),
 			false
 		);
+		if ( ! $link['connected'] ) {
+			// Disconnected somewhere else (the Zinn® dashboard, the Google account): the site
+			// learns it here. Only an answer says so, never a call that failed.
+			Data::forget_analytics();
+		}
 
 		return $link;
 	}
@@ -229,6 +234,10 @@ final class Google {
 	 * Google to revoke it (since #9117), because one Google account's grant to Zinn® also serves
 	 * that account's other sites, Analytics listings and report sheets; to withdraw Zinn® from the
 	 * whole Google account, remove it at myaccount.google.com/permissions.
+	 *
+	 * This site's own copy of Google's figures goes every time, also when Zinn® cannot be
+	 * reached or still has to finish deleting the key (`refusal.seoGoogle.disconnecting`, whose
+	 * own words are shown).
 	 *
 	 * @return array<string, mixed>|\WP_Error
 	 */

@@ -30,6 +30,11 @@ final class Uninstall {
 	 */
 	public static function run(): void {
 		self::unhook_updater();
+		if ( self::other_edition_installed( WP_PLUGIN_DIR ) ) { // wporg-justified: the plugin folder is only read here, to find the other edition; nothing is written into it.
+			self::remove_pro_files( WP_PLUGIN_DIR );
+			return;
+		}
+		delete_site_transient( 'zseo_rollback_releases' ); // A copy of what is on offer: kept once, for the whole install.
 		if ( is_multisite() ) {
 			$sites = get_sites(
 				array(
@@ -42,10 +47,83 @@ final class Uninstall {
 				self::clean_site();
 				restore_current_blog();
 			}
-			delete_site_option( 'zseo_network' );
+			foreach ( array( 'zseo_network', 'zseo_network_sitemaps', 'zseo_rollback_last' ) as $option ) {
+				delete_site_option( $option );
+			}
 			return;
 		}
 		self::clean_site();
+	}
+
+	/**
+	 * Whether another edition (free or Pro) is still installed next to this one, switched on or not.
+	 * The editions share their settings and content, so only the last one removed may clean up.
+	 *
+	 * The folder name does not matter, and the files are read from disk: WordPress caches its list
+	 * of plugins while it deletes several at once.
+	 *
+	 * @param string $plugins_dir The site's plugin directory.
+	 * @return bool
+	 */
+	public static function other_edition_installed( string $plugins_dir ): bool {
+		return count( (array) glob( $plugins_dir . '/*/zinn-seo.php' ) ) > 1;
+	}
+
+	/**
+	 * When Pro is the edition being deleted and free stays: remove what only Pro runs, which is its
+	 * must-use loader, its staging folder and its test copies of the database. Settings and content
+	 * stay. When free is deleted, or a second copy of Pro stays, nothing happens.
+	 *
+	 * The class running here may be the free plugin's, so Pro's file is looked up where Pro lies.
+	 *
+	 * @param string $plugins_dir The site's plugin directory.
+	 * @return void
+	 */
+	public static function remove_pro_files( string $plugins_dir ): void {
+		$pro = (array) glob( $plugins_dir . '/*/includes/pro__premium_only/class-pro-files.php' );
+		if ( 1 !== count( $pro ) ) {
+			return;
+		}
+		$file = (string) $pro[0];
+		if ( ! doing_action( 'uninstall_' . basename( dirname( $file, 3 ) ) . '/zinn-seo.php' ) ) {
+			return;
+		}
+		require_once $file;
+		Pro\Pro_Files::uninstall();
+		if ( ! is_multisite() ) {
+			self::drop_copies();
+			return;
+		}
+		$sites = get_sites(
+			array(
+				'fields' => 'ids',
+				'number' => 0,
+			)
+		);
+		foreach ( $sites as $site_id ) {
+			switch_to_blog( (int) $site_id );
+			self::drop_copies();
+			restore_current_blog();
+		}
+	}
+
+	/**
+	 * Drop the Update Guard's test copies of the database this site still knows of (Pro, zs-775).
+	 *
+	 * @return void
+	 */
+	private static function drop_copies(): void {
+		global $wpdb;
+		$copies = get_option( 'zseo_guard_copies', array() );
+		foreach ( array_keys( is_array( $copies ) ? $copies : array() ) as $prefix ) {
+			if ( 1 === preg_match( '/^zg[a-z0-9]{6}_$/', (string) $prefix ) ) {
+				// phpcs:ignore WordPress.DB.DirectDatabaseQuery -- the names of the plugin's own temporary copies; there is no API for it.
+				foreach ( (array) $wpdb->get_col( $wpdb->prepare( 'SHOW TABLES LIKE %s', $wpdb->esc_like( (string) $prefix ) . '%' ) ) as $table ) {
+					$wpdb->query( $wpdb->prepare( 'DROP TABLE IF EXISTS %i', (string) $table ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery, WordPress.DB.DirectDatabaseSchemaChange -- the plugin's own temporary copy of the database.
+				}
+			}
+		}
+		delete_option( 'zseo_guard_copies' );
 	}
 
 	/**
@@ -54,6 +132,7 @@ final class Uninstall {
 	 * @return void
 	 */
 	public static function clean_site(): void {
+		Settings::flush(); // On a network each site has settings of its own: never those of the site before.
 		$settings = get_option( Settings::OPTION, array() );
 		if ( is_array( $settings ) && ! empty( $settings['keep_data'] ) ) {
 			return;
@@ -64,21 +143,14 @@ final class Uninstall {
 		if ( is_array( get_option( 'zseo_connect' ) ) && is_readable( $connection ) ) {
 			require_once __DIR__ . '/modules/connect/class-client.php';
 			require_once $connection;
+			AdminKit\Crypto::forget(); // Its key too: with the first site's key no other site's token can be read, and it would stay valid.
 			\ZinnDigital\ZinnSEO\Connect\Connection::disconnect();
 		}
+		// The Update Guard's test copies (Pro, zs-775), while the list of them is still there.
+		self::drop_copies();
 		global $wpdb;
 
 		// phpcs:disable WordPress.DB.DirectDatabaseQuery -- uninstall removes whole key families; there is no API for a LIKE delete and nothing to cache.
-		// The Update Guard's test copies (Pro, zs-775): the database copies it still knows of, its
-		// staging folder, and its must-use loader with the watch list.
-		$copies = get_option( 'zseo_guard_copies', array() );
-		foreach ( array_keys( is_array( $copies ) ? $copies : array() ) as $prefix ) {
-			if ( 1 === preg_match( '/^zg[a-z0-9]{6}_$/', (string) $prefix ) ) {
-				foreach ( (array) $wpdb->get_col( $wpdb->prepare( 'SHOW TABLES LIKE %s', $wpdb->esc_like( (string) $prefix ) . '%' ) ) as $table ) {
-					$wpdb->query( $wpdb->prepare( 'DROP TABLE IF EXISTS %i', (string) $table ) ); // phpcs:ignore WordPress.DB.DirectDatabaseSchemaChange -- the plugin's own temporary copies.
-				}
-			}
-		}
 		// The files Pro keeps outside uploads (its staging folder, must-use loader, fast-redirects
 		// file) are removed by Pro itself: the free plugin never touches those folders (R003).
 		$pro_files = __DIR__ . '/pro__premium_only/class-pro-files.php';
@@ -122,7 +194,7 @@ final class Uninstall {
 		$crons = _get_cron_array();
 		foreach ( (array) $crons as $events ) {
 			foreach ( array_keys( (array) $events ) as $hook ) {
-				if ( 0 === strpos( (string) $hook, 'zseo_' ) ) {
+				if ( 0 === strpos( (string) $hook, 'zseo_' ) || 'zinn_seo_pro_rank_sync' === $hook ) {
 					wp_clear_scheduled_hook( (string) $hook );
 				}
 			}
@@ -259,8 +331,8 @@ final class Uninstall {
 			$shapes['zd-private/sm'] = '/^$/';
 		}
 		// The redirect index: `zd-private/rd/<shard>.json`, `regex.json`.
-		$shapes['zd-private/rd'] = '/^(([a-f0-9]{3}|regex)\.json(\.[A-Za-z0-9]{6}\.tmp)?|index\.php)$/';
-		$shapes['zd-private']    = '/^([a-z0-9]{32}\.csv|index\.php|\.htaccess)$/';
+		$shapes['zd-private/rd'] = '/^(([a-f0-9]{3}|regex)\.json(\.[A-Za-z0-9]{6}\.tmp)?|index\.(php|html))$/';
+		$shapes['zd-private']    = '/^([a-z0-9]{32}\.csv|index\.(php|html)|\.htaccess)$/';
 		// The Pro `.htaccess` block (between its own markers only).
 		$htaccess = ABSPATH . '.htaccess';
 		if ( is_readable( $htaccess ) && is_writable( $htaccess ) ) { // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_is_writable -- the site's own .htaccess.

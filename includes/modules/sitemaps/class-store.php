@@ -137,7 +137,7 @@ final class Store {
 			return '';
 		}
 		if ( ! file_exists( $private . '/.htaccess' ) ) {
-			file_put_contents( $private . '/index.php', "<?php\n// Silence.\n" ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents -- our own folder.
+			\ZinnDigital\ZinnSEO\Quiet_Folder::close( $private );
 			file_put_contents( $private . '/.htaccess', "Require all denied\nDeny from all\n" ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents -- our own folder.
 		}
 

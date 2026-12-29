@@ -394,6 +394,9 @@ final class Smartcrawl extends Source {
 			'x_cards'          => ! empty( $social['twitter-card-enable'] ) && ! empty( $o['twitter-active-post'] ),
 			'x_card'           => 'summary' === $s( $social, 'twitter-card-type' ) ? 'summary' : 'summary_large_image',
 			'x_site'           => $handle,
+			// It leaves a product's shared image to WooCommerce, which (11.4 and later) states the
+			// file type too. Ours takes that image's place, so it states the type as well.
+			'social_extras'    => array( 'image_type' ),
 			'fb_app_id'        => $s( $social, 'fb-app-id' ),
 			'identity_type'    => $person ? 'person' : 'organization',
 			'identity_name'    => $person ? $s( $social, 'override_name' ) : $s( $social, 'organization_name' ),

@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Zinn® SEO 1.0.6\n"
+"Project-Id-Version: Zinn® SEO 1.0.10\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zinn-seo\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-23T21:38:19+00:00\n"
+"POT-Creation-Date: 2026-12-28T20:43:41+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: zinn-seo\n"
@@ -113,7 +113,7 @@ msgstr ""
 #: src/agency/PagesScreen.js:183
 #: src/ai/WriteTab.js:48
 #: src/editor/AgentBox.js:52
-#: src/editor/index.js:378
+#: src/editor/index.js:379
 #: src/search/InsightsTabs.js:104
 msgid "SEO title"
 msgstr ""
@@ -142,7 +142,7 @@ msgstr ""
 #: src/agency/PagesScreen.js:190
 #: src/ai/WriteTab.js:49
 #: src/editor/AgentBox.js:53
-#: src/editor/index.js:385
+#: src/editor/index.js:386
 #: src/search/InsightsTabs.js:107
 msgid "Meta description"
 msgstr ""
@@ -161,7 +161,7 @@ msgstr ""
 #: src/admin/BulkScreen.js:1066
 #: src/admin/CommandPalette.js:180
 #: src/admin/p6/pure.js:61
-#: src/editor/index.js:430
+#: src/editor/index.js:431
 msgid "Canonical address"
 msgstr ""
 
@@ -658,6 +658,7 @@ msgstr ""
 #: includes/modules/blocks/blocks/class-local-business.php:44
 #: includes/modules/blocks/blocks/class-local-business.php:79
 #: includes/modules/blocks/blocks/class-review.php:46
+#: includes/modules/import/class-default-hours.php:120
 #: includes/modules/schema/class-rich-rules.php:158
 #: includes/pro__premium_only/modules/schema-pro/class-types.php:382
 #: src/admin/p7/IntegrationsScreen.js:50
@@ -725,7 +726,7 @@ msgstr ""
 #: includes/admin-kit/class-matrix.php:941
 #: src/admin/TemplateInput.js:166
 #: src/editor/analysis/AnalysisPanel.js:1050
-#: src/editor/index.js:343
+#: src/editor/index.js:344
 msgid "Search result preview"
 msgstr ""
 
@@ -927,7 +928,7 @@ msgstr ""
 #: includes/pro__premium_only/modules/lock/module.php:17
 #: src/admin/p5/ProtectionScreen.js:29
 #: src/admin/p5/ProtectionScreen.js:490
-#: src/editor/index.js:638
+#: src/editor/index.js:639
 msgid "SEO lock"
 msgstr ""
 
@@ -1904,7 +1905,7 @@ msgid "Bulk editing"
 msgstr ""
 
 #: includes/admin-kit/class-matrix.php:1219
-#: includes/modules/llms/class-llms.php:371
+#: includes/modules/llms/class-llms.php:404
 #: includes/pro__premium_only/integrations/multisite/class-network.php:552
 #: src/admin/DiscoveryScreen.js:22
 msgid "Sitemaps"
@@ -1933,7 +1934,7 @@ msgstr ""
 #: src/admin/index.js:429
 #: src/admin/SchemaScreen.js:179
 #: src/editor/AiPanel.js:350
-#: src/editor/index.js:657
+#: src/editor/index.js:658
 #: src/elementor/index.js:87
 msgid "Structured data"
 msgstr ""
@@ -2710,7 +2711,7 @@ msgstr ""
 #: includes/modules/notices/class-notices.php:639
 #: includes/modules/redirects/class-redirects.php:177
 #: includes/modules/site-search/class-site-search.php:252
-#: includes/pro__premium_only/class-lapse.php:498
+#: includes/pro__premium_only/class-lapse.php:502
 #: includes/pro__premium_only/modules/csv/class-csv-rest.php:186
 #: includes/pro__premium_only/modules/redirects-pro/class-redirects-pro.php:193
 #: includes/pro__premium_only/modules/social-cards/class-cards.php:582
@@ -3048,8 +3049,8 @@ msgid "Notices from Zinn® (credit, paused checks)"
 msgstr ""
 
 #: includes/class-alert-mail.php:119
-#: includes/pro__premium_only/modules/site-care/class-care.php:186
-#: includes/pro__premium_only/modules/site-care/class-care.php:203
+#: includes/pro__premium_only/modules/site-care/class-care.php:187
+#: includes/pro__premium_only/modules/site-care/class-care.php:204
 msgid "--- Technical details (for you or your developer) ---"
 msgstr ""
 
@@ -3139,6 +3140,32 @@ msgstr ""
 msgid "SEO Editor"
 msgstr ""
 
+#: includes/class-code-cache.php:364
+msgid "Zinn® SEO was just updated. While its files were being replaced, a few pages were shown without its SEO data for up to a minute. It is running again and nothing was lost."
+msgstr ""
+
+#. translators: placeholders are filled by the licensing SDK (names, versions, links); keep each one.
+#: includes/class-freemius-i18n.php:86
+#: includes/freemius-strings.php:2493
+#: includes/freemius-strings.php:5349
+#, php-format
+msgid "Thanks %s!"
+msgstr ""
+
+#. translators: placeholders are filled by the licensing SDK (names, versions, links); keep each one.
+#: includes/class-freemius-i18n.php:89
+#: includes/freemius-strings.php:5958
+#: includes/freemius-strings.php:5964
+#, php-format
+msgid "You should receive a confirmation email for %1$s to your mailbox at %2$s. Please make sure you click the button in that email to %3$s."
+msgstr ""
+
+#: includes/class-freemius-i18n.php:92
+#: includes/freemius-strings.php:634
+#: includes/freemius-strings.php:6135
+msgid "complete the opt-in"
+msgstr ""
+
 #: includes/class-guide.php:385
 #: includes/pro__premium_only/integrations/builders/class-panel.php:331
 #: src/admin/nav/SideNav.js:385
@@ -3150,8 +3177,8 @@ msgstr ""
 #: src/offers/OrderFlow.js:453
 #: src/offers/ServicesScreen.js:196
 #: src/offers/ServicesScreen.js:363
-#: src/search/Connect.js:188
-#: src/search/Connect.js:377
+#: src/search/Connect.js:194
+#: src/search/Connect.js:383
 #: src/tools/KeywordFinder.js:361
 #: src/tools/parts.js:35
 msgid "(opens in a new tab)"
@@ -3195,7 +3222,7 @@ msgid "A step of this job ended the request before it finished (something on the
 msgstr ""
 
 #. translators: %d: how many steps.
-#: includes/class-jobs.php:1424
+#: includes/class-jobs.php:1433
 #, php-format
 msgid "The job stopped: %d steps in a row ended the request before they finished (something on the site stops PHP). Resume it once that is fixed."
 msgstr ""
@@ -3326,7 +3353,7 @@ msgstr ""
 #: src/admin/SettingsScreen.js:402
 #: src/admin/setupSteps.js:179
 #: src/admin/x1a/ScheduledTab.js:24
-#: src/editor/index.js:449
+#: src/editor/index.js:450
 msgid "Search engines"
 msgstr ""
 
@@ -4239,11 +4266,6 @@ msgstr ""
 #: includes/freemius-strings.php:630
 #: includes/freemius-strings.php:3595
 msgid "Compatible up to"
-msgstr ""
-
-#: includes/freemius-strings.php:634
-#: includes/freemius-strings.php:6135
-msgid "complete the opt-in"
 msgstr ""
 
 #: includes/freemius-strings.php:638
@@ -6718,13 +6740,6 @@ msgstr ""
 msgid "Thanks, please wait"
 msgstr ""
 
-#. translators: placeholders are filled by the licensing SDK (names, versions, links); keep each one.
-#: includes/freemius-strings.php:2493
-#: includes/freemius-strings.php:5349
-#, php-format
-msgid "Thanks %s!"
-msgstr ""
-
 #: includes/freemius-strings.php:2497
 #: includes/freemius-strings.php:5417
 msgid "The following products'"
@@ -7450,13 +7465,6 @@ msgstr ""
 msgid "Yes, %2$s is a duplicate of %4$s for the purpose of testing, staging, or development."
 msgstr ""
 
-#. translators: placeholders are filled by the licensing SDK (names, versions, links); keep each one.
-#: includes/freemius-strings.php:5958
-#: includes/freemius-strings.php:5964
-#, php-format
-msgid "You should receive a confirmation email for %1$s to your mailbox at %2$s. Please make sure you click the button in that email to %3$s."
-msgstr ""
-
 #: includes/freemius-strings.php:6145
 msgid "days"
 msgstr ""
@@ -8008,60 +8016,65 @@ msgstr ""
 msgid "Unknown tool."
 msgstr ""
 
-#: includes/mcp-kit/class-server.php:363
-#: src/mcp-kit/McpPanel.js:112
+#: includes/mcp-kit/class-server.php:364
+#: src/mcp-kit/McpPanel.js:114
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr ""
 
-#: includes/mcp-kit/class-server.php:365
-#: src/mcp-kit/McpPanel.js:130
+#: includes/mcp-kit/class-server.php:366
+#: src/mcp-kit/McpPanel.js:118
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr ""
+
+#: includes/mcp-kit/class-server.php:369
+#: src/mcp-kit/McpPanel.js:136
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr ""
 
-#: includes/mcp-kit/class-server.php:371
-#: src/mcp-kit/McpPanel.js:119
+#: includes/mcp-kit/class-server.php:375
+#: src/mcp-kit/McpPanel.js:125
 msgid "Allow AI agents (MCP)"
 msgstr ""
 
-#: includes/mcp-kit/class-server.php:373
-#: src/mcp-kit/McpPanel.js:120
-msgid "Off: the tools below and their REST routes are not registered at all."
+#: includes/mcp-kit/class-server.php:377
+#: src/mcp-kit/McpPanel.js:126
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
 msgstr ""
 
-#: includes/mcp-kit/class-server.php:378
-#: src/mcp-kit/McpPanel.js:141
+#: includes/mcp-kit/class-server.php:382
+#: src/mcp-kit/McpPanel.js:147
 msgid "Connection address (MCP endpoint)"
 msgstr ""
 
-#: includes/mcp-kit/class-server.php:384
-#: src/mcp-kit/McpPanel.js:159
+#: includes/mcp-kit/class-server.php:388
+#: src/mcp-kit/McpPanel.js:165
 msgid "Create an application password for your user"
 msgstr ""
 
-#: includes/mcp-kit/class-server.php:385
-#: src/mcp-kit/McpPanel.js:166
+#: includes/mcp-kit/class-server.php:389
+#: src/mcp-kit/McpPanel.js:172
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr ""
 
-#: includes/mcp-kit/class-server.php:387
-#: src/mcp-kit/McpPanel.js:176
+#: includes/mcp-kit/class-server.php:391
+#: src/mcp-kit/McpPanel.js:182
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr ""
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
-#: src/mcp-kit/McpPanel.js:184
+#: includes/mcp-kit/class-server.php:395
+#: src/mcp-kit/McpPanel.js:190
 #, php-format,js-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr ""
 
-#: includes/mcp-kit/class-server.php:402
-#: src/mcp-kit/McpPanel.js:203
+#: includes/mcp-kit/class-server.php:406
+#: src/mcp-kit/McpPanel.js:209
 msgid "User guide: AI agents and MCP"
 msgstr ""
 
-#: includes/mcp-kit/class-server.php:405
-#: src/mcp-kit/McpPanel.js:213
+#: includes/mcp-kit/class-server.php:409
+#: src/mcp-kit/McpPanel.js:219
 msgid "Developer docs: abilities, REST and MCP"
 msgstr ""
 
@@ -8344,21 +8357,21 @@ msgid "AI on this site is paid with Zinn® credits, and your account is not allo
 msgstr ""
 
 #. translators: %s: an AI task's id.
-#: includes/modules/ai/class-ai.php:81
+#: includes/modules/ai/class-ai.php:82
 #, php-format
 msgid "There is no AI task called %s."
 msgstr ""
 
-#: includes/modules/ai/class-ai.php:84
+#: includes/modules/ai/class-ai.php:85
 msgid "This AI feature is part of Zinn® SEO Pro."
 msgstr ""
 
-#: includes/modules/ai/class-ai.php:180
-#: includes/modules/ai/class-ai.php:291
+#: includes/modules/ai/class-ai.php:181
+#: includes/modules/ai/class-ai.php:292
 msgid "The AI request failed for a reason we could not identify. Try again."
 msgstr ""
 
-#: includes/modules/ai/class-ai.php:260
+#: includes/modules/ai/class-ai.php:261
 msgid "The AI did not answer for this item. Try it again on its own."
 msgstr ""
 
@@ -9165,7 +9178,7 @@ msgstr ""
 
 #: includes/modules/blocks/blocks/class-author-box.php:131
 #: includes/modules/social/class-rank-math-tags.php:104
-#: includes/modules/social/class-social.php:477
+#: includes/modules/social/class-social.php:500
 msgid "Written by"
 msgstr ""
 
@@ -9188,6 +9201,7 @@ msgstr ""
 #: includes/modules/blocks/blocks/class-breadcrumbs.php:60
 #: includes/modules/blocks/class-trail.php:82
 #: includes/modules/blocks/class-trail.php:102
+#: includes/modules/llms/class-llms.php:272
 msgid "Home"
 msgstr ""
 
@@ -9795,8 +9809,8 @@ msgstr ""
 #: src/admin/AppearanceScreen.js:514
 #: src/admin/x1c/WriterTab.js:180
 #: src/editor/X1aFields.js:165
-#: src/search/Connect.js:321
-#: src/search/Connect.js:348
+#: src/search/Connect.js:327
+#: src/search/Connect.js:354
 msgid "None"
 msgstr ""
 
@@ -10099,12 +10113,12 @@ msgid "When the content was last reviewed by an expert (YYYY-MM-DD)."
 msgstr ""
 
 #: includes/modules/blocks/class-blocks.php:87
-#: src/editor/index.js:441
+#: src/editor/index.js:442
 msgid "Name in breadcrumbs"
 msgstr ""
 
 #: includes/modules/blocks/class-blocks.php:89
-#: src/editor/index.js:442
+#: src/editor/index.js:443
 msgid "Empty: the title."
 msgstr ""
 
@@ -10302,6 +10316,8 @@ msgstr ""
 
 #: includes/modules/conflicts/class-conflicts.php:856
 #: includes/modules/fixit/class-fixit.php:309
+#: includes/modules/import/class-import.php:1142
+#: includes/pro__premium_only/modules/site-care/class-errors.php:1042
 msgid "Only an administrator can change this."
 msgstr ""
 
@@ -10527,16 +10543,16 @@ msgstr ""
 msgid "That could not be done. Check what you entered and try again."
 msgstr ""
 
-#: includes/modules/connect/class-connection.php:231
+#: includes/modules/connect/class-connection.php:241
 msgid "Enter the e-mail address your account should use."
 msgstr ""
 
-#: includes/modules/connect/class-connection.php:258
+#: includes/modules/connect/class-connection.php:268
 msgid "Tick the box to agree before connecting. Nothing is sent until you do."
 msgstr ""
 
-#: includes/modules/connect/class-connection.php:273
-#: includes/modules/connect/class-connection.php:333
+#: includes/modules/connect/class-connection.php:283
+#: includes/modules/connect/class-connection.php:343
 msgid "Zinn® answered, but not with something this plugin understands. Nothing was saved. Please try again."
 msgstr ""
 
@@ -11011,63 +11027,63 @@ msgstr ""
 msgid "One list of everything worth fixing across the site, most important first, with a time estimate and a one-click fix or a link to exactly where to fix it."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:180
+#: includes/modules/gsc/class-google.php:185
 msgid "Google's sign-in page could not be opened. Please try again."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:256
+#: includes/modules/gsc/class-google.php:265
 msgid "Connect this site to your free Zinn® account first; then connect Google."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:318
+#: includes/modules/gsc/class-google.php:327
 msgid "Google is not connected yet. Press Connect Google to see your searches here."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:322
+#: includes/modules/gsc/class-google.php:331
 msgid "Google stopped accepting this site's sign-in (it was removed or expired). Press Connect Google again — nothing else is lost."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:324
+#: includes/modules/gsc/class-google.php:333
 msgid "Choose which Search Console property is this site first."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:326
+#: includes/modules/gsc/class-google.php:335
 msgid "Choose which Business Profile location is this business first."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:329
+#: includes/modules/gsc/class-google.php:338
 msgid "Google was not given permission for this. Press Connect Google again and leave its box ticked."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:332
+#: includes/modules/gsc/class-google.php:341
 msgid "The Google account you connected cannot see this property. Connect the account that owns it, or ask its owner to add you in Search Console."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:334
+#: includes/modules/gsc/class-google.php:343
 msgid "That property is for another website. Choose the one that covers this site's address."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:336
+#: includes/modules/gsc/class-google.php:345
 msgid "The Google account you connected does not manage that business."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:338
+#: includes/modules/gsc/class-google.php:347
 msgid "This part of Google is not switched on for Zinn® SEO yet. Nothing is wrong with your account — it starts working as soon as we switch it on."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:340
+#: includes/modules/gsc/class-google.php:349
 msgid "Google has not opened Business Profile access for Zinn® SEO yet. Nothing is wrong with your account — it starts working once Google approves it."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:342
+#: includes/modules/gsc/class-google.php:351
 msgid "Google did not answer just now. Try again in a few minutes."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:344
+#: includes/modules/gsc/class-google.php:353
 msgid "Google asked us to slow down for a moment. Try again in a minute."
 msgstr ""
 
-#: includes/modules/gsc/class-google.php:346
+#: includes/modules/gsc/class-google.php:355
 msgid "Google could not use that request. Change the dates or filters and try again."
 msgstr ""
 
@@ -11151,7 +11167,7 @@ msgstr ""
 
 #: includes/modules/head/class-editor.php:369
 #: includes/modules/head/class-editor.php:608
-#: src/editor/index.js:596
+#: src/editor/index.js:597
 msgid "Search and social"
 msgstr ""
 
@@ -11163,7 +11179,7 @@ msgstr ""
 
 #: includes/modules/head/class-editor.php:483
 #: src/editor/index.js:47
-#: src/editor/index.js:403
+#: src/editor/index.js:404
 msgid "Hide from search results (noindex)"
 msgstr ""
 
@@ -11370,8 +11386,8 @@ msgid "Comparing every page with the other SEO plugin"
 msgstr ""
 
 #: includes/modules/import/class-check.php:80
-#: includes/modules/import/class-switcher.php:105
-#: includes/modules/import/class-switcher.php:243
+#: includes/modules/import/class-switcher.php:158
+#: includes/modules/import/class-switcher.php:297
 msgid "Start with an import."
 msgstr ""
 
@@ -11423,69 +11439,84 @@ msgstr ""
 msgid "Compare the pages first."
 msgstr ""
 
-#: includes/modules/import/class-import.php:160
+#: includes/modules/import/class-default-hours.php:110
+msgid "Zinn® SEO no longer publishes the opening hours 09:00 to 17:00 for all seven days. They came from the first settings of Rank Math, not from you. If they are right for your business, enter them again."
+msgstr ""
+
+#: includes/modules/import/class-default-hours.php:112
+msgid "Zinn® SEO publishes the opening hours 09:00 to 17:00 for all seven days. Rank Math fills these in by itself, so they may not be yours. Please check them, and change or empty them if they are wrong."
+msgstr ""
+
+#: includes/modules/import/class-default-hours.php:122
+#: includes/modules/notices/class-notices.php:600
+#: src/admin/p4/FixitScreen.js:218
+#: src/tools/CreditsScreen.js:561
+msgid "Dismiss"
+msgstr ""
+
+#: includes/modules/import/class-import.php:163
 msgid "Importing from another SEO plugin"
 msgstr ""
 
-#: includes/modules/import/class-import.php:161
+#: includes/modules/import/class-import.php:164
 msgid "Undoing an import"
 msgstr ""
 
 #. translators: %s: the name of another SEO plugin.
-#: includes/modules/import/class-import.php:193
+#: includes/modules/import/class-import.php:197
 #, php-format
 msgid "Zinn® SEO is now reading the titles, descriptions and settings %s stored, so your pages say what they said before it was switched off."
 msgstr ""
 
-#: includes/modules/import/class-import.php:198
+#: includes/modules/import/class-import.php:202
 msgid "Copy them into Zinn® SEO"
 msgstr ""
 
-#: includes/modules/import/class-import.php:395
-#: includes/modules/import/class-import.php:487
+#: includes/modules/import/class-import.php:399
+#: includes/modules/import/class-import.php:491
 #: includes/modules/import/class-preflight.php:100
 msgid "There is nothing from that plugin on this site."
 msgstr ""
 
-#: includes/modules/import/class-import.php:399
+#: includes/modules/import/class-import.php:403
 msgid "Another import was started here. Undo it first, or finish it."
 msgstr ""
 
-#: includes/modules/import/class-import.php:490
+#: includes/modules/import/class-import.php:494
 msgid "The change history is not available, so an import could not be undone. Switch the bulk editor on first."
 msgstr ""
 
-#: includes/modules/import/class-import.php:494
+#: includes/modules/import/class-import.php:498
 msgid "An import is already running."
 msgstr ""
 
 #. translators: %s: the name of another SEO plugin.
-#: includes/modules/import/class-import.php:523
+#: includes/modules/import/class-import.php:527
 #, php-format
 msgid "Imported from %s"
 msgstr ""
 
-#: includes/modules/import/class-import.php:645
+#: includes/modules/import/class-import.php:649
 msgid "The plugin this import reads from is no longer known here."
 msgstr ""
 
-#: includes/modules/import/class-import.php:1070
+#: includes/modules/import/class-import.php:1074
 msgid "Data was already copied. Use \"Undo the import\" to take it back."
 msgstr ""
 
-#: includes/modules/import/class-import.php:1132
+#: includes/modules/import/class-import.php:1136
 msgid "Nothing was imported here."
 msgstr ""
 
-#: includes/modules/import/class-import.php:1289
+#: includes/modules/import/class-import.php:1364
 msgid "Nothing was copied yet, so there is no move to report."
 msgstr ""
 
-#: includes/modules/import/class-import.php:1293
+#: includes/modules/import/class-import.php:1368
 msgid "The ticket reference must look like ZT-ABC123."
 msgstr ""
 
-#: includes/modules/import/class-import.php:1297
+#: includes/modules/import/class-import.php:1372
 msgid "The ticket link must be the ticket on app.zinndigital.com."
 msgstr ""
 
@@ -11559,47 +11590,56 @@ msgstr ""
 msgid "%s is active for the whole network. Everything can be brought over here, and a network administrator switches it off for every site at once."
 msgstr ""
 
-#: includes/modules/import/class-switcher.php:55
+#: includes/modules/import/class-switcher.php:64
 msgid "Checking the pages after the switch"
 msgstr ""
 
+#: includes/modules/import/class-switcher.php:108
+#: includes/modules/import/class-switcher.php:434
+#: includes/modules/import/class-switcher.php:440
+#: src/admin/x1a/ConflictsTab.js:173
+#: src/editor/optimiser/OptimiserPanel.js:391
+#: src/toolbox/tabs/SearchTabs.js:630
+msgid "could not be read"
+msgstr ""
+
 #. translators: %s: the name of another SEO plugin.
-#: includes/modules/import/class-switcher.php:110
+#: includes/modules/import/class-switcher.php:163
 #: src/admin/p6/ImportScreen.js:1223
 #, php-format,js-format
 msgid "%s is already switched off."
 msgstr ""
 
-#: includes/modules/import/class-switcher.php:113
+#: includes/modules/import/class-switcher.php:166
 msgid "The switch is already under way."
 msgstr ""
 
-#: includes/modules/import/class-switcher.php:116
+#: includes/modules/import/class-switcher.php:169
 msgid "The pages have not been compared, or differences are still open. Compare them, then fix or accept what differs."
 msgstr ""
 
 #. translators: %s: the name of another SEO plugin.
-#: includes/modules/import/class-switcher.php:133
+#: includes/modules/import/class-switcher.php:186
 #, php-format
 msgid "%s is active for the whole network. A network administrator switches it off for every site at once on the network's Plugins screen."
 msgstr ""
 
-#: includes/modules/import/class-switcher.php:137
+#: includes/modules/import/class-switcher.php:190
 msgid "You are not allowed to deactivate plugins on this site."
 msgstr ""
 
-#: includes/modules/import/class-switcher.php:184
+#: includes/modules/import/class-switcher.php:238
 msgid "The home page could not be read before the switch, so nothing was switched off. Try again in a moment."
 msgstr ""
 
-#: includes/modules/import/class-switcher.php:186
-#: includes/modules/import/class-switcher.php:260
+#: includes/modules/import/class-switcher.php:240
+#: includes/modules/import/class-switcher.php:326
 msgid "The plugin could not be deactivated, so it stays active."
 msgstr ""
 
-#: includes/modules/import/class-switcher.php:188
-#: includes/modules/import/class-switcher.php:214
-#: includes/modules/import/class-switcher.php:228
+#: includes/modules/import/class-switcher.php:242
+#: includes/modules/import/class-switcher.php:268
+#: includes/modules/import/class-switcher.php:282
 msgid "The sitemaps could not be built, so nothing was switched off. Build them under Sitemaps, then try again."
 msgstr ""
 
@@ -11664,8 +11704,8 @@ msgstr ""
 #. translators: %d: page number.
 #. translators: 1: current page, 2: number of pages.
 #: includes/modules/import/sources/class-aioseo.php:765
-#: includes/modules/import/sources/class-rank-math.php:156
-#: includes/modules/import/sources/class-smartcrawl.php:494
+#: includes/modules/import/sources/class-rank-math.php:163
+#: includes/modules/import/sources/class-smartcrawl.php:497
 #: includes/modules/import/sources/class-yoast.php:467
 #: includes/modules/templates/class-resolver.php:527
 #: includes/modules/templates/class-resolver.php:543
@@ -11682,20 +11722,20 @@ msgid "Link Whisper's link suggestions and reports are worked out again here fro
 msgstr ""
 
 #. translators: %s: tag name. Same wording as WooCommerce's own trail.
-#: includes/modules/import/sources/class-rank-math.php:193
+#: includes/modules/import/sources/class-rank-math.php:200
 #, php-format
 msgid "Products tagged &ldquo;%s&rdquo;"
 msgstr ""
 
-#: includes/modules/import/sources/class-rank-math.php:948
+#: includes/modules/import/sources/class-rank-math.php:973
 msgid "SEO scores are worked out again by Zinn® SEO rather than copied."
 msgstr ""
 
-#: includes/modules/import/sources/class-rank-math.php:949
+#: includes/modules/import/sources/class-rank-math.php:974
 msgid "Recipes, events, products, courses and the other types Rank Math stored for a page are copied with their details. Zinn® SEO Pro shows them to search engines and lets you edit them; without it they are kept, ready for the day you switch it on."
 msgstr ""
 
-#: includes/modules/import/sources/class-rank-math.php:953
+#: includes/modules/import/sources/class-rank-math.php:978
 msgid "Rank Math redirects date archives to the home page. Here they stay reachable but are kept out of search results (noindex)."
 msgstr ""
 
@@ -11711,27 +11751,27 @@ msgstr ""
 msgid "Recipes, events, products, courses and the other types set for a page with SEOPress Pro are copied with their details. Zinn® SEO Pro shows them to search engines and lets you edit them; without it they are kept, ready for the day you switch it on."
 msgstr ""
 
-#: includes/modules/import/sources/class-slim-seo.php:369
+#: includes/modules/import/sources/class-slim-seo.php:370
 msgid "Slim SEO writes each description from the page's text as the page is shown. \"Keep exactly what it showed\" stores those words for every page; without it Zinn® SEO writes its own from the same text."
 msgstr ""
 
-#: includes/modules/import/sources/class-slim-seo.php:379
+#: includes/modules/import/sources/class-slim-seo.php:380
 msgid "Slim SEO redirects the author archive of a site with one user to the home page. Here it stays reachable but is kept out of search results (noindex)."
 msgstr ""
 
-#: includes/modules/import/sources/class-smartcrawl.php:520
+#: includes/modules/import/sources/class-smartcrawl.php:523
 msgid "SEO and readability analysis results are worked out again by Zinn® SEO rather than copied."
 msgstr ""
 
-#: includes/modules/import/sources/class-squirrly.php:578
+#: includes/modules/import/sources/class-squirrly.php:593
 msgid "Focus pages, briefcase keywords and audit scores live in your Squirrly account, not on this site, and are not copied."
 msgstr ""
 
-#: includes/modules/import/sources/class-squirrly.php:581
+#: includes/modules/import/sources/class-squirrly.php:596
 msgid "Squirrly's \"METAs\" feature is switched off, so the titles and descriptions stored in it are not what this site shows. They are not copied: switch the feature on in Squirrly first if you want them."
 msgstr ""
 
-#: includes/modules/import/sources/class-surerank.php:383
+#: includes/modules/import/sources/class-surerank.php:384
 msgid "SureRank's structured data rules and its AI content settings are not copied: Zinn® SEO builds structured data for every page from its own settings."
 msgstr ""
 
@@ -11885,7 +11925,7 @@ msgstr ""
 #: includes/modules/inspector/class-inspector.php:136
 #: includes/pro__premium_only/integrations/builders/class-panel.php:113
 #: includes/pro__premium_only/modules/news/class-news.php:419
-#: src/search/Connect.js:263
+#: src/search/Connect.js:269
 msgid "Close"
 msgstr ""
 
@@ -11915,7 +11955,7 @@ msgstr ""
 #: includes/modules/inspector/class-inspector.php:147
 #: src/admin/BulkScreen.js:395
 #: src/admin/BulkScreen.js:1075
-#: src/editor/index.js:476
+#: src/editor/index.js:477
 msgid "When shared"
 msgstr ""
 
@@ -12050,15 +12090,15 @@ msgstr ""
 msgid "Which page links to which, suggestions of the links to add while you write, pages nothing links to, rules for nofollow, sponsored and new-tab links, and breadcrumbs for themes."
 msgstr ""
 
-#: includes/modules/llms/class-llms.php:286
+#: includes/modules/llms/class-llms.php:318
 msgid "Key pages"
 msgstr ""
 
-#: includes/modules/llms/class-llms.php:374
+#: includes/modules/llms/class-llms.php:407
 msgid "XML Sitemap"
 msgstr ""
 
-#: includes/modules/llms/class-llms.php:442
+#: includes/modules/llms/class-llms.php:475
 msgid "Other languages"
 msgstr ""
 
@@ -15878,7 +15918,7 @@ msgid "Runs one edge action (what): purge, deploy the redirects or the crawler r
 msgstr ""
 
 #: includes/modules/mcp/class-rest-map.php:5418
-#: src/search/Connect.js:389
+#: src/search/Connect.js:395
 msgid "Disconnect Google"
 msgstr ""
 
@@ -17108,12 +17148,6 @@ msgstr[1] ""
 msgid "See what to do"
 msgstr ""
 
-#: includes/modules/notices/class-notices.php:600
-#: src/admin/p4/FixitScreen.js:218
-#: src/tools/CreditsScreen.js:561
-msgid "Dismiss"
-msgstr ""
-
 #: includes/modules/notices/module.php:17
 msgid "Notices and alerts"
 msgstr ""
@@ -18194,7 +18228,7 @@ msgstr ""
 msgid "The uploads folder cannot be written, so the file cannot be kept for importing."
 msgstr ""
 
-#: includes/modules/redirects/class-index.php:368
+#: includes/modules/redirects/class-index.php:371
 msgid "Writing the redirect index"
 msgstr ""
 
@@ -19163,104 +19197,104 @@ msgstr ""
 msgid "TikTok username"
 msgstr ""
 
-#: includes/modules/social/class-social.php:862
+#: includes/modules/social/class-social.php:885
 #: src/admin/BulkScreen.js:400
 #: src/admin/p6/pure.js:63
 #: src/admin/x1a/ScheduledTab.js:27
-#: src/editor/index.js:480
+#: src/editor/index.js:481
 msgid "Title when shared"
 msgstr ""
 
-#: includes/modules/social/class-social.php:866
+#: includes/modules/social/class-social.php:889
 #: src/admin/BulkScreen.js:407
 #: src/admin/p6/pure.js:64
 #: src/admin/x1a/ScheduledTab.js:28
-#: src/editor/index.js:487
+#: src/editor/index.js:488
 msgid "Text when shared"
 msgstr ""
 
-#: includes/modules/social/class-social.php:870
+#: includes/modules/social/class-social.php:893
 #: src/admin/p6/pure.js:65
-#: src/editor/index.js:494
+#: src/editor/index.js:495
 msgid "Image when shared"
 msgstr ""
 
-#: includes/modules/social/class-social.php:872
+#: includes/modules/social/class-social.php:895
 msgid "Best at 1200 × 630 pixels. Empty: the featured image, then the first image in the text, then the site default."
 msgstr ""
 
-#: includes/modules/social/class-social.php:875
-#: src/editor/index.js:501
+#: includes/modules/social/class-social.php:898
+#: src/editor/index.js:502
 msgid "Title on X (optional)"
 msgstr ""
 
-#: includes/modules/social/class-social.php:879
+#: includes/modules/social/class-social.php:902
 msgid "Text on X (optional)"
 msgstr ""
 
-#: includes/modules/social/class-social.php:883
+#: includes/modules/social/class-social.php:906
 msgid "Image on X (optional)"
 msgstr ""
 
-#: includes/modules/social/class-social.php:887
-#: src/editor/index.js:508
+#: includes/modules/social/class-social.php:910
+#: src/editor/index.js:509
 msgid "Card size on X"
 msgstr ""
 
-#: includes/modules/social/class-social.php:890
-#: src/editor/index.js:513
+#: includes/modules/social/class-social.php:913
+#: src/editor/index.js:514
 msgid "The site’s card size"
 msgstr ""
 
-#: includes/modules/social/class-social.php:891
-#: src/editor/index.js:517
+#: includes/modules/social/class-social.php:914
+#: src/editor/index.js:518
 msgid "Large picture"
 msgstr ""
 
-#: includes/modules/social/class-social.php:892
-#: src/editor/index.js:521
+#: includes/modules/social/class-social.php:915
+#: src/editor/index.js:522
 msgid "Small square picture"
 msgstr ""
 
-#: includes/modules/social/class-social.php:896
+#: includes/modules/social/class-social.php:919
 #: src/admin/AppearanceScreen.js:64
-#: src/admin/SocialScreen.js:302
+#: src/admin/SocialScreen.js:322
 msgid "Pinterest"
 msgstr ""
 
-#: includes/modules/social/class-social.php:899
+#: includes/modules/social/class-social.php:922
 msgid "Visitors may pin this page"
 msgstr ""
 
-#: includes/modules/social/class-social.php:900
+#: includes/modules/social/class-social.php:923
 msgid "Ask Pinterest not to allow pins (nopin)"
 msgstr ""
 
-#: includes/modules/social/class-social.php:922
+#: includes/modules/social/class-social.php:945
 msgid "No image yet: shares show a text-only card."
 msgstr ""
 
-#: includes/modules/social/class-social.php:935
+#: includes/modules/social/class-social.php:958
 msgid "Using the image chosen here."
 msgstr ""
 
-#: includes/modules/social/class-social.php:936
+#: includes/modules/social/class-social.php:959
 msgid "Using the featured image."
 msgstr ""
 
-#: includes/modules/social/class-social.php:937
+#: includes/modules/social/class-social.php:960
 msgid "Using the first image in the text."
 msgstr ""
 
-#: includes/modules/social/class-social.php:938
+#: includes/modules/social/class-social.php:961
 msgid "Using the default image of this content type."
 msgstr ""
 
-#: includes/modules/social/class-social.php:939
+#: includes/modules/social/class-social.php:962
 msgid "Using the site's default image."
 msgstr ""
 
-#: includes/modules/social/class-social.php:940
+#: includes/modules/social/class-social.php:963
 msgid "Using a generated card."
 msgstr ""
 
@@ -19818,12 +19852,12 @@ msgstr ""
 msgid "Get post ideas that fit your site, turn one into a draft or a full article from a brief, and rewrite or expand any passage in the editor. Everything arrives as a draft you review; nothing is published by itself."
 msgstr ""
 
-#: includes/pro__premium_only/class-lapse.php:483
+#: includes/pro__premium_only/class-lapse.php:487
 #: src/admin/ProTeaser.js:52
 msgid "Upgrade to keep it"
 msgstr ""
 
-#: includes/pro__premium_only/class-lapse.php:485
+#: includes/pro__premium_only/class-lapse.php:489
 #: src/admin/ProTeaser.js:56
 msgid "Switch to the free version"
 msgstr ""
@@ -19918,7 +19952,7 @@ msgstr ""
 #: src/admin/p7/IntegrationsScreen.js:334
 #: src/admin/SettingsScreen.js:328
 #: src/admin/social/RescrapeTab.js:62
-#: src/admin/SocialScreen.js:758
+#: src/admin/SocialScreen.js:778
 #: src/admin/x1a/shared.js:33
 #: src/agency/AgencyScreen.js:415
 #: src/ai/SettingsTab.js:41
@@ -20202,12 +20236,12 @@ msgid "Video, news and network sitemaps"
 msgstr ""
 
 #: includes/pro__premium_only/modules/social-cards/class-cards.php:80
-#: src/admin/SocialScreen.js:506
+#: src/admin/SocialScreen.js:526
 msgid "Make social cards"
 msgstr ""
 
 #: includes/pro__premium_only/modules/social-cards/module.php:16
-#: src/admin/SocialScreen.js:803
+#: src/admin/SocialScreen.js:823
 msgid "Generated social cards"
 msgstr ""
 
@@ -21185,7 +21219,7 @@ msgstr ""
 #: src/admin/AppearanceScreen.js:95
 #: src/admin/discovery/SitemapsTab.js:303
 #: src/admin/SchemaScreen.js:23
-#: src/admin/SocialScreen.js:533
+#: src/admin/SocialScreen.js:553
 #: src/admin/types/ContentTypesTab.js:427
 #: src/admin/types/ContentTypesTab.js:428
 msgid "Content types"
@@ -21467,7 +21501,7 @@ msgstr ""
 
 #: src/admin/AppearanceScreen.js:905
 #: src/admin/DiscoveryScreen.js:187
-#: src/admin/SocialScreen.js:836
+#: src/admin/SocialScreen.js:856
 msgid "You have unsaved changes."
 msgstr ""
 
@@ -21482,7 +21516,7 @@ msgstr ""
 #: src/admin/SettingsScreen.js:137
 #: src/admin/SettingsScreen.js:281
 #: src/admin/SettingsScreen.js:393
-#: src/admin/SocialScreen.js:845
+#: src/admin/SocialScreen.js:865
 #: src/admin/x1a/shared.js:102
 msgid "Save changes"
 msgstr ""
@@ -27478,7 +27512,7 @@ msgstr ""
 
 #: src/admin/schema/CustomTab.js:406
 #: src/admin/schema/GraphTab.js:366
-#: src/search/Connect.js:297
+#: src/search/Connect.js:303
 msgid "Choose…"
 msgstr ""
 
@@ -28571,198 +28605,206 @@ msgstr ""
 msgid "Tags some SEO plugins print beyond the usual set. A move from one of them ticks what it printed."
 msgstr ""
 
-#: src/admin/SocialScreen.js:287
+#: src/admin/SocialScreen.js:291
+msgid "Use the SKU as a product’s ID on shared links"
+msgstr ""
+
+#: src/admin/SocialScreen.js:295
+msgid "Facebook, Instagram and Pinterest catalogues recognise a product by this ID. Off: the ID WooCommerce prints itself (WooCommerce 11.4 and later). Change it only if your catalogue uses the other one: with a new ID, the product counts as a new product."
+msgstr ""
+
+#: src/admin/SocialScreen.js:307
 msgid "Mastodon and the fediverse"
 msgstr ""
 
-#: src/admin/SocialScreen.js:291
+#: src/admin/SocialScreen.js:311
 msgid "Default author handle"
 msgstr ""
 
-#: src/admin/SocialScreen.js:292
+#: src/admin/SocialScreen.js:312
 msgid "Written as @name@server. Mastodon then credits the author under every shared link. Authors can add their own under Users, Profile."
 msgstr ""
 
-#: src/admin/SocialScreen.js:305
+#: src/admin/SocialScreen.js:325
 msgid "Ask Pinterest not to let visitors pin this site's pages"
 msgstr ""
 
-#: src/admin/SocialScreen.js:309
+#: src/admin/SocialScreen.js:329
 msgid "Each page can also choose this for itself. Rich pins read the Open Graph tags; claim your site under Search appearance, Site verification."
 msgstr ""
 
-#: src/admin/SocialScreen.js:421
+#: src/admin/SocialScreen.js:441
 msgid "This server's PHP cannot draw images with text (it needs GD with FreeType). Ask your host to switch it on; until then, pages use their own images."
 msgstr ""
 
-#: src/admin/SocialScreen.js:427
+#: src/admin/SocialScreen.js:447
 msgid "Badge over shared images"
 msgstr ""
 
-#: src/admin/SocialScreen.js:431
+#: src/admin/SocialScreen.js:451
 msgid "Badge or watermark (a PNG with a transparent background)"
 msgstr ""
 
-#: src/admin/SocialScreen.js:435
+#: src/admin/SocialScreen.js:455
 msgid "Laid over the image every shared link shows. The image is made once and kept."
 msgstr ""
 
-#: src/admin/SocialScreen.js:447
+#: src/admin/SocialScreen.js:467
 msgid "Where on the image"
 msgstr ""
 
-#: src/admin/SocialScreen.js:452
+#: src/admin/SocialScreen.js:472
 msgid "Top left"
 msgstr ""
 
-#: src/admin/SocialScreen.js:453
+#: src/admin/SocialScreen.js:473
 msgid "Top centre"
 msgstr ""
 
-#: src/admin/SocialScreen.js:454
+#: src/admin/SocialScreen.js:474
 msgid "Top right"
 msgstr ""
 
-#: src/admin/SocialScreen.js:455
+#: src/admin/SocialScreen.js:475
 msgid "Middle left"
 msgstr ""
 
-#: src/admin/SocialScreen.js:456
+#: src/admin/SocialScreen.js:476
 msgid "Middle"
 msgstr ""
 
-#: src/admin/SocialScreen.js:459
+#: src/admin/SocialScreen.js:479
 msgid "Middle right"
 msgstr ""
 
-#: src/admin/SocialScreen.js:461
+#: src/admin/SocialScreen.js:481
 msgid "Bottom left"
 msgstr ""
 
-#: src/admin/SocialScreen.js:464
+#: src/admin/SocialScreen.js:484
 msgid "Bottom centre"
 msgstr ""
 
-#: src/admin/SocialScreen.js:468
+#: src/admin/SocialScreen.js:488
 msgid "Bottom right"
 msgstr ""
 
-#: src/admin/SocialScreen.js:477
+#: src/admin/SocialScreen.js:497
 msgid "On every page"
 msgstr ""
 
-#: src/admin/SocialScreen.js:478
+#: src/admin/SocialScreen.js:498
 msgid "Off: only the kinds of page it was set for (a move from Rank Math keeps its choices)."
 msgstr ""
 
-#: src/admin/SocialScreen.js:502
+#: src/admin/SocialScreen.js:522
 msgid "When to use a card"
 msgstr ""
 
-#: src/admin/SocialScreen.js:511
+#: src/admin/SocialScreen.js:531
 msgid "Which pages get one"
 msgstr ""
 
-#: src/admin/SocialScreen.js:516
+#: src/admin/SocialScreen.js:536
 msgid "Pages with no image of their own (recommended)"
 msgstr ""
 
-#: src/admin/SocialScreen.js:523
+#: src/admin/SocialScreen.js:543
 msgid "Every page, so every share looks the same (an image chosen for sharing on a page still wins)"
 msgstr ""
 
-#: src/admin/SocialScreen.js:555
+#: src/admin/SocialScreen.js:575
 msgid "How cards look"
 msgstr ""
 
-#: src/admin/SocialScreen.js:559
+#: src/admin/SocialScreen.js:579
 #: src/editor/X1cPanels.js:1144
 msgid "Background"
 msgstr ""
 
-#: src/admin/SocialScreen.js:564
+#: src/admin/SocialScreen.js:584
 msgid "The post's featured image, darkened under the title"
 msgstr ""
 
-#: src/admin/SocialScreen.js:571
+#: src/admin/SocialScreen.js:591
 msgid "Your brand colour"
 msgstr ""
 
-#: src/admin/SocialScreen.js:582
+#: src/admin/SocialScreen.js:602
 msgid "Background colour"
 msgstr ""
 
-#: src/admin/SocialScreen.js:590
+#: src/admin/SocialScreen.js:610
 msgid "Text colour"
 msgstr ""
 
-#: src/admin/SocialScreen.js:598
+#: src/admin/SocialScreen.js:618
 msgid "Accent colour"
 msgstr ""
 
-#: src/admin/SocialScreen.js:607
+#: src/admin/SocialScreen.js:627
 msgid "Logo on the card"
 msgstr ""
 
-#: src/admin/SocialScreen.js:608
+#: src/admin/SocialScreen.js:628
 msgid "Empty: the logo from Settings, Who is behind it, or the site logo. Without any logo, the site name is written instead."
 msgstr ""
 
-#: src/admin/SocialScreen.js:617
+#: src/admin/SocialScreen.js:637
 msgid "Show the author's name"
 msgstr ""
 
-#: src/admin/SocialScreen.js:629
+#: src/admin/SocialScreen.js:649
 msgid "Preview a card"
 msgstr ""
 
 #. translators: %s: a post title.
-#: src/admin/SocialScreen.js:639
+#: src/admin/SocialScreen.js:659
 #, js-format
 msgid "Card for \"%s\""
 msgstr ""
 
-#: src/admin/SocialScreen.js:648
+#: src/admin/SocialScreen.js:668
 msgid "This title is in a writing system the card fonts do not cover, so the card shows your logo or name without the title."
 msgstr ""
 
-#: src/admin/SocialScreen.js:657
+#: src/admin/SocialScreen.js:677
 msgid "Preview a card to see it here, drawn from your newest post."
 msgstr ""
 
-#: src/admin/SocialScreen.js:666
+#: src/admin/SocialScreen.js:686
 msgid "Cards for existing posts"
 msgstr ""
 
-#: src/admin/SocialScreen.js:668
+#: src/admin/SocialScreen.js:688
 msgid "New and updated posts get their card in the background a moment after they are saved. Changing how cards look redraws all of them."
 msgstr ""
 
 #. translators: 1: posts done, 2: posts in all.
-#: src/admin/SocialScreen.js:678
+#: src/admin/SocialScreen.js:698
 #, js-format
 msgid "Drawing cards: %1$d of %2$d posts…"
 msgstr ""
 
 #. translators: %d: number of cards drawn.
-#: src/admin/SocialScreen.js:694
+#: src/admin/SocialScreen.js:714
 #, js-format
 msgid "Finished: %d cards drawn or already current."
 msgstr ""
 
-#: src/admin/SocialScreen.js:709
+#: src/admin/SocialScreen.js:729
 msgid "Make cards for every post now"
 msgstr ""
 
-#: src/admin/SocialScreen.js:808
+#: src/admin/SocialScreen.js:828
 msgid "Every post gets a share image with its title, your logo and colours, drawn on your own server once and kept as a file."
 msgstr ""
 
-#: src/admin/SocialScreen.js:812
+#: src/admin/SocialScreen.js:832
 msgid "Posts without an image stop sharing as a bare link; or give every share the same branded look."
 msgstr ""
 
-#: src/admin/SocialScreen.js:816
+#: src/admin/SocialScreen.js:836
 msgid "Arabic, Persian, Urdu and Hebrew titles are drawn right to left, correctly joined."
 msgstr ""
 
@@ -29716,12 +29758,6 @@ msgstr ""
 
 #: src/admin/x1a/ConflictsTab.js:168
 msgid "what visitors read would change"
-msgstr ""
-
-#: src/admin/x1a/ConflictsTab.js:173
-#: src/editor/optimiser/OptimiserPanel.js:391
-#: src/toolbox/tabs/SearchTabs.js:630
-msgid "could not be read"
 msgstr ""
 
 #: src/admin/x1a/ConflictsTab.js:192
@@ -31769,7 +31805,7 @@ msgstr ""
 #: src/authority/AuthorityScreen.js:1360
 #: src/catalogue/CatalogueScreen.js:254
 #: src/offers/ServicesScreen.js:269
-#: src/search/Connect.js:106
+#: src/search/Connect.js:112
 #: src/search/SpeedTab.js:278
 #: src/toolbox/ToolboxScreen.js:243
 #: src/tools/ChecksScreen.js:139
@@ -31961,7 +31997,7 @@ msgid "Finish on Google’s page in the new tab, then come back here."
 msgstr ""
 
 #: src/agency/ReportsScreen.js:830
-#: src/search/Connect.js:186
+#: src/search/Connect.js:192
 msgid "Connect Google"
 msgstr ""
 
@@ -35144,61 +35180,61 @@ msgid "Zinn® SEO analysis"
 msgstr ""
 
 #. translators: 1: characters used, 2: characters search engines usually show.
-#: src/editor/index.js:203
+#: src/editor/index.js:204
 #: src/fields/index.js:80
 #, js-format
 msgid "%1$d of about %2$d characters"
 msgstr ""
 
-#: src/editor/index.js:261
+#: src/editor/index.js:262
 msgid "Could not load the SEO fields."
 msgstr ""
 
-#: src/editor/index.js:295
+#: src/editor/index.js:296
 msgid "The SEO fields were not saved."
 msgstr ""
 
-#: src/editor/index.js:365
+#: src/editor/index.js:366
 msgid "No description: search engines pick text from the page."
 msgstr ""
 
-#: src/editor/index.js:422
+#: src/editor/index.js:423
 msgid "Fewer options"
 msgstr ""
 
-#: src/editor/index.js:423
+#: src/editor/index.js:424
 msgid "More options"
 msgstr ""
 
-#: src/editor/index.js:528
+#: src/editor/index.js:529
 msgid "Ask Pinterest not to allow pins of this page"
 msgstr ""
 
-#: src/editor/index.js:541
+#: src/editor/index.js:542
 msgid "Ready for Google Discover"
 msgstr ""
 
-#: src/editor/index.js:542
+#: src/editor/index.js:543
 msgid "Google Discover: what is missing"
 msgstr ""
 
-#: src/editor/index.js:555
+#: src/editor/index.js:556
 msgid "Done:"
 msgstr ""
 
-#: src/editor/index.js:556
+#: src/editor/index.js:557
 msgid "To do:"
 msgstr ""
 
-#: src/editor/index.js:563
+#: src/editor/index.js:564
 msgid "Google's Discover guidance"
 msgstr ""
 
-#: src/editor/index.js:574
+#: src/editor/index.js:575
 msgid "Save the SEO fields"
 msgstr ""
 
-#: src/editor/index.js:621
+#: src/editor/index.js:622
 msgid "Schedule an SEO change"
 msgstr ""
 
@@ -37348,73 +37384,73 @@ msgstr ""
 msgid "Job and livestream pages — tell Google the moment they change"
 msgstr ""
 
-#: src/search/Connect.js:96
+#: src/search/Connect.js:102
 msgid "See the searches that bring people to every page, which pages Google has indexed and how fast your pages are for real visitors — free. First connect this site to your free Zinn® account (no card needed), then sign in to Google once."
 msgstr ""
 
-#: src/search/Connect.js:117
+#: src/search/Connect.js:123
 msgid "Search Console is always included. Also connect:"
 msgstr ""
 
-#: src/search/Connect.js:150
+#: src/search/Connect.js:156
 msgid "Google sign-in was cancelled. Nothing was connected."
 msgstr ""
 
-#: src/search/Connect.js:158
+#: src/search/Connect.js:164
 msgid "Google was not given permission to read Search Console. Connect again and leave that box ticked."
 msgstr ""
 
-#: src/search/Connect.js:166
+#: src/search/Connect.js:172
 msgid "Google stopped accepting this site’s sign-in. Connect again — nothing else is lost."
 msgstr ""
 
-#: src/search/Connect.js:173
+#: src/search/Connect.js:179
 msgid "Sign in to Google once with the account that owns this site in Search Console. You will see your real searches, clicks and positions here, and your sitemap is sent to Google for you."
 msgstr ""
 
-#: src/search/Connect.js:198
+#: src/search/Connect.js:204
 msgid "I have signed in"
 msgstr ""
 
-#: src/search/Connect.js:203
+#: src/search/Connect.js:209
 msgid "Zinn® keeps the Google sign-in in its secure vault; this site never holds a Google password or key. You can disconnect at any time."
 msgstr ""
 
-#: src/search/Connect.js:226
+#: src/search/Connect.js:232
 msgid "Google is connected. Your sitemap was sent to Search Console."
 msgstr ""
 
-#: src/search/Connect.js:235
+#: src/search/Connect.js:241
 msgid "Google connected"
 msgstr ""
 
-#: src/search/Connect.js:264
+#: src/search/Connect.js:270
 msgid "Change what is connected"
 msgstr ""
 
 #. translators: %s: the site's address.
-#: src/search/Connect.js:272
+#: src/search/Connect.js:278
 #, js-format
 msgid "The Google account %s has no Search Console property for this site. Add the site in Search Console (or ask its owner to add this account), then choose it here."
 msgstr ""
 
-#: src/search/Connect.js:278
+#: src/search/Connect.js:284
 msgid "Choose which Search Console property is this site."
 msgstr ""
 
-#: src/search/Connect.js:289
+#: src/search/Connect.js:295
 msgid "Search Console property"
 msgstr ""
 
-#: src/search/Connect.js:313
+#: src/search/Connect.js:319
 msgid "Google Analytics property"
 msgstr ""
 
-#: src/search/Connect.js:340
+#: src/search/Connect.js:346
 msgid "Business Profile location"
 msgstr ""
 
-#: src/search/Connect.js:375
+#: src/search/Connect.js:381
 msgid "Add these"
 msgstr ""
 

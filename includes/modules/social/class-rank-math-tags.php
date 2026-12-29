@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Rank Math prints a fuller set of sharing tags than this plugin does by default: the X title,
  * text and image even where Open Graph says the same, the image's type and secure address, the
- * "updated" time, a product's `product:*` tags (price, currency, stock, brand, SKU), and two
+ * "updated" time, a product's `product:*` tags (price, currency, stock, brand), and two
  * label/value pairs X and Slack show under a shared link ("Written by", "Time to read"; "Price",
  * "Availability"). On zinnhub.com (2026-10-14) the move dropped them from about 295 of 364
  * sampled pages. With `social_rank_math` on (the importer sets it) the same tags are printed.
@@ -156,7 +156,8 @@ final class Rank_Math_Tags {
 		if ( $product->is_in_stock() ) {
 			$tags['product:availability'] = 'instock';
 		}
-		if ( '' !== (string) $product->get_sku() ) {
+		// Not after a new move: the shop keeps the ID WooCommerce prints (see settings.php).
+		if ( (bool) Settings::get( 'social_product_sku', true ) && '' !== (string) $product->get_sku() ) {
 			$tags['product:retailer_item_id'] = (string) $product->get_sku();
 		}
 

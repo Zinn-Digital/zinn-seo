@@ -9,6 +9,8 @@ declare( strict_types = 1 );
 
 namespace ZinnDigital\ZinnSEO\Import;
 
+use ZinnDigital\ZinnSEO\Robots\Staging;
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
@@ -306,6 +308,7 @@ final class SelfCheck {
 	public static function capture( array $targets ): array {
 		$out = array();
 		foreach ( $targets as $t ) {
+			\ZinnDigital\ZinnSEO\Switch_Guard::renew();
 			$reading          = self::read( self::fetch( $t['url'], $t['kind'] ), $t['kind'] );
 			$out[ $t['key'] ] = array(
 				'url'  => $t['url'],
@@ -346,6 +349,16 @@ final class SelfCheck {
 	}
 
 	/**
+	 * Is this the robots.txt this plugin gives a staging copy: closed to everyone?
+	 *
+	 * @param array<string, mixed> $got A reading of robots.txt.
+	 * @return bool
+	 */
+	private static function closed_copy( array $got ): bool {
+		return array( '*|disallow|/' ) === (array) ( $got['rules'] ?? array() ) && Staging::is_staging();
+	}
+
+	/**
 	 * Everything that was there before and is gone after.
 	 *
 	 * @param array<string, array<string, mixed>> $before Readings before the switch-off.
@@ -382,6 +395,11 @@ final class SelfCheck {
 				} elseif ( $single && ! empty( $b['offers'] ) && empty( $a['offers'] ) ) {
 					$fields['product'] = array( 'Product + Offer', 'Product' );
 				}
+			} elseif ( 'robots' === $was['kind'] && self::closed_copy( $a ) ) {
+				// A staging copy: this plugin keeps search engines out on purpose, so the rules and
+				// the Sitemap line the other plugin printed are no loss (a move there was always
+				// undone, measured 2026-12-26).
+				continue;
 			} elseif ( 'robots' === $was['kind'] ) {
 				$lost = array_values( array_diff( (array) ( $b['rules'] ?? array() ), (array) ( $a['rules'] ?? array() ) ) );
 				if ( array() !== $lost ) {

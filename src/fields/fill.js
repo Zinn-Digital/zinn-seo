@@ -1,7 +1,7 @@
 /**
  * Click a suggested title or description to edit it (zs-757): an empty field whose placeholder
- * is the generated text gets that text as its value when it is focused, ready to change. Left
- * unchanged, it is emptied again on the way out, so the page keeps following its template.
+ * is the generated text gets that text as its value when it is focused, marked, so typing replaces
+ * it. Left unchanged, it is emptied again on the way out, so the page keeps following its template.
  * Pure, shared by the classic, term and profile screens and the block editor panel.
  */
 
@@ -32,4 +32,41 @@ export function revertOnBlur( value, filled ) {
 	return filled !== null && filled !== undefined && value === filled
 		? ''
 		: null;
+}
+
+/**
+ * Mark the text that was just put in, so typing replaces it (like a browser's address bar) and
+ * an arrow key or a second click keeps it for editing. The click that focused the field sets the
+ * cursor after the focus event and would lose the marking, so it is marked again on that click;
+ * a range the person dragged is left alone.
+ *
+ * @param {HTMLInputElement|HTMLTextAreaElement} field The field that was filled on focus.
+ * @param {string}                               text  The text put in.
+ */
+export function selectFilled( field, text ) {
+	let marked = false;
+	const mark = () => {
+		marked = true;
+		if (
+			field.ownerDocument.activeElement === field &&
+			field.value === text &&
+			field.selectionStart === field.selectionEnd
+		) {
+			field.select();
+		}
+	};
+	const timer = setTimeout( mark );
+	const events = [ 'click', 'keydown', 'blur' ];
+	const done = ( event ) => {
+		const waiting = ! marked;
+		clearTimeout( timer );
+		events.forEach( ( name ) => field.removeEventListener( name, done ) );
+		if (
+			'click' === event.type ||
+			( 'keydown' === event.type && waiting )
+		) {
+			mark();
+		}
+	};
+	events.forEach( ( name ) => field.addEventListener( name, done ) );
 }

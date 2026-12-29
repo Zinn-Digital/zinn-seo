@@ -29,7 +29,7 @@ import registerNosnippet from './Nosnippet';
 import SchedulePanel from './SchedulePanel';
 import RedirectedWarning from './RedirectedWarning';
 import registerX1cPanels from './X1cPanels';
-import { fillOnFocus, revertOnBlur } from '../fields/fill';
+import { fillOnFocus, revertOnBlur, selectFilled } from '../fields/fill';
 import './editor.scss';
 
 const boot = window.zinnSeoEditor || {};
@@ -174,11 +174,12 @@ function Counted( { label, value, placeholder, limit, multiline, onChange } ) {
 				placeholder={ placeholder }
 				rows={ multiline ? 3 : undefined }
 				onChange={ onChange }
-				onFocus={ () => {
+				onFocus={ ( e ) => {
 					const text = fillOnFocus( value, placeholder, on );
 					if ( null !== text ) {
 						filled.current = text;
 						onChange( text );
+						selectFilled( e.target, text );
 					}
 				} }
 				onBlur={ ( e ) => {

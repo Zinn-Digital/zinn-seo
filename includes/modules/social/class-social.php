@@ -347,6 +347,23 @@ final class Social {
 	}
 
 	/**
+	 * A product's stock in the words Meta documents for `product:availability` and WooCommerce
+	 * (11.4 and later) prints; '' for a status they have no word for.
+	 *
+	 * @param string $status WooCommerce stock status.
+	 * @return string
+	 */
+	public static function stock_words( string $status ): string {
+		$words = array(
+			'instock'     => 'in stock',
+			'outofstock'  => 'out of stock',
+			'onbackorder' => 'available for order',
+		);
+
+		return $words[ $status ] ?? '';
+	}
+
+	/**
 	 * Whether the site's default X picture stands in for a page shared with this picture.
 	 *
 	 * @param array<string, mixed>|null $image The page's shared picture (image()).
@@ -466,6 +483,12 @@ final class Social {
 			// A product on sale: its regular and sale prices too (Premium SEO Pack and
 			// Squirrly print them; Open Graph's product properties).
 			$item = $post instanceof \WP_Post && function_exists( 'wc_get_product' ) ? wc_get_product( $post->ID ) : null;
+			if ( $on( 'product_stock_words' ) && is_object( $item ) && method_exists( $item, 'get_stock_status' ) ) {
+				$words = self::stock_words( (string) $item->get_stock_status() );
+				if ( '' !== $words ) {
+					$out['product']['product:availability'] = $words;
+				}
+			}
 			if ( is_object( $item ) && method_exists( $item, 'is_on_sale' ) && $item->is_on_sale() ) {
 				$out['product'] += self::sale_tags( (string) $item->get_regular_price(), (string) $item->get_sale_price(), function_exists( 'get_woocommerce_currency' ) ? (string) get_woocommerce_currency() : '' );
 			}

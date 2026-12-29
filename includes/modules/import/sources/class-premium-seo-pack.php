@@ -407,7 +407,8 @@ final class Premium_Seo_Pack extends Source {
 		}
 		// It prints a product's price and stock for sharing, and the image's type.
 		if ( $this->on( 'psp_og_opt' ) ) {
-			$out['social_extras'] = array( 'product' );
+			$out['social_extras'] = self::product_extras();
+			$out                  = array_merge( $out, self::catalogue_id() );
 		}
 		// No previous/next links on the home page's list (it prints them on other lists).
 		$out['adjacent_links'] = $this->on( 'psp_prevnext_opt' );

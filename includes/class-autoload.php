@@ -20,7 +20,9 @@ if ( ! defined( 'ABSPATH' ) ) {
  *
  * A module's class is read only while that module's code is available — on, shared, loaded, or
  * while the module list is read (Modules::code_available()) — so `class_exists()` on a switched-off
- * module's class stays false, as it was.
+ * module's class stays false, as it was. Code that USES such a class (a static call, `new`, a
+ * constant) without asking first gets it all the same: the only other outcome is a fatal error, on
+ * a site whose owner did nothing but switch a module off.
  *
  * The map is generated (wp/bin/build-zinn-seo-classmap.php): includes/classmap.php for the free
  * code, includes/pro__premium_only/classmap.php when the premium code ships. A file that does
@@ -64,10 +66,27 @@ final class Autoload {
 			return;
 		}
 		// A module's class only while that module's code is available (Modules::code_available()).
-		if ( 1 === preg_match( '#^includes/(?:pro_' . '_premium_only/)?modules/([a-z0-9-]+)/#', $map[ $name ], $m ) && ! Modules::code_available( $m[1] ) ) { // phpcs:ignore Generic.Strings.UnnecessaryStringConcat.Found -- the premium token split.
+		if ( 1 === preg_match( '#^includes/(?:pro_' . '_premium_only/)?modules/([a-z0-9-]+)/#', $map[ $name ], $m ) && ! Modules::code_available( $m[1] ) && self::only_asked() ) { // phpcs:ignore Generic.Strings.UnnecessaryStringConcat.Found -- the premium token split.
 			return;
 		}
 		require_once ZINN_SEO_DIR . $map[ $name ];
+	}
+
+	/**
+	 * Is the class only asked about (`class_exists()` and its like), rather than used?
+	 *
+	 * @return bool
+	 */
+	private static function only_asked(): bool {
+		// Runs only for a switched-off module's class. PHP tells an autoloader nothing else about why it is called.
+		foreach ( debug_backtrace( DEBUG_BACKTRACE_IGNORE_ARGS, 6 ) as $frame ) { // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_debug_backtrace -- read, never printed or logged.
+			if ( self::class === ( $frame['class'] ?? '' ) || 'spl_autoload_call' === $frame['function'] ) {
+				continue;
+			}
+			return ! isset( $frame['class'] ) && in_array( $frame['function'], array( 'class_exists', 'interface_exists', 'trait_exists', 'enum_exists', 'is_callable', 'method_exists', 'property_exists', 'is_a', 'is_subclass_of' ), true );
+		}
+
+		return false;
 	}
 
 	/**

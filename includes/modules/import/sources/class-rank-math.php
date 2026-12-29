@@ -27,6 +27,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 final class Rank_Math extends Source {
 
 	/**
+	 * The kinds of organisation Rank Math shows neither opening hours nor a price range for.
+	 *
+	 * @var array<int, string>
+	 */
+	private const NO_HOURS = array( 'Organization', 'Corporation', 'EducationalOrganization', 'CollegeOrUniversity', 'ElementarySchool', 'HighSchool', 'MiddleSchool', 'Preschool', 'School', 'SportsTeam', 'MedicalOrganization', 'DiagnosticLab', 'Pharmacy', 'VeterinaryCare', 'PerformingGroup', 'DanceGroup', 'MusicGroup', 'TheaterGroup', 'GovernmentOrganization', 'NGO', 'Airline', 'Consortium', 'FundingScheme', 'FundingAgency', 'LibrarySystem', 'NewsMediaOrganization', 'Project', 'SportsOrganization', 'WorkersUnion', 'OnlineStore', 'OnlineBusiness' );
+
+	/**
 	 * The titles option, read once.
 	 *
 	 * @var array<string, mixed>|null
@@ -531,7 +538,10 @@ final class Rank_Math extends Source {
 		// with its full set of tags.
 		$out['desc_rules']       = 'rankmath';
 		$out['social_rank_math'] = true;
-		$out                     = array_merge( $out, self::crumb_settings( $general, $t ) );
+
+		// (It never printed a product's catalogue ID.)
+		$out = array_merge( $out, self::catalogue_id() );
+		$out = array_merge( $out, self::crumb_settings( $general, $t ) );
 		// "Redirect Attachments" (on as it installs): an attachment page goes to the post it is in.
 		if ( 'off' !== $s( $general, 'attachment_redirect_urls' ) ) {
 			$out['url_attachment'] = 'parent';
@@ -801,6 +811,16 @@ final class Rank_Math extends Source {
 	}
 
 	/**
+	 * Does Rank Math show opening hours and a price range for this kind of organisation?
+	 *
+	 * @param string $type Kind, letters only.
+	 * @return bool
+	 */
+	public static function shows_hours( string $type ): bool {
+		return '' !== $type && ! in_array( $type, self::NO_HOURS, true );
+	}
+
+	/**
 	 * Its business details (Local SEO and the knowledge graph) as ours: address, map position,
 	 * phone, opening hours and the contact points. Without them the site's identity lost its
 	 * address, map position and four contact points on every page (zinnhub.com, 2026-10-14).
@@ -860,9 +880,14 @@ final class Rank_Math extends Source {
 			}
 		}
 		$vals['local_hours'] = implode( "\n", $hours );
-		$vals                = array_filter( $vals, static fn( string $v ): bool => '' !== $v );
+		// Rank Math's installer writes 09:00-17:00 for every day on every site, and shows hours and
+		// price range only for a local business: for these kinds they are not the site's own words.
+		$type = (string) preg_replace( '/[^A-Za-z]/', '', $s( $t['local_business_type'] ?? '' ) );
+		if ( ! self::shows_hours( $type ) ) {
+			unset( $vals['local_hours'], $vals['local_price_range'] );
+		}
+		$vals = array_filter( $vals, static fn( string $v ): bool => '' !== $v );
 		if ( count( $vals ) > 2 && 'person' !== $s( $t['knowledgegraph_type'] ?? '' ) ) {
-			$type            = (string) preg_replace( '/[^A-Za-z]/', '', $s( $t['local_business_type'] ?? '' ) );
 			$out['local_on'] = true;
 			$out            += $vals;
 			if ( '' !== $type ) {

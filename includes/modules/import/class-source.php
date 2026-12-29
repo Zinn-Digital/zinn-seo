@@ -9,6 +9,8 @@ declare( strict_types = 1 );
 
 namespace ZinnDigital\ZinnSEO\Import;
 
+use ZinnDigital\ZinnSEO\Settings;
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
@@ -221,6 +223,32 @@ abstract class Source {
 	 */
 	public function settings(): array {
 		return array();
+	}
+
+	/**
+	 * For a plugin that printed a product's price but never its catalogue ID
+	 * (`product:retailer_item_id`): a new move leaves the ID WooCommerce prints (11.4 and later). A
+	 * site that already moved prints the SKU today and keeps it when the import runs again.
+	 *
+	 * @return array<string, bool>
+	 */
+	protected static function catalogue_id(): array {
+		$moved = (bool) Settings::get( 'social_rank_math', false ) || in_array( 'product', (array) Settings::get( 'social_extras', array() ), true );
+
+		return $moved ? array() : array( 'social_product_sku' => false );
+	}
+
+	/**
+	 * The product tags for a plugin that left the word for a product's stock to WooCommerce (11.4
+	 * and later: "in stock"), or printed that word itself: a new move keeps it. A site that moved
+	 * before prints "instock" today and keeps it when the import runs again.
+	 *
+	 * @return array<int, string>
+	 */
+	protected static function product_extras(): array {
+		$now = (array) Settings::get( 'social_extras', array() );
+
+		return in_array( 'product', $now, true ) && ! in_array( 'product_stock_words', $now, true ) ? array( 'product' ) : array( 'product', 'product_stock_words' );
 	}
 
 	/**

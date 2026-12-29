@@ -110,6 +110,16 @@ return array(
 		'default' => false,
 		'group'   => 'social',
 	),
+	// With a product's sharing tags on: is its SKU printed as `product:retailer_item_id`? On as in
+	// 1.0.6, so a site that moved before keeps the ID its catalogue uses. The importer switches it
+	// off for a new move from a plugin that never printed this tag (Source::catalogue_id()):
+	// WooCommerce (11.4 and later) prints the product's own ID there unless another plugin does.
+	// A changed ID is a new product to a Facebook or Pinterest catalogue.
+	'social_product_sku'   => array(
+		'type'    => 'bool',
+		'default' => true,
+		'group'   => 'social',
+	),
 	// Single extra sharing tags another SEO plugin printed, kept after a move from it (importer
 	// certification, queue Q254): the Facebook page as `article:publisher`, the image's type,
 	// "Written by" for Slack and X, the date a post was last changed, a post's tags, a product's
@@ -141,7 +151,7 @@ return array(
 	'social_extras'        => array(
 		'type'    => 'list',
 		'default' => array(),
-		'choices' => array( 'publisher', 'publisher_all', 'image_type', 'written_by', 'written_by_pages', 'updated_time', 'article_tags', 'product', 'product_labels' ),
+		'choices' => array( 'publisher', 'publisher_all', 'image_type', 'written_by', 'written_by_pages', 'updated_time', 'article_tags', 'product', 'product_stock_words', 'product_labels' ),
 		'group'   => 'social',
 	),
 );

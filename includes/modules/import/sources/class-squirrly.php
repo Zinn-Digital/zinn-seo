@@ -227,10 +227,7 @@ final class Squirrly extends Source {
 				'searchphrase'         => '%search%',
 				'name'                 => '%author%',
 				'user_description'     => '%excerpt%',
-				// It writes dates in the machine form (2026-03-01T00:00:00+00:00).
-				// A full timestamp of the archive's first day (month | day); a year archive keeps
-				// the year: there Squirrly prints today's date, which is nobody's intent.
-				'date'                 => '%date(c | c)%',
+				'date'                 => 'archive' === $kind ? $this->date_archive( defined( 'SQ_VERSION' ) ? (string) constant( 'SQ_VERSION' ) : '' ) : '%date(c | c)%',
 				'modified'             => '%modified(c)%',
 				'post_year'            => '%year%',
 				'currentyear'          => '%currentyear%',
@@ -243,6 +240,24 @@ final class Squirrly extends Source {
 				'id'                   => '%id%',
 			)
 		);
+	}
+
+	/**
+	 * Its {{date}} on a date archive. Since 14.2.14 a readable date ("March 2026", a day in the
+	 * site's own date format, "2026"); before that the machine form (2026-03-01T00:00:00+00:00) of
+	 * the archive's first day, except on a year archive: there it printed today's date, which is
+	 * nobody's intent, so the year stays.
+	 *
+	 * @param string $version Its version ('' when it is not running: read as a current one).
+	 * @return string
+	 */
+	public function date_archive( string $version ): string {
+		if ( '' !== $version && version_compare( $version, '14.2.14', '<' ) ) {
+			return '%date(c | c)%';
+		}
+		$day = trim( (string) get_option( 'date_format', '' ) );
+
+		return '%date(F Y | ' . ( '' === $day || 1 === preg_match( '/[|()%]/', $day ) ? 'F j, Y' : $day ) . ' | Y)%';
 	}
 
 	/**
@@ -538,7 +553,7 @@ final class Squirrly extends Source {
 		// The sharing tags it prints beyond the usual (queue Q254): the image's type, the
 		// Facebook page as publisher, a product's price and stock.
 		if ( $this->on( 'sq_auto_facebook' ) ) {
-			$out['social_extras'] = array( 'image_type', 'publisher', 'product' );
+			$out['social_extras'] = array_merge( array( 'image_type', 'publisher' ), self::product_extras() );
 		}
 		// It prints previous/next links on pages kept out of search too.
 		$out['adjacent_noindex'] = true;

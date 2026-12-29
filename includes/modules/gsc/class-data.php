@@ -37,6 +37,12 @@ final class Data {
 	/** Index of kept sets (so they can all be forgotten). */
 	public const INDEX = 'zseo_gsc_ds_index';
 
+	/**
+	 * The reports Pro keeps from Google Analytics, one per report and number of days. Named here,
+	 * in the free plugin, so they are deleted when Pro is off or gone too.
+	 */
+	private const ANALYTICS = array( 'zseo_ga4_', 'zseo_referrals_ai_', 'zseo_referrals_ads_' );
+
 	/** Seconds a complete set is kept. */
 	public const TTL = 12 * HOUR_IN_SECONDS;
 
@@ -346,6 +352,30 @@ final class Data {
 			}
 		}
 		delete_option( self::INDEX );
+		self::forget_analytics();
+	}
+
+	/**
+	 * Delete the site's copy of the Google Analytics reports: exactly the names Pro writes, never
+	 * a pattern, so no setting of ours or of another plugin can go with them.
+	 *
+	 * @return void
+	 */
+	public static function forget_analytics(): void {
+		$names = array();
+		foreach ( self::ANALYTICS as $report ) {
+			foreach ( array( 7, 28, 90 ) as $days ) {
+				$names[] = $report . $days;
+			}
+		}
+		if ( function_exists( 'wp_prime_option_caches' ) ) {
+			wp_prime_option_caches( $names ); // One query for all of them, mostly to find none.
+		}
+		foreach ( $names as $name ) {
+			if ( 0 === strpos( $name, 'zseo_' ) && false !== get_option( $name ) ) {
+				delete_option( $name );
+			}
+		}
 	}
 
 	/**
@@ -362,5 +392,8 @@ final class Data {
 			}
 		}
 		update_option( self::INDEX, $index, false );
+		if ( ! \ZinnDigital\ZinnSEO\Connect\Connection::connected() ) {
+			self::forget_analytics(); // Left by a disconnect that a version before 1.0.7 made.
+		}
 	}
 }

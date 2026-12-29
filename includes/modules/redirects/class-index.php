@@ -40,6 +40,9 @@ final class Index {
 	/** Folder under uploads. */
 	public const DIR = 'zd-private/rd';
 
+	/** Option: the index has to be written again after an update. 1 = not started, a time = started, 0 = done. */
+	public const OWED = 'zseo_redirects_owed';
+
 	/** Job id. */
 	public const JOB = 'redirects-index';
 
@@ -113,10 +116,10 @@ final class Index {
 				return '';
 			}
 			if ( ! file_exists( $private . '/.htaccess' ) ) {
-				file_put_contents( $private . '/index.php', "<?php\n// Silence.\n" );
+				\ZinnDigital\ZinnSEO\Quiet_Folder::close( $private );
 				file_put_contents( $private . '/.htaccess', "Require all denied\nDeny from all\n" );
 			}
-			file_put_contents( $dir . 'index.php', "<?php\n// Silence.\n" );
+			\ZinnDigital\ZinnSEO\Quiet_Folder::close( $dir );
 		}
 
 		return is_dir( $dir ) && wp_is_writable( $dir ) ? $dir : ( $create ? '' : ( is_dir( $dir ) ? $dir : '' ) );
@@ -366,6 +369,43 @@ final class Index {
 	 */
 	public static function boot(): void {
 		Jobs::register( self::JOB, static fn() => __( 'Writing the redirect index', 'zinn-seo' ), array( self::class, 'step' ) );
+		add_action( 'zinn_seo_updated_here', array( self::class, 'after_update' ) );
+		add_action( 'init', array( self::class, 'owed' ), 100 ); // After Upkeep; never on a visitor's page.
+	}
+
+	/**
+	 * Once after an update: write the index again from the table. Up to 1.0.6 a rule could be stored,
+	 * changed or deleted without its file being written (the CDN or account module switched off).
+	 *
+	 * @return void
+	 */
+	public static function after_update(): void {
+		if ( ! Store::ready() ) {
+			update_option( self::OWED, 0, true );
+			return;
+		}
+		if ( '' === self::store() ) {
+			global $wpdb;
+			if ( null === $wpdb->get_var( $wpdb->prepare( 'SELECT 1 FROM %i LIMIT 1', Store::table() ) ) ) { // phpcs:ignore WordPress.DB.DirectDatabaseQuery -- our own table, once per version.
+				update_option( self::OWED, 0, true );
+				return;
+			}
+		}
+		update_option( self::OWED, time(), true );
+		Jobs::start( self::JOB, array() );
+	}
+
+	/**
+	 * The update came while this module was off, or the job never ended: do it now. The mark goes
+	 * only when the index is written (step()); a job that keeps failing is started once a day.
+	 *
+	 * @return void
+	 */
+	public static function owed(): void {
+		$owed = (int) get_option( self::OWED, 0 );
+		if ( 1 === $owed || ( $owed > 1 && time() - $owed > DAY_IN_SECONDS ) ) {
+			self::after_update();
+		}
 	}
 
 	/**
@@ -381,6 +421,7 @@ final class Index {
 		if ( '' === $dir || ! Store::ready() ) {
 			if ( Store::ready() ) {
 				self::set_store( 'db' );
+				update_option( self::OWED, 0, true ); // Answered from the table itself.
 			}
 			return array(
 				'state'    => $state,
@@ -400,6 +441,7 @@ final class Index {
 		if ( $done ) {
 			self::write_regex( $dir );
 			self::set_store( 'files' );
+			update_option( self::OWED, 0, true );
 			self::notify();
 			update_option(
 				'zseo_redirects_built',

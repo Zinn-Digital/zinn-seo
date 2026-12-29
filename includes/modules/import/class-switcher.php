@@ -12,6 +12,7 @@ namespace ZinnDigital\ZinnSEO\Import;
 
 use ZinnDigital\ZinnSEO\Jobs;
 use ZinnDigital\ZinnSEO\Settings;
+use ZinnDigital\ZinnSEO\Switch_Guard;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -40,11 +41,19 @@ if ( ! defined( 'ABSPATH' ) ) {
  *
  * A failure after step 2 is a rollback: the other plugin on at once, the caches emptied again,
  * and the whole move undone (values, settings, redirects) by the undo job.
+ *
+ * ⛔ Nothing may leave the site between the two plugins, whatever ends the check. A host that ends
+ * three requests in a row: put back at the end of the last of them (stopped()). A process that is
+ * killed, or a next request that never comes: put back by the first request of any kind after
+ * Switch_Guard's time (5 minutes without a sign of life in a step, 20 between two steps).
  */
 final class Switcher {
 
 	/** The job that re-reads the baseline after the switch-off. */
 	public const JOB = 'import-verify';
+
+	/** Steps in a row that may end unfinished with the other plugin off, before it goes back on. */
+	public const TRIES_MAX = 3;
 
 	/**
 	 * Register the job.
@@ -53,6 +62,50 @@ final class Switcher {
 	 */
 	public static function boot(): void {
 		Jobs::register( self::JOB, static fn() => __( 'Checking the pages after the switch', 'zinn-seo' ), array( self::class, 'step' ) );
+		add_action( 'zinn_seo_job_stopped', array( self::class, 'stopped' ) );
+		// Switch_Guard::EVENT, as text: this runs at every start, and while an update is under way PHP
+		// may still hold the old class list, which does not know that class (error 500).
+		add_action( 'zseo_import_guard_finish', array( self::class, 'finish' ) );
+	}
+
+	/**
+	 * The job runner gave the check up: finish here, in the same request.
+	 *
+	 * @param string $id Job id.
+	 * @return void
+	 */
+	public static function stopped( $id ): void {
+		if ( self::JOB === $id ) {
+			self::finish();
+		}
+	}
+
+	/**
+	 * End a switch that cannot be proven any more: the other plugin on, the move undone. Nothing
+	 * happens when the switch was proven, never came to the switch-off, or is being undone already.
+	 *
+	 * @return void
+	 */
+	public static function finish(): void {
+		$state = Import::state();
+		if ( 'pending' === Jobs::get( Import::JOB_UNDO )['status'] ) {
+			Switch_Guard::disarm(); // Under way: its first phase switches the plugin on.
+			return;
+		}
+		if ( isset( $state['rollback'] ) ) {
+			if ( 0 === (int) $state['undone'] ) {
+				Import::undo( true );
+			}
+			Switch_Guard::disarm();
+			return;
+		}
+		$files = self::files( $state );
+		if ( ! is_array( $state['switching'] ?? null ) || array() === $files ) {
+			return;
+		}
+		// First of all, and with nothing that could end the request: the plugin back in the list.
+		Switch_Guard::put_back( $files );
+		self::give_up( array(), $state, __( 'could not be read', 'zinn-seo' ) );
 	}
 
 	/**
@@ -160,6 +213,7 @@ final class Switcher {
 		$state['switch_error_code'] = '';
 		unset( $state['rollback'], $state['purge'] );
 		Import::put( $state );
+		Switch_Guard::disarm();
 		delete_option( SelfCheck::BEFORE );
 		Jobs::start(
 			self::JOB,
@@ -243,7 +297,18 @@ final class Switcher {
 			return new \WP_Error( 'zinn_seo_switch_failed', __( 'Start with an import.', 'zinn-seo' ) );
 		}
 		$files = $source->active();
-		require_once ABSPATH . 'wp-admin/includes/plugin.php';
+		if ( array() === $files ) {
+			// An earlier step switched it off and ended before it could say so.
+			$files = array_map( 'strval', (array) ( $state['switching']['plugins'] ?? $state['switched']['plugins'] ?? array() ) );
+		}
+		// Noted before anything goes off: a request that ends right after knows what to put back.
+		$state['switching']            = (array) ( $state['switching'] ?? array() );
+		$state['switching']['plugins'] = $files;
+		Import::put( $state );
+		Switch_Guard::arm( $files );
+		if ( ! function_exists( 'deactivate_plugins' ) ) {
+			require_once ABSPATH . 'wp-admin/includes/plugin.php';
+		}
 		// This plugin's own listener would begin a second move when it sees the plugin go.
 		remove_action( 'deactivated_plugin', array( Import::class, 'other_plugin_switched_off' ), 10 );
 		/**
@@ -257,6 +322,7 @@ final class Switcher {
 			// Whatever did go off goes back on: half a switch is the worst of both.
 			$state['switched'] = array( 'plugins' => $files );
 			self::reactivate( $state );
+			Switch_Guard::disarm();
 			return new \WP_Error( 'zinn_seo_switch_failed', __( 'The plugin could not be deactivated, so it stays active.', 'zinn-seo' ) );
 		}
 		$state['switched'] = array(
@@ -310,7 +376,12 @@ final class Switcher {
 	 * @return array<string, mixed> The state.
 	 */
 	public static function rollback( array $state, array $failed, int $checked ): array {
-		$back               = self::reactivate( $state );
+		if ( ! is_array( $state['switched'] ?? null ) ) {
+			$state['switched'] = array( 'plugins' => (array) ( $state['switching']['plugins'] ?? array() ) );
+		}
+		$files              = self::files( $state );
+		$back               = self::reactivate( $state, true );
+		$back               = array_values( array_unique( array_merge( $back, self::on( $files ) ) ) );
 		$state['rollback']  = array(
 			'at'      => time(),
 			'plugins' => $back,
@@ -320,7 +391,8 @@ final class Switcher {
 		);
 		$state['switched']  = null;
 		$state['switching'] = null;
-		$state['purge']     = self::purge( $state );
+		Import::put( $state ); // The step may end while the caches are emptied.
+		$state['purge'] = self::purge( $state );
 		// What the comparison found no longer describes the site: it has to be run again.
 		if ( is_array( $state['check'] ) ) {
 			$state['check']['accepted'] = 0;
@@ -330,20 +402,173 @@ final class Switcher {
 		// Then the move is undone as a whole (queue Q263: "reactivate the old plugin, restore
 		// settings"). The old plugin is serving already; the undo takes back what was written.
 		Import::undo( true );
+		Switch_Guard::disarm();
 
 		return Import::state();
 	}
 
 	/**
-	 * One step of the switch.
+	 * One step of the switch. Whatever goes wrong in it once the other plugin is off, that plugin
+	 * goes back on: a step that stops with an error, one that the host ended TRIES_MAX times in a
+	 * row, and a rollback that was itself cut short.
+	 *
+	 * @param array<string, mixed> $run      State.
+	 * @param float                $deadline Microtime.
+	 * @return array<string, mixed>
+	 * @throws \Throwable When the step stopped before the other plugin was switched off.
+	 */
+	public static function step( array $run, float $deadline ): array {
+		if ( ! isset( $run['phase'] ) ) {
+			return Import::not_begun( $run ); // Only off() begins this job.
+		}
+		// The site is asked, not the job: one request often does every phase, and when it is ended
+		// the job still says the first one while the other plugin is already off.
+		$state = Import::state();
+		if ( isset( $state['rollback'] ) ) {
+			// off() clears it, so a rollback that ended early left it: finish that.
+			self::finish();
+			return Import::not_begun( $run );
+		}
+		if ( self::is_back( $state ) ) {
+			// The time ran out, or a person switched it on: its own pages would be read as ours.
+			return self::give_up( $run, $state, __( 'could not be read', 'zinn-seo' ) );
+		}
+		if ( self::is_off( $state ) ) {
+			Switch_Guard::renew();
+			$tries = (int) ( $state['switching']['tries'] ?? 0 );
+			if ( $tries >= self::TRIES_MAX ) {
+				return self::give_up( $run, $state, __( 'could not be read', 'zinn-seo' ) );
+			}
+			if ( in_array( (string) $run['phase'], array( 'sitemaps', 'before' ), true ) ) {
+				// The pages "before" were read while the other plugin served them: never read them now.
+				$run['phase'] = 'off';
+			}
+			$state['switching']          = (array) ( $state['switching'] ?? array() );
+			$state['switching']['tries'] = $tries + 1;
+			Import::put( $state );
+		}
+		try {
+			$result = self::advance( $run, $deadline );
+		} catch ( \Throwable $error ) {
+			$state = Import::state();
+			if ( ! self::is_off( $state ) ) {
+				throw $error;
+			}
+			return self::give_up( $run, $state, $error->getMessage() );
+		}
+		if ( empty( $result['done'] ) ) {
+			// This step came to its own end: the count is for steps in a row that did not.
+			$state = Import::state();
+			if ( is_array( $state['switching'] ?? null ) ) {
+				$state['switching']['tries'] = 0;
+				Import::put( $state );
+			}
+			Switch_Guard::renew( Switch_Guard::NEXT_SECONDS );
+		}
+
+		return $result;
+	}
+
+	/**
+	 * The plugin files this switch takes off (none before it comes to that).
+	 *
+	 * @param array<string, mixed> $state State.
+	 * @return array<int, string>
+	 */
+	private static function files( array $state ): array {
+		return array_values( array_map( 'strval', (array) ( $state['switched']['plugins'] ?? $state['switching']['plugins'] ?? array() ) ) );
+	}
+
+	/**
+	 * Which of these plugins are active.
+	 *
+	 * @param array<int, string> $files Plugin files.
+	 * @return array<int, string>
+	 */
+	private static function on( array $files ): array {
+		if ( ! function_exists( 'is_plugin_active' ) ) {
+			require_once ABSPATH . 'wp-admin/includes/plugin.php';
+		}
+
+		return array_values( array_filter( $files, static fn( string $file ): bool => is_plugin_active( $file ) ) );
+	}
+
+	/**
+	 * Did this switch come to the switch-off, and is the other plugin on again?
+	 *
+	 * @param array<string, mixed> $state State.
+	 * @return bool
+	 */
+	private static function is_back( array $state ): bool {
+		return is_array( $state['switching'] ?? null ) && array() !== self::on( self::files( $state ) );
+	}
+
+	/**
+	 * Did another request end this switch while this one was reading pages? The options are read
+	 * again, not this request's copy of them.
+	 *
+	 * @return bool
+	 */
+	private static function overtaken(): bool {
+		wp_cache_delete( 'alloptions', 'options' );
+		wp_cache_delete( Import::OPTION, 'options' );
+		$state = Import::state();
+
+		return isset( $state['rollback'] ) || self::is_back( $state );
+	}
+
+	/**
+	 * Has this switch taken the other plugin off (noted, or known from before it went off)?
+	 *
+	 * @param array<string, mixed> $state State.
+	 * @return bool
+	 */
+	private static function is_off( array $state ): bool {
+		if ( ! is_array( $state['switched'] ?? null ) ) {
+			$state['switched'] = array( 'plugins' => (array) ( $state['switching']['plugins'] ?? array() ) );
+		}
+
+		return array() !== self::switched_off( $state );
+	}
+
+	/**
+	 * The pages cannot be checked to the end: the other plugin back on, the move undone.
+	 *
+	 * @param array<string, mixed> $run   Job state.
+	 * @param array<string, mixed> $state State.
+	 * @param string               $why   What stopped it.
+	 * @return array<string, mixed> The job's last step.
+	 */
+	private static function give_up( array $run, array $state, string $why ): array {
+		$base  = get_option( Check::BASELINE, array() );
+		$base  = is_array( $base ) ? array_values( $base ) : array();
+		$at    = (int) ( $state['switched']['verified'] ?? 0 );
+		$state = self::rollback(
+			$state,
+			array(
+				array(
+					'url'    => (string) ( $base[ $at ]['url'] ?? home_url( '/' ) ),
+					'fields' => array( 'page' => array( '200', $why ) ),
+				),
+			),
+			$at
+		);
+		/** This action is documented in includes/modules/import/class-switcher.php */
+		do_action( 'zinn_seo_import_switched', false, $state );
+
+		return Import::not_begun( $run );
+	}
+
+	/**
+	 * The work of one step.
 	 *
 	 * @param array<string, mixed> $run      State.
 	 * @param float                $deadline Microtime.
 	 * @return array<string, mixed>
 	 */
-	public static function step( array $run, float $deadline ): array {
+	private static function advance( array $run, float $deadline ): array {
 		$state = Import::state();
-		$phase = (string) ( $run['phase'] ?? 'pages' );
+		$phase = (string) $run['phase'];
 		$base  = get_option( Check::BASELINE, array() );
 		$base  = is_array( $base ) ? array_values( $base ) : array();
 		$total = count( $base );
@@ -417,7 +642,8 @@ final class Switcher {
 				Import::put( $state );
 				$done = true;
 			} else {
-				$state          = $next;
+				$state = $next;
+				Import::put( $state );
 				$state['purge'] = self::purge( $state );
 				Import::put( $state );
 				$run['phase'] = 'pages';
@@ -427,6 +653,7 @@ final class Switcher {
 		$bad = (array) ( $state['switched']['failed'] ?? array() );
 		if ( ! $done && 'pages' === $phase ) {
 			while ( $at < $total && ! \ZinnDigital\ZinnSEO\Jobs::over( $deadline ) && array() === $bad ) {
+				Switch_Guard::renew();
 				$entry = (array) $base[ $at ];
 				$got   = Check::fetch( (string) $entry['url'] );
 				if ( 0 === $got['code'] || $got['code'] >= 500 ) {
@@ -456,6 +683,9 @@ final class Switcher {
 				}
 				$now  = Signature::from_html( $got['html'] );
 				$diff = array_diff_key( Signature::diff( (array) $entry['theirs'], $now, (string) ( $entry['page'] ?? '' ), (string) $entry['url'] ), array_flip( (array) ( $entry['open'] ?? array() ) ) );
+				if ( isset( $diff['og_description'] ) || isset( $diff['x_description'] ) ) {
+					$diff = Signature::shop_fills( $diff, Signature::shop_texts() );
+				}
 				if ( array() !== (array) ( $now['doubled'] ?? array() ) ) {
 					$diff['doubled'] = array( array(), (array) $now['doubled'] );
 				}
@@ -496,6 +726,10 @@ final class Switcher {
 			$done = true;
 		}
 
+		if ( is_array( $state['switched'] ) && self::overtaken() ) {
+			self::finish();
+			return Import::not_begun( $run );
+		}
 		if ( is_array( $state['switched'] ) ) {
 			$state['switched']['verified'] = $at;
 			$state['switched']['failed']   = $bad;
@@ -513,6 +747,7 @@ final class Switcher {
 			// Once more now every page was read: what a visitor got in between is gone too.
 			$state['purge'] = self::purge( $state );
 			Import::put( $state );
+			Switch_Guard::disarm();
 		} elseif ( ! $done ) {
 			Import::put( $state );
 		}
@@ -537,25 +772,62 @@ final class Switcher {
 	}
 
 	/**
-	 * Switch the other plugin back on (rollback and undo). Silent: its activation routine set
-	 * the site up once already, and must not redirect this request to its welcome screen.
+	 * May whoever asks switch a plugin on? (The same right WordPress's Plugins screen needs.)
+	 *
+	 * @return bool
+	 */
+	public static function may_activate(): bool {
+		return current_user_can( 'activate_plugins' ) || ( defined( 'WP_CLI' ) && WP_CLI );
+	}
+
+	/**
+	 * The plugin files this move switched off that are installed and still off.
 	 *
 	 * @param array<string, mixed> $state State.
-	 * @return array<int, string> The files activated.
+	 * @return array<int, string>
 	 */
-	public static function reactivate( array $state ): array {
-		$files = (array) ( $state['switched']['plugins'] ?? array() );
+	public static function switched_off( array $state ): array {
+		$files = array_map( 'strval', (array) ( $state['switched']['plugins'] ?? array() ) );
 		if ( array() === $files ) {
 			return array();
 		}
-		require_once ABSPATH . 'wp-admin/includes/plugin.php';
+		if ( ! function_exists( 'activate_plugin' ) || ! function_exists( 'is_plugin_active' ) ) {
+			require_once ABSPATH . 'wp-admin/includes/plugin.php';
+		}
+
+		return array_values( array_filter( $files, static fn( string $file ): bool => file_exists( WP_PLUGIN_DIR . '/' . $file ) && ! is_plugin_active( $file ) ) );
+	}
+
+	/**
+	 * Switch the other plugin back on (rollback and undo). Silent: its activation routine set
+	 * the site up once already, and must not redirect this request to its welcome screen.
+	 *
+	 * @param array<string, mixed> $state   State.
+	 * @param bool                 $was_on  It ran until this switch: when WordPress refuses (its
+	 *                                      header now asks for more than the site has), the list of
+	 *                                      active plugins is put back as it was.
+	 * @return array<int, string> The files activated.
+	 */
+	public static function reactivate( array $state, bool $was_on = false ): array {
 		$back = array();
-		foreach ( $files as $file ) {
-			if ( file_exists( WP_PLUGIN_DIR . '/' . $file ) && ! is_plugin_active( (string) $file ) ) {
-				$result = activate_plugin( (string) $file, '', false, true );
-				if ( ! is_wp_error( $result ) ) {
-					$back[] = (string) $file;
+		foreach ( self::switched_off( $state ) as $file ) {
+			try {
+				$refused = is_wp_error( activate_plugin( $file, '', false, true ) );
+			} catch ( \Throwable $error ) {
+				$refused = true;
+			}
+			if ( $refused && $was_on ) {
+				$active = array_map( 'strval', (array) get_option( 'active_plugins', array() ) );
+				if ( ! in_array( $file, $active, true ) ) {
+					$active[] = $file;
+					sort( $active );
+					// wporg-justified: the rollback of a switch puts back a plugin that ran until it, also from the background job, where nobody is signed in; the routes that begin a switch ask for the capability.
+					update_option( 'active_plugins', $active );
 				}
+				$refused = false;
+			}
+			if ( ! $refused ) {
+				$back[] = $file;
 			}
 		}
 

@@ -75,7 +75,8 @@ final class Ai {
 	 * @return array{items: array<int, array<string, mixed>>, cost_micros: int, provider: string, credits: bool}|\WP_Error
 	 */
 	public static function run( string $task, array $ids, array $opts = array() ) {
-		$def = Tasks::get( $task );
+		// Switched off, AI answers nobody: another module may still offer a button that asks it.
+		$def = \ZinnDigital\ZinnSEO\Modules::enabled( 'ai' ) ? Tasks::get( $task ) : null;
 		if ( null === $def ) {
 			/* translators: %s: an AI task's id. */
 			return new \WP_Error( 'zinn_seo_ai_task', sprintf( __( 'There is no AI task called %s.', 'zinn-seo' ), $task ), array( 'status' => 404 ) );

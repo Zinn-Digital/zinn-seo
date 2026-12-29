@@ -44,6 +44,9 @@ final class Llms {
 	/** Cache folder under uploads. */
 	public const DIR = 'zd-private/llms';
 
+	/** WooCommerce's writer of its llms.txt section (11.4 and later). */
+	private const SHOP_LLMS = 'Automattic\\WooCommerce\\Internal\\LlmsTxt\\LlmsTxt';
+
 	/**
 	 * Settings.
 	 *
@@ -185,6 +188,10 @@ final class Llms {
 			return '';
 		}
 		$name = '' === $lang ? 'default' : strtolower( (string) preg_replace( '/[^a-z0-9]+/i', '-', $lang ) );
+		// WooCommerce switched on, off or updated: another file, so its section is never out of date.
+		if ( '' === $lang && ! $full && self::shop_speaks() ) {
+			$name .= '-woo-' . strtolower( (string) preg_replace( '/[^a-z0-9]+/i', '-', (string) constant( 'WC_VERSION' ) ) );
+		}
 
 		return $dir . '/' . $name . ( $full ? '-full' : '' ) . '.txt';
 	}
@@ -245,6 +252,31 @@ final class Llms {
 	}
 
 	/**
+	 * The home page's line where it lists the newest posts: it is no page then, so no list of pages
+	 * names it. Not where the site chose the pages itself or keeps it out of search. Pure.
+	 *
+	 * @param string $shows   `show_on_front`.
+	 * @param string $picked  The pages the site chose (`llms_pages`).
+	 * @param bool   $noindex Kept out of search.
+	 * @param string $url     Its address.
+	 * @param string $desc    Its meta description.
+	 * @return array<int, array{title: string, url: string, desc: string}>
+	 */
+	public static function home_item( string $shows, string $picked, bool $noindex, string $url, string $desc ): array {
+		if ( 'page' === $shows || '' !== trim( $picked ) || $noindex || '' === $url ) {
+			return array();
+		}
+
+		return array(
+			array(
+				'title' => __( 'Home', 'zinn-seo' ),
+				'url'   => $url,
+				'desc'  => $desc,
+			),
+		);
+	}
+
+	/**
 	 * The listed pages, as sections of posts.
 	 *
 	 * @return array<int, array{title: string, posts: array<int, \WP_Post>}>
@@ -285,6 +317,7 @@ final class Llms {
 		$sections[] = array(
 			'title' => __( 'Key pages', 'zinn-seo' ),
 			'posts' => $key,
+			'links' => self::home_item( (string) get_option( 'show_on_front' ), (string) Settings::get( 'llms_pages', '' ), isset( Resolver::robots( Context::for_key( 'home' ) )['noindex'] ), (string) home_url( '/' ), Resolver::description( Context::for_key( 'home' ) ) ),
 		);
 		foreach ( self::types() as $type ) {
 			$object = get_post_type_object( $type );
@@ -452,8 +485,105 @@ final class Llms {
 		if ( $switched ) {
 			restore_previous_locale();
 		}
+		if ( '' === $lang && ! $full ) {
+			$shop = self::shop_section( $out );
+			$out .= '' !== $shop ? "\n" . $shop : '';
+		}
 
 		return $out;
+	}
+
+	/**
+	 * Does WooCommerce (11.4 and later) have a section for llms.txt? It adds one only to a file of
+	 * its own, which it does not serve while ours answers the address.
+	 *
+	 * @return bool
+	 */
+	private static function shop_speaks(): bool {
+		return defined( 'WC_VERSION' )
+			&& function_exists( 'wc_get_container' )
+			&& method_exists( self::SHOP_LLMS, 'get_status' )
+			&& 'yes' !== get_option( 'woocommerce_coming_soon' )
+			// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WooCommerce's own switch.
+			&& (bool) apply_filters( 'woocommerce_enable_llms_txt', true );
+	}
+
+	/**
+	 * WooCommerce's section: how an AI assistant reads the shop's products and uses its cart. The
+	 * policy pages it also lists are left out when the file lists them already or when they are
+	 * kept out of search.
+	 *
+	 * @param string $listed The file so far.
+	 * @return string
+	 */
+	private static function shop_section( string $listed ): string {
+		if ( ! self::shop_speaks() ) {
+			return '';
+		}
+		try {
+			$status = wc_get_container()->get( self::SHOP_LLMS )->get_status();
+		} catch ( \Throwable $e ) {
+			// An internal class of WooCommerce: a version that changed it costs its section only.
+			return '';
+		}
+		$section = is_array( $status ) && is_string( $status['section'] ?? null ) ? $status['section'] : '';
+		$links   = array_map( 'untrailingslashit', self::links( $listed ) );
+
+		return self::section_without(
+			$section,
+			static function ( string $url ) use ( $links ): bool {
+				if ( in_array( untrailingslashit( $url ), $links, true ) ) {
+					return true;
+				}
+				$id   = url_to_postid( $url );
+				$post = $id > 0 ? get_post( $id ) : null;
+
+				return $post instanceof \WP_Post && isset( Resolver::robots( Context::for_post( $post ) )['noindex'] );
+			}
+		);
+	}
+
+	/**
+	 * A ready-made Markdown section without the link lines `$skip` refuses; a heading left with
+	 * nothing under it goes too. Here and not in Llms_Text: after an update made outside the web
+	 * server PHP may run this file beside the older version's copy of that one for a minute.
+	 *
+	 * @param string                 $section Markdown.
+	 * @param callable(string): bool $skip    True for an address to leave out.
+	 * @return string
+	 */
+	public static function section_without( string $section, callable $skip ): string {
+		$out     = array();
+		$heading = '';
+		foreach ( (array) preg_split( '/\R/', trim( $section ) ) as $line ) {
+			$line = rtrim( (string) $line );
+			if ( str_starts_with( $line, '#' ) ) {
+				$heading = $line;
+				continue;
+			}
+			if ( '' === $line || ( 1 === preg_match( '/^[-*] \[[^\]]*\]\(([^)\s]+)\)/', $line, $m ) && $skip( $m[1] ) ) ) {
+				continue;
+			}
+			if ( '' !== $heading ) {
+				array_push( $out, '', $heading, '' );
+				$heading = '';
+			}
+			$out[] = $line;
+		}
+
+		return array() === $out ? '' : trim( implode( "\n", $out ) ) . "\n";
+	}
+
+	/**
+	 * The addresses a text links to.
+	 *
+	 * @param string $text Markdown.
+	 * @return array<int, string>
+	 */
+	public static function links( string $text ): array {
+		preg_match_all( '/\]\(([^)\s]+)\)/', $text, $m );
+
+		return $m[1];
 	}
 
 	/**

@@ -17,6 +17,19 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+// Our main file loads Code_Cache before this one. Not there = PHP still runs the main file of a
+// version that did not know it (1.0.6), beside these new files: this one request goes on without us.
+if ( ! class_exists( \ZinnDigital\ZinnSEO\Code_Cache::class, false ) ) {
+	if ( ! is_readable( __DIR__ . '/class-code-cache.php' ) && time() - (int) filectime( __FILE__ ) < 62 ) {
+		return; // The update is still being copied: the next request has the rest.
+	}
+	require_once __DIR__ . '/php-functions-guard.php';
+	require_once __DIR__ . '/class-code-cache.php';
+	if ( \ZinnDigital\ZinnSEO\Code_Cache::old_start( ZINN_SEO_FILE ) ) {
+		return;
+	}
+}
+
 require_once __DIR__ . '/class-autoload.php';
 \ZinnDigital\ZinnSEO\Autoload::register();
 require_once __DIR__ . '/class-modules.php';

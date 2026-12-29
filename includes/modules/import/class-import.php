@@ -49,6 +49,9 @@ final class Import {
 	/** The undo job. */
 	public const JOB_UNDO = 'import-undo';
 
+	/** The scheduled event that looks whether the undo came to its end. */
+	public const UNDO_AGAIN = 'zseo_import_undo_again';
+
 	/** Non-autoloaded state of the move. */
 	public const OPTION = 'zseo_import';
 
@@ -159,6 +162,7 @@ final class Import {
 	public static function boot(): void {
 		Jobs::register( self::JOB, static fn() => __( 'Importing from another SEO plugin', 'zinn-seo' ), array( self::class, 'step' ) );
 		Jobs::register( self::JOB_UNDO, static fn() => __( 'Undoing an import', 'zinn-seo' ), array( self::class, 'undo_step' ) );
+		add_action( self::UNDO_AGAIN, array( self::class, 'undo_again' ) );
 		Check::boot();
 		Verify::boot();
 		Switcher::boot();
@@ -1131,6 +1135,12 @@ final class Import {
 		if ( 0 === (int) $state['begun'] && null === $state['applied'] ) {
 			return new \WP_Error( 'zinn_seo_nothing_to_undo', __( 'Nothing was imported here.', 'zinn-seo' ), array( 'status' => 409 ) );
 		}
+		// Switching a plugin ON needs WordPress's own right to do that. The steps run in background
+		// requests where nobody is signed in, so the answer is taken here and travels with the run.
+		$activate = $rollback || Switcher::may_activate();
+		if ( ! $activate && array() !== Switcher::switched_off( $state ) ) {
+			return new \WP_Error( 'zinn_seo_undo_refused', __( 'Only an administrator can change this.', 'zinn-seo' ), array( 'status' => 403 ) );
+		}
 		foreach ( array( self::JOB, Check::JOB, Verify::JOB, Switcher::JOB ) as $job ) {
 			if ( $rollback && Switcher::JOB === $job ) {
 				continue;
@@ -1150,16 +1160,78 @@ final class Import {
 			$batches[] = (string) $state['batch'];
 		}
 
+		self::look_again( 0 ); // Before the first step: however that one ends, the undo is not forgotten.
+
 		return Jobs::start(
 			self::JOB_UNDO,
 			array(
 				'phase'    => 'plugin',
+				'activate' => $activate,
 				'batches'  => $batches,
 				'cursor'   => 0,
 				'restored' => 0,
 				'kept'     => 0,
 				'redirect' => 0,
 			)
+		);
+	}
+
+	/**
+	 * Did the undo come to its end? The job runner gives a job up when its steps keep ending the
+	 * request, and an undo left there would leave copied values behind. So it goes on from where
+	 * it was, later each time, until it is done or a person cancels it.
+	 *
+	 * @return void
+	 */
+	public static function undo_again(): void {
+		$job = Jobs::get( self::JOB_UNDO );
+		if ( ! in_array( (string) $job['status'], array( 'pending', 'paused', 'failed' ), true ) ) {
+			return;
+		}
+		self::look_again( time() - (int) $job['started'] );
+		if ( 'failed' === (string) $job['status'] ) {
+			Jobs::control( self::JOB_UNDO, 'resume' );
+		}
+	}
+
+	/**
+	 * Seconds until the undo is looked at again: as long as it has been going, so the time doubles.
+	 *
+	 * @param int $age Seconds since the undo began.
+	 * @return int Five minutes at least, a day at most.
+	 */
+	public static function undo_rest( int $age ): int {
+		return max( 300, min( DAY_IN_SECONDS, $age ) );
+	}
+
+	/**
+	 * Ask for the next look at the undo.
+	 *
+	 * @param int $age Seconds since the undo began.
+	 * @return void
+	 */
+	private static function look_again( int $age ): void {
+		wp_clear_scheduled_hook( self::UNDO_AGAIN );
+		wp_schedule_single_event( time() + self::undo_rest( $age ), self::UNDO_AGAIN );
+	}
+
+	/**
+	 * A step's answer for a job nobody began through its own entry point: over, nothing done.
+	 *
+	 * `POST /jobs/{id}` with `start` starts any job from an empty state. The undo and the switch
+	 * check who asks where they begin, so a run that did not begin there does nothing.
+	 *
+	 * @param array<string, mixed> $run State.
+	 * @return array<string, mixed>
+	 */
+	public static function not_begun( array $run ): array {
+		return array(
+			'state'    => $run,
+			'done'     => true,
+			'progress' => array(
+				'done'  => 0,
+				'total' => 0,
+			),
 		);
 	}
 
@@ -1171,13 +1243,16 @@ final class Import {
 	 * @return array<string, mixed>
 	 */
 	public static function undo_step( array $run, float $deadline ): array {
+		if ( ! isset( $run['phase'] ) ) {
+			return self::not_begun( $run ); // Only undo() begins this job.
+		}
 		$state = self::state();
 		self::history();
 		$done = false;
 		while ( ! $done && ! \ZinnDigital\ZinnSEO\Jobs::over( $deadline ) ) {
 			switch ( (string) $run['phase'] ) {
 				case 'plugin':
-					$run['reactivated'] = Switcher::reactivate( $state );
+					$run['reactivated'] = empty( $run['activate'] ) ? array() : Switcher::reactivate( $state );
 					$run['phase']       = 'fields';
 					break;
 				case 'fields':

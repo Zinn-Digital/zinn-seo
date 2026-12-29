@@ -88,7 +88,7 @@ export function socialExtras() {
  * @param {Function} props.onChange Partial change.
  * @return {Element} The tab.
  */
-function SharingTab( { value, onChange, data } ) {
+export function SharingTab( { value, onChange, data } ) {
 	return (
 		<div className="zseo-stack">
 			<PanelBody
@@ -282,6 +282,26 @@ function SharingTab( { value, onChange, data } ) {
 							/>
 						) ) }
 					</BaseControl>
+					{ ( value.social_rank_math ||
+						( value.social_extras || [] ).includes(
+							'product'
+						) ) && (
+						<ToggleControl
+							__nextHasNoMarginBottom
+							label={ __(
+								'Use the SKU as a product’s ID on shared links',
+								'zinn-seo'
+							) }
+							help={ __(
+								'Facebook, Instagram and Pinterest catalogues recognise a product by this ID. Off: the ID WooCommerce prints itself (WooCommerce 11.4 and later). Change it only if your catalogue uses the other one: with a new ID, the product counts as a new product.',
+								'zinn-seo'
+							) }
+							checked={ value.social_product_sku !== false }
+							onChange={ ( v ) =>
+								onChange( { social_product_sku: v } )
+							}
+						/>
+					) }
 				</div>
 			</PanelBody>
 			<PanelBody title={ __( 'Mastodon and the fediverse', 'zinn-seo' ) }>

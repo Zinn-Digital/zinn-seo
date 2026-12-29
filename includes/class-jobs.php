@@ -1392,6 +1392,15 @@ final class Jobs {
 				Jobs_Pace::rest( Jobs_Pace::rest_after( (int) ( $stepping['level'] ?? 0 ), microtime( true ) - $began, max( 0.1, (float) ( $stepping['budget'] ?? self::STEP_SECONDS ) ) ) );
 			}
 		}
+		if ( 'failed' === (string) $job['status'] ) {
+			/**
+			 * Fires when a job was stopped for good because its steps kept ending the request:
+			 * nothing steps it again, so work that must not stay half done is finished here.
+			 *
+			 * @param string $id Job id.
+			 */
+			do_action( 'zinn_seo_job_stopped', $id );
+		}
 		$cli = defined( 'WP_CLI' ) && WP_CLI;
 		if ( $cli ) {
 			self::$exit_ran = true; // The end of this process is dealt with here: on_exit() chains nothing more.

@@ -386,7 +386,7 @@ final class Rollback {
 		// A visitor cannot list or fetch the copy (Apache; elsewhere every file still refuses to
 		// run outside WordPress).
 		$wp_filesystem->put_contents( $dir . '/.htaccess', "Require all denied\nDeny from all\n" );
-		$wp_filesystem->put_contents( $dir . '/index.php', "<?php\n// Silence is golden.\n" );
+		$wp_filesystem->put_contents( $dir . '/index.html', '' );
 		$copied = copy_dir( untrailingslashit( ZINN_SEO_DIR ), $dir . '/plugin' );
 		if ( is_wp_error( $copied ) || ! $wp_filesystem->exists( $dir . '/plugin/zinn-seo.php' ) ) {
 			$wp_filesystem->delete( $dir, true );

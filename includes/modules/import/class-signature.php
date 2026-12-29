@@ -452,6 +452,51 @@ final class Signature {
 	}
 
 	/**
+	 * Does this WooCommerce print sharing tags of its own (11.4 and later)?
+	 *
+	 * @return bool
+	 */
+	public static function shop_tags(): bool {
+		return class_exists( '\Automattic\WooCommerce\Internal\StructuredData\CatalogOpenGraphTags' );
+	}
+
+	/**
+	 * The texts WooCommerce (11.4 and later) puts in `og:description` on a product list where no
+	 * plugin prints one: the shop page's excerpt, else the site's tagline. Empty without it.
+	 *
+	 * @return array<int, string>
+	 */
+	public static function shop_texts(): array {
+		if ( ! self::shop_tags() || ! function_exists( 'wc_get_page_id' ) ) {
+			return array();
+		}
+		$shop  = get_post( (int) wc_get_page_id( 'shop' ) );
+		$texts = array( (string) get_bloginfo( 'description' ), $shop instanceof \WP_Post ? wp_strip_all_tags( $shop->post_excerpt ) : '' );
+		$cut   = function_exists( 'wc_trim_string' ) ? array_map( 'wc_trim_string', $texts ) : array();
+
+		return array_values( array_unique( array_filter( array_map( array( self::class, 'text' ), array_merge( $texts, $cut ) ) ) ) );
+	}
+
+	/**
+	 * A difference without the shared description WooCommerce filled in: the other plugin printed an
+	 * EMPTY one (Squirrly on a list with no description), which kept WooCommerce from adding its
+	 * own. No text of the site is lost, so it is no reason to undo a move. Pure.
+	 *
+	 * @param array<string, array{0: mixed, 1: mixed}> $diff  What differs.
+	 * @param array<int, string>                       $texts shop_texts().
+	 * @return array<string, array{0: mixed, 1: mixed}>
+	 */
+	public static function shop_fills( array $diff, array $texts ): array {
+		foreach ( array( 'og_description', 'x_description' ) as $field ) {
+			if ( isset( $diff[ $field ] ) && '' === $diff[ $field ][0] && in_array( $diff[ $field ][1], $texts, true ) ) {
+				unset( $diff[ $field ] );
+			}
+		}
+
+		return $diff;
+	}
+
+	/**
 	 * Where two signatures differ: field => [theirs, ours]. For `types` only what THEY printed
 	 * and we do not.
 	 *

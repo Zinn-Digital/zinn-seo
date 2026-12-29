@@ -350,6 +350,7 @@ final class Surerank extends Source {
 		$out['robots_max_image']   = 'off';
 		$out['robots_max_video']   = 'off';
 		$out['social_extras']      = array( 'publisher_all', 'product', 'product_labels' );
+		$out                       = array_merge( $out, self::catalogue_id() );
 		// Its "fallback image" is what a page with no picture of its own is shared with (the
 		// search results page included): the site's sharing image here (IMP2).
 		$fallback = self::image_id( is_scalar( $o['fallback_image'] ?? null ) ? (string) $o['fallback_image'] : '' );

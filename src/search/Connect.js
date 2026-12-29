@@ -83,9 +83,15 @@ export default function Connect( { data, link, google } ) {
 		);
 	const disconnect = () =>
 		act.run( 'disconnect', () =>
-			seoFetch( '/search/google', { method: 'DELETE' } ).then( ( r ) =>
-				link.setData( r )
-			)
+			seoFetch( '/search/google', { method: 'DELETE' } )
+				.then( ( r ) => link.setData( r ) )
+				// Zinn® may still be deleting the key: Google is off then, so ask what is true
+				// now instead of leaving "connected" beside a message that says it is not.
+				.catch( ( error ) =>
+					link.reload().then( () => {
+						throw error;
+					} )
+				)
 		);
 
 	if ( ! google.zinn_connected ) {
