@@ -110,8 +110,34 @@ final class Import_Rest {
 			)
 		);
 		$post( '/import/accept', static fn() => Check::accept() );
-		$post( '/import/switch', static fn() => Switcher::off() );
-		$post( '/import/undo', static fn() => Import::undo() );
+		// These two switch a plugin off or on: only from the admin screens.
+		$screens = static fn(): bool => self::can() && Capabilities::in_admin_screens();
+		register_rest_route(
+			$ns,
+			'/import/switch',
+			array(
+				'methods'             => \WP_REST_Server::CREATABLE,
+				'callback'            => static function () {
+					$result = Switcher::off();
+					return is_wp_error( $result ) ? $result : rest_ensure_response( Import::describe() );
+				},
+				'permission_callback' => $screens,
+				'args'                => array(),
+			)
+		);
+		register_rest_route(
+			$ns,
+			'/import/undo',
+			array(
+				'methods'             => \WP_REST_Server::CREATABLE,
+				'callback'            => static function () {
+					$result = Import::undo();
+					return is_wp_error( $result ) ? $result : rest_ensure_response( Import::describe() );
+				},
+				'permission_callback' => $screens,
+				'args'                => array(),
+			)
+		);
 		// Our team's report of a done-for-you move (Q371(b)): the ticket it was sent on.
 		$post(
 			'/import/team-report',

@@ -98,7 +98,7 @@ final class Link_Updates_Rest {
 		if ( '' === trim( $path, '/' ) && wp_parse_url( $old, PHP_URL_HOST ) === wp_parse_url( $home, PHP_URL_HOST ) ) {
 			return new \WP_Error( 'zinn_seo_bad_addresses', __( 'The old address cannot be your home page: every link on the site starts with it.', 'zinn-seo' ), array( 'status' => 400 ) );
 		}
-		$queued = Link_Updates::queue( $old, $new, (int) url_to_postid( $new ), 'manual' );
+		$queued = Link_Updates::queue( $old, $new, (int) url_to_postid( $new ), 'manual', get_current_user_id() );
 
 		return is_wp_error( $queued ) ? $queued : self::get();
 	}

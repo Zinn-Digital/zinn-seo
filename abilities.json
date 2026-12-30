@@ -8027,35 +8027,6 @@
             "mcp_tool": "zinn-seo-suggest-links"
         },
         {
-            "name": "zinn-seo/switch-off-old-plugin",
-            "label": "Switch off the old SEO plugin",
-            "description": "Deactivates the old SEO plugin after a clean comparison. It can be undone.",
-            "edition": "free",
-            "capability": "the REST route's own per-item permission check",
-            "annotations": {
-                "readonly": false,
-                "destructive": false,
-                "idempotent": false
-            },
-            "input_schema": {
-                "type": "object",
-                "additionalProperties": true,
-                "properties": {
-                    "dry_run": {
-                        "type": "boolean",
-                        "description": "True: change nothing, and answer what this call would send and what the site holds now."
-                    }
-                },
-                "default": {}
-            },
-            "output_schema": {},
-            "rest": {
-                "method": "POST",
-                "path": "/wp-json/wp-abilities/v1/abilities/zinn-seo/switch-off-old-plugin/run"
-            },
-            "mcp_tool": "zinn-seo-switch-off-old-plugin"
-        },
-        {
             "name": "zinn-seo/sync-notices",
             "label": "Fetch new notices",
             "description": "Fetches new notices from the Zinn® account now.",
@@ -8323,35 +8294,6 @@
                 "path": "/wp-json/wp-abilities/v1/abilities/zinn-seo/undo-hide-content-types/run"
             },
             "mcp_tool": "zinn-seo-undo-hide-content-types"
-        },
-        {
-            "name": "zinn-seo/undo-import",
-            "label": "Undo a move",
-            "description": "Puts back the values the move overwrote and switches the old plugin on again.",
-            "edition": "free",
-            "capability": "the REST route's own per-item permission check",
-            "annotations": {
-                "readonly": false,
-                "destructive": false,
-                "idempotent": false
-            },
-            "input_schema": {
-                "type": "object",
-                "additionalProperties": true,
-                "properties": {
-                    "dry_run": {
-                        "type": "boolean",
-                        "description": "True: change nothing, and answer what this call would send and what the site holds now."
-                    }
-                },
-                "default": {}
-            },
-            "output_schema": {},
-            "rest": {
-                "method": "POST",
-                "path": "/wp-json/wp-abilities/v1/abilities/zinn-seo/undo-import/run"
-            },
-            "mcp_tool": "zinn-seo-undo-import"
         },
         {
             "name": "zinn-seo/update-check-profile",

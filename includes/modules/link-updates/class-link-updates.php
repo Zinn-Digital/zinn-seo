@@ -91,15 +91,17 @@ final class Link_Updates {
 	 * @param string $to    New address.
 	 * @param int    $target The post now at the new address (0: unknown).
 	 * @param string $why    post or manual.
+	 * @param int    $user   Who asked for it; 0 when the site does it by itself.
 	 * @return true|\WP_Error
 	 */
-	public static function queue( string $old, string $to, int $target, string $why ) {
+	public static function queue( string $old, string $to, int $target, string $why, int $user = 0 ) {
 		$queue   = self::queued();
 		$queue[] = array(
 			'old'    => esc_url_raw( $old ),
 			'new'    => esc_url_raw( $to ),
 			'target' => $target,
 			'why'    => $why,
+			'user'   => $user,
 			'at'     => time(),
 		);
 		update_option( self::QUEUE, $queue, false );
@@ -291,12 +293,28 @@ final class Link_Updates {
 	}
 
 	/**
+	 * May this change touch that post, or the menus? A change somebody asked for reaches what that
+	 * person may edit; the work runs in the background, so their ID travels with it. One the site
+	 * makes by itself (an address changed) has no person and reaches everything.
+	 *
+	 * @param array<string, mixed> $change Change.
+	 * @param string               $cap    Capability.
+	 * @param int                  ...$ids The post, for a capability about one.
+	 * @return bool
+	 */
+	private static function may( array $change, string $cap, int ...$ids ): bool {
+		$user = (int) ( $change['user'] ?? 0 );
+
+		return 0 === $user || user_can( $user, $cap, ...$ids );
+	}
+
+	/**
 	 * Rewrite one post. Saved through WordPress (a revision), with the content filters that would
 	 * strip HTML set aside: this is the post's own content moved, not new input.
 	 *
 	 * @param int                  $id     Post.
 	 * @param array<string, mixed> $change The change.
-	 * @return int Links rewritten.
+	 * @return int Links rewritten; -1 when there were some and the person who asked may not edit it.
 	 */
 	public static function update_post( int $id, array $change ): int {
 		$w = \ZinnDigital\ZinnSEO\Content\Writer::open( $id );
@@ -318,6 +336,9 @@ final class Link_Updates {
 		if ( ! $w->changed() ) {
 			return 0;
 		}
+		if ( ! self::may( $change, 'edit_post', $id ) ) {
+			return -1; // Nothing is saved; the screen says that links were left.
+		}
 		$done = $w->save();
 
 		return is_wp_error( $done ) ? 0 : $count;
@@ -327,10 +348,11 @@ final class Link_Updates {
 	 * Menu links typed as custom addresses.
 	 *
 	 * @param array<string, mixed> $change The change.
-	 * @return int Updated.
+	 * @return int Updated; -1 when there were some and the person who asked may not edit menus.
 	 */
 	public static function update_menus( array $change ): int {
 		global $wpdb;
+		$may  = self::may( $change, 'edit_theme_options' );
 		$done = 0;
 		foreach ( self::forms( (string) $change['old'], home_url( '/' ) ) as $form ) {
 			if ( '/' === $form ) {
@@ -342,6 +364,9 @@ final class Link_Updates {
 				$n   = 0;
 				$new = self::rewrite( ' href="' . (string) $row->meta_value . '"', (string) $change['old'], (string) $change['new'], home_url( '/' ), $n );
 				if ( $n > 0 && 1 === preg_match( '/href="([^"]*)"/', $new, $m ) ) {
+					if ( ! $may ) {
+						return -1;
+					}
 					update_post_meta( (int) $row->post_id, '_menu_item_url', esc_url_raw( $m[1] ) );
 					++$done;
 				}
@@ -388,7 +413,8 @@ final class Link_Updates {
 						'at'    => time(),
 						'posts' => (int) ( $state['posts'] ?? 0 ),
 						'links' => (int) ( $state['links'] ?? 0 ),
-						'menus' => $menus,
+						'menus' => max( 0, $menus ),
+						'left'  => $menus < 0 || ! empty( $state['left'] ),
 					)
 				);
 				update_option( self::LOG, array_slice( $log, 0, self::LOG_SIZE ), false );
@@ -402,6 +428,8 @@ final class Link_Updates {
 				if ( $links > 0 ) {
 					$state['posts'] = (int) ( $state['posts'] ?? 0 ) + 1;
 					$state['links'] = (int) ( $state['links'] ?? 0 ) + $links;
+				} elseif ( $links < 0 ) {
+					$state['left'] = true;
 				}
 				$state['after'] = $id;
 				if ( \ZinnDigital\ZinnSEO\Jobs::over( $deadline ) ) {

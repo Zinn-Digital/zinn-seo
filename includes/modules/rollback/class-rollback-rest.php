@@ -51,7 +51,7 @@ final class Rollback_Rest {
 								$done = Rollback::run( (string) $request->get_param( 'version' ) );
 								return is_wp_error( $done ) ? $done : rest_ensure_response( $done );
 							},
-							'permission_callback' => static fn(): bool => Capabilities::can_manage() && Rollback::allowed(),
+							'permission_callback' => static fn(): bool => Capabilities::can_manage() && Rollback::allowed() && Capabilities::in_admin_screens(),
 							'args'                => array(
 								'version' => array(
 									'type'     => 'string',

@@ -134,6 +134,17 @@ final class Links_Rest {
 	}
 
 	/**
+	 * May the current user be shown this post in a list? One behind a password needs the right to
+	 * edit it, everything else WordPress's own right to read it.
+	 *
+	 * @param \WP_Post $post Post.
+	 * @return bool
+	 */
+	private static function may_see( \WP_Post $post ): bool {
+		return current_user_can( '' !== (string) $post->post_password ? 'edit_post' : 'read_post', $post->ID );
+	}
+
+	/**
 	 * A post as a report row.
 	 *
 	 * @param int                            $id     Post.
@@ -142,7 +153,7 @@ final class Links_Rest {
 	 */
 	public static function row( int $id, array $counts ): ?array {
 		$p = get_post( $id );
-		if ( ! $p instanceof \WP_Post ) {
+		if ( ! $p instanceof \WP_Post || ! self::may_see( $p ) ) {
 			return null;
 		}
 

@@ -173,6 +173,13 @@ export default function LinkUpdatesTab( { data } ) {
 										),
 										r.menus
 									)
+								: '' ) +
+							( r.left
+								? ' · ' +
+									__(
+										'Some links were left as they are, because the person who asked for this change is not allowed to edit those posts or menus.',
+										'zinn-seo'
+									)
 								: '' ),
 					},
 					{

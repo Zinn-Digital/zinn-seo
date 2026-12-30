@@ -3105,19 +3105,9 @@ final class Rest_Map {
 				),
 			),
 			array(
-				'method'      => 'POST',
-				'route'       => '/zinn-seo/v1/import/switch',
-				'name'        => 'zinn-seo/switch-off-old-plugin',
-				'label'       => __( 'Switch off the old SEO plugin', 'zinn-seo' ),
-				'description' => __( 'Deactivates the old SEO plugin after a clean comparison. It can be undone.', 'zinn-seo' ),
-				'edition'     => 'free',
-				'capability'  => 'the REST route\'s own per-item permission check',
-				'args'        => array(
-					'dry_run' => array(
-						'type'        => 'boolean',
-						'description' => __( 'True: change nothing, and answer what this call would send and what the site holds now.', 'zinn-seo' ),
-					),
-				),
+				'method' => 'POST',
+				'route'  => '/zinn-seo/v1/import/switch',
+				'exempt' => 'switches another plugin off: the person signed in decides that on the Import screen',
 			),
 			array(
 				'method' => 'POST',
@@ -3125,19 +3115,9 @@ final class Rest_Map {
 				'exempt' => 'Staff record of a done-for-you move: our team links the ticket its report went on after doing the move by hand (Q371(b), docs/1103 §4). Not an agent action: an agent saying a move is done would be a claim nobody made.',
 			),
 			array(
-				'method'      => 'POST',
-				'route'       => '/zinn-seo/v1/import/undo',
-				'name'        => 'zinn-seo/undo-import',
-				'label'       => __( 'Undo a move', 'zinn-seo' ),
-				'description' => __( 'Puts back the values the move overwrote and switches the old plugin on again.', 'zinn-seo' ),
-				'edition'     => 'free',
-				'capability'  => 'the REST route\'s own per-item permission check',
-				'args'        => array(
-					'dry_run' => array(
-						'type'        => 'boolean',
-						'description' => __( 'True: change nothing, and answer what this call would send and what the site holds now.', 'zinn-seo' ),
-					),
-				),
+				'method' => 'POST',
+				'route'  => '/zinn-seo/v1/import/undo',
+				'exempt' => 'puts the old values back and switches another plugin on: the person signed in decides that on the Import screen',
 			),
 			array(
 				'method'      => 'POST',

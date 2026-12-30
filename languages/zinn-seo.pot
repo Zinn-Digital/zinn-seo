@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Zinn® SEO 1.0.11\n"
+"Project-Id-Version: Zinn® SEO 1.0.13\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/zinn-seo\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-28T20:43:41+00:00\n"
+"POT-Creation-Date: 2026-12-29T23:54:00+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: zinn-seo\n"
@@ -2939,7 +2939,7 @@ msgstr ""
 #: src/admin/BulkScreen.js:1309
 #: src/admin/mcp/AgentsTab.js:221
 #: src/admin/p5/ProtectionScreen.js:408
-#: src/admin/x1a/LinkUpdatesTab.js:180
+#: src/admin/x1a/LinkUpdatesTab.js:187
 #: src/ai/SettingsTab.js:291
 #: src/care/CareScreen.js:1701
 #: src/indexing/IndexingScreen.js:453
@@ -3287,7 +3287,7 @@ msgstr ""
 #: includes/class-rest.php:493
 #: includes/class-rest.php:516
 #: includes/modules/head/class-head-rest.php:71
-#: includes/modules/links/class-links-rest.php:201
+#: includes/modules/links/class-links-rest.php:212
 #: includes/modules/redirects/class-redirects-rest.php:167
 #: includes/modules/redirects/class-redirects-rest.php:445
 #: includes/modules/redirects/class-store.php:300
@@ -8488,7 +8488,7 @@ msgstr ""
 #: includes/modules/analysis/class-analysis-rest.php:283
 #: includes/modules/bulk/class-bulk.php:474
 #: includes/modules/duplicates/class-duplicates.php:219
-#: includes/modules/links/class-links-rest.php:151
+#: includes/modules/links/class-links-rest.php:162
 #: includes/pro__premium_only/modules/lock/class-lock.php:541
 #: src/admin/schema/CheckTab.js:83
 #: src/admin/schema/FillTab.js:49
@@ -12339,160 +12339,158 @@ msgstr ""
 #: includes/modules/mcp/class-rest-map.php:3064
 #: includes/modules/mcp/class-rest-map.php:3088
 #: includes/modules/mcp/class-rest-map.php:3103
-#: includes/modules/mcp/class-rest-map.php:3118
-#: includes/modules/mcp/class-rest-map.php:3138
-#: includes/modules/mcp/class-rest-map.php:3153
+#: includes/modules/mcp/class-rest-map.php:3133
+#: includes/modules/mcp/class-rest-map.php:3176
 #: includes/modules/mcp/class-rest-map.php:3196
-#: includes/modules/mcp/class-rest-map.php:3216
-#: includes/modules/mcp/class-rest-map.php:3246
-#: includes/modules/mcp/class-rest-map.php:3270
-#: includes/modules/mcp/class-rest-map.php:3312
-#: includes/modules/mcp/class-rest-map.php:3327
-#: includes/modules/mcp/class-rest-map.php:3351
-#: includes/modules/mcp/class-rest-map.php:3375
-#: includes/modules/mcp/class-rest-map.php:3399
-#: includes/modules/mcp/class-rest-map.php:3414
-#: includes/modules/mcp/class-rest-map.php:3429
-#: includes/modules/mcp/class-rest-map.php:3462
-#: includes/modules/mcp/class-rest-map.php:3477
-#: includes/modules/mcp/class-rest-map.php:3511
+#: includes/modules/mcp/class-rest-map.php:3226
+#: includes/modules/mcp/class-rest-map.php:3250
+#: includes/modules/mcp/class-rest-map.php:3292
+#: includes/modules/mcp/class-rest-map.php:3307
+#: includes/modules/mcp/class-rest-map.php:3331
+#: includes/modules/mcp/class-rest-map.php:3355
+#: includes/modules/mcp/class-rest-map.php:3379
+#: includes/modules/mcp/class-rest-map.php:3394
+#: includes/modules/mcp/class-rest-map.php:3409
+#: includes/modules/mcp/class-rest-map.php:3442
+#: includes/modules/mcp/class-rest-map.php:3457
+#: includes/modules/mcp/class-rest-map.php:3491
+#: includes/modules/mcp/class-rest-map.php:3515
 #: includes/modules/mcp/class-rest-map.php:3535
-#: includes/modules/mcp/class-rest-map.php:3555
-#: includes/modules/mcp/class-rest-map.php:3606
-#: includes/modules/mcp/class-rest-map.php:3621
-#: includes/modules/mcp/class-rest-map.php:3650
-#: includes/modules/mcp/class-rest-map.php:3665
-#: includes/modules/mcp/class-rest-map.php:3689
-#: includes/modules/mcp/class-rest-map.php:3713
-#: includes/modules/mcp/class-rest-map.php:3728
-#: includes/modules/mcp/class-rest-map.php:3743
-#: includes/modules/mcp/class-rest-map.php:3776
-#: includes/modules/mcp/class-rest-map.php:3791
-#: includes/modules/mcp/class-rest-map.php:3806
-#: includes/modules/mcp/class-rest-map.php:3830
-#: includes/modules/mcp/class-rest-map.php:3845
-#: includes/modules/mcp/class-rest-map.php:3869
-#: includes/modules/mcp/class-rest-map.php:3884
-#: includes/modules/mcp/class-rest-map.php:3908
-#: includes/modules/mcp/class-rest-map.php:3932
-#: includes/modules/mcp/class-rest-map.php:3947
-#: includes/modules/mcp/class-rest-map.php:3962
-#: includes/modules/mcp/class-rest-map.php:4004
-#: includes/modules/mcp/class-rest-map.php:4019
-#: includes/modules/mcp/class-rest-map.php:4034
-#: includes/modules/mcp/class-rest-map.php:4067
-#: includes/modules/mcp/class-rest-map.php:4100
-#: includes/modules/mcp/class-rest-map.php:4143
-#: includes/modules/mcp/class-rest-map.php:4158
-#: includes/modules/mcp/class-rest-map.php:4182
-#: includes/modules/mcp/class-rest-map.php:4197
-#: includes/modules/mcp/class-rest-map.php:4221
-#: includes/modules/mcp/class-rest-map.php:4236
-#: includes/modules/mcp/class-rest-map.php:4283
-#: includes/modules/mcp/class-rest-map.php:4321
-#: includes/modules/mcp/class-rest-map.php:4359
-#: includes/modules/mcp/class-rest-map.php:4383
-#: includes/modules/mcp/class-rest-map.php:4398
-#: includes/modules/mcp/class-rest-map.php:4413
-#: includes/modules/mcp/class-rest-map.php:4446
-#: includes/modules/mcp/class-rest-map.php:4461
+#: includes/modules/mcp/class-rest-map.php:3586
+#: includes/modules/mcp/class-rest-map.php:3601
+#: includes/modules/mcp/class-rest-map.php:3630
+#: includes/modules/mcp/class-rest-map.php:3645
+#: includes/modules/mcp/class-rest-map.php:3669
+#: includes/modules/mcp/class-rest-map.php:3693
+#: includes/modules/mcp/class-rest-map.php:3708
+#: includes/modules/mcp/class-rest-map.php:3723
+#: includes/modules/mcp/class-rest-map.php:3756
+#: includes/modules/mcp/class-rest-map.php:3771
+#: includes/modules/mcp/class-rest-map.php:3786
+#: includes/modules/mcp/class-rest-map.php:3810
+#: includes/modules/mcp/class-rest-map.php:3825
+#: includes/modules/mcp/class-rest-map.php:3849
+#: includes/modules/mcp/class-rest-map.php:3864
+#: includes/modules/mcp/class-rest-map.php:3888
+#: includes/modules/mcp/class-rest-map.php:3912
+#: includes/modules/mcp/class-rest-map.php:3927
+#: includes/modules/mcp/class-rest-map.php:3942
+#: includes/modules/mcp/class-rest-map.php:3984
+#: includes/modules/mcp/class-rest-map.php:3999
+#: includes/modules/mcp/class-rest-map.php:4014
+#: includes/modules/mcp/class-rest-map.php:4047
+#: includes/modules/mcp/class-rest-map.php:4080
+#: includes/modules/mcp/class-rest-map.php:4123
+#: includes/modules/mcp/class-rest-map.php:4138
+#: includes/modules/mcp/class-rest-map.php:4162
+#: includes/modules/mcp/class-rest-map.php:4177
+#: includes/modules/mcp/class-rest-map.php:4201
+#: includes/modules/mcp/class-rest-map.php:4216
+#: includes/modules/mcp/class-rest-map.php:4263
+#: includes/modules/mcp/class-rest-map.php:4301
+#: includes/modules/mcp/class-rest-map.php:4339
+#: includes/modules/mcp/class-rest-map.php:4363
+#: includes/modules/mcp/class-rest-map.php:4378
+#: includes/modules/mcp/class-rest-map.php:4393
+#: includes/modules/mcp/class-rest-map.php:4426
+#: includes/modules/mcp/class-rest-map.php:4441
+#: includes/modules/mcp/class-rest-map.php:4456
 #: includes/modules/mcp/class-rest-map.php:4476
-#: includes/modules/mcp/class-rest-map.php:4496
-#: includes/modules/mcp/class-rest-map.php:4529
-#: includes/modules/mcp/class-rest-map.php:4544
-#: includes/modules/mcp/class-rest-map.php:4559
-#: includes/modules/mcp/class-rest-map.php:4574
-#: includes/modules/mcp/class-rest-map.php:4616
-#: includes/modules/mcp/class-rest-map.php:4631
-#: includes/modules/mcp/class-rest-map.php:4665
-#: includes/modules/mcp/class-rest-map.php:4707
-#: includes/modules/mcp/class-rest-map.php:4740
-#: includes/modules/mcp/class-rest-map.php:4764
-#: includes/modules/mcp/class-rest-map.php:4779
-#: includes/modules/mcp/class-rest-map.php:4794
-#: includes/modules/mcp/class-rest-map.php:4818
-#: includes/modules/mcp/class-rest-map.php:4889
-#: includes/modules/mcp/class-rest-map.php:4904
-#: includes/modules/mcp/class-rest-map.php:4928
-#: includes/modules/mcp/class-rest-map.php:4943
-#: includes/modules/mcp/class-rest-map.php:4958
-#: includes/modules/mcp/class-rest-map.php:4973
-#: includes/modules/mcp/class-rest-map.php:4997
-#: includes/modules/mcp/class-rest-map.php:5021
-#: includes/modules/mcp/class-rest-map.php:5050
-#: includes/modules/mcp/class-rest-map.php:5079
-#: includes/modules/mcp/class-rest-map.php:5103
-#: includes/modules/mcp/class-rest-map.php:5159
-#: includes/modules/mcp/class-rest-map.php:5174
-#: includes/modules/mcp/class-rest-map.php:5198
-#: includes/modules/mcp/class-rest-map.php:5227
-#: includes/modules/mcp/class-rest-map.php:5269
-#: includes/modules/mcp/class-rest-map.php:5284
-#: includes/modules/mcp/class-rest-map.php:5299
-#: includes/modules/mcp/class-rest-map.php:5332
-#: includes/modules/mcp/class-rest-map.php:5347
-#: includes/modules/mcp/class-rest-map.php:5371
-#: includes/modules/mcp/class-rest-map.php:5395
-#: includes/modules/mcp/class-rest-map.php:5410
-#: includes/modules/mcp/class-rest-map.php:5425
-#: includes/modules/mcp/class-rest-map.php:5461
-#: includes/modules/mcp/class-rest-map.php:5490
-#: includes/modules/mcp/class-rest-map.php:5505
-#: includes/modules/mcp/class-rest-map.php:5529
-#: includes/modules/mcp/class-rest-map.php:5589
-#: includes/modules/mcp/class-rest-map.php:5613
-#: includes/modules/mcp/class-rest-map.php:5637
-#: includes/modules/mcp/class-rest-map.php:5710
-#: includes/modules/mcp/class-rest-map.php:5734
-#: includes/modules/mcp/class-rest-map.php:5749
-#: includes/modules/mcp/class-rest-map.php:5764
-#: includes/modules/mcp/class-rest-map.php:5788
-#: includes/modules/mcp/class-rest-map.php:5825
+#: includes/modules/mcp/class-rest-map.php:4509
+#: includes/modules/mcp/class-rest-map.php:4524
+#: includes/modules/mcp/class-rest-map.php:4539
+#: includes/modules/mcp/class-rest-map.php:4554
+#: includes/modules/mcp/class-rest-map.php:4596
+#: includes/modules/mcp/class-rest-map.php:4611
+#: includes/modules/mcp/class-rest-map.php:4645
+#: includes/modules/mcp/class-rest-map.php:4687
+#: includes/modules/mcp/class-rest-map.php:4720
+#: includes/modules/mcp/class-rest-map.php:4744
+#: includes/modules/mcp/class-rest-map.php:4759
+#: includes/modules/mcp/class-rest-map.php:4774
+#: includes/modules/mcp/class-rest-map.php:4798
+#: includes/modules/mcp/class-rest-map.php:4869
+#: includes/modules/mcp/class-rest-map.php:4884
+#: includes/modules/mcp/class-rest-map.php:4908
+#: includes/modules/mcp/class-rest-map.php:4923
+#: includes/modules/mcp/class-rest-map.php:4938
+#: includes/modules/mcp/class-rest-map.php:4953
+#: includes/modules/mcp/class-rest-map.php:4977
+#: includes/modules/mcp/class-rest-map.php:5001
+#: includes/modules/mcp/class-rest-map.php:5030
+#: includes/modules/mcp/class-rest-map.php:5059
+#: includes/modules/mcp/class-rest-map.php:5083
+#: includes/modules/mcp/class-rest-map.php:5139
+#: includes/modules/mcp/class-rest-map.php:5154
+#: includes/modules/mcp/class-rest-map.php:5178
+#: includes/modules/mcp/class-rest-map.php:5207
+#: includes/modules/mcp/class-rest-map.php:5249
+#: includes/modules/mcp/class-rest-map.php:5264
+#: includes/modules/mcp/class-rest-map.php:5279
+#: includes/modules/mcp/class-rest-map.php:5312
+#: includes/modules/mcp/class-rest-map.php:5327
+#: includes/modules/mcp/class-rest-map.php:5351
+#: includes/modules/mcp/class-rest-map.php:5375
+#: includes/modules/mcp/class-rest-map.php:5390
+#: includes/modules/mcp/class-rest-map.php:5405
+#: includes/modules/mcp/class-rest-map.php:5441
+#: includes/modules/mcp/class-rest-map.php:5470
+#: includes/modules/mcp/class-rest-map.php:5485
+#: includes/modules/mcp/class-rest-map.php:5509
+#: includes/modules/mcp/class-rest-map.php:5569
+#: includes/modules/mcp/class-rest-map.php:5593
+#: includes/modules/mcp/class-rest-map.php:5617
+#: includes/modules/mcp/class-rest-map.php:5690
+#: includes/modules/mcp/class-rest-map.php:5714
+#: includes/modules/mcp/class-rest-map.php:5729
+#: includes/modules/mcp/class-rest-map.php:5744
+#: includes/modules/mcp/class-rest-map.php:5768
+#: includes/modules/mcp/class-rest-map.php:5805
+#: includes/modules/mcp/class-rest-map.php:5834
 #: includes/modules/mcp/class-rest-map.php:5854
-#: includes/modules/mcp/class-rest-map.php:5874
-#: includes/modules/mcp/class-rest-map.php:5898
-#: includes/modules/mcp/class-rest-map.php:5945
-#: includes/modules/mcp/class-rest-map.php:5969
-#: includes/modules/mcp/class-rest-map.php:6002
-#: includes/modules/mcp/class-rest-map.php:6026
-#: includes/modules/mcp/class-rest-map.php:6041
-#: includes/modules/mcp/class-rest-map.php:6076
-#: includes/modules/mcp/class-rest-map.php:6100
-#: includes/modules/mcp/class-rest-map.php:6115
-#: includes/modules/mcp/class-rest-map.php:6139
-#: includes/modules/mcp/class-rest-map.php:6172
+#: includes/modules/mcp/class-rest-map.php:5878
+#: includes/modules/mcp/class-rest-map.php:5925
+#: includes/modules/mcp/class-rest-map.php:5949
+#: includes/modules/mcp/class-rest-map.php:5982
+#: includes/modules/mcp/class-rest-map.php:6006
+#: includes/modules/mcp/class-rest-map.php:6021
+#: includes/modules/mcp/class-rest-map.php:6056
+#: includes/modules/mcp/class-rest-map.php:6080
+#: includes/modules/mcp/class-rest-map.php:6095
+#: includes/modules/mcp/class-rest-map.php:6119
+#: includes/modules/mcp/class-rest-map.php:6152
+#: includes/modules/mcp/class-rest-map.php:6176
 #: includes/modules/mcp/class-rest-map.php:6196
-#: includes/modules/mcp/class-rest-map.php:6216
-#: includes/modules/mcp/class-rest-map.php:6231
-#: includes/modules/mcp/class-rest-map.php:6267
-#: includes/modules/mcp/class-rest-map.php:6319
-#: includes/modules/mcp/class-rest-map.php:6334
-#: includes/modules/mcp/class-rest-map.php:6362
-#: includes/modules/mcp/class-rest-map.php:6377
-#: includes/modules/mcp/class-rest-map.php:6392
-#: includes/modules/mcp/class-rest-map.php:6430
-#: includes/modules/mcp/class-rest-map.php:6467
-#: includes/modules/mcp/class-rest-map.php:6499
-#: includes/modules/mcp/class-rest-map.php:6544
-#: includes/modules/mcp/class-rest-map.php:6568
-#: includes/modules/mcp/class-rest-map.php:6592
-#: includes/modules/mcp/class-rest-map.php:6607
-#: includes/modules/mcp/class-rest-map.php:6646
-#: includes/modules/mcp/class-rest-map.php:6670
+#: includes/modules/mcp/class-rest-map.php:6211
+#: includes/modules/mcp/class-rest-map.php:6247
+#: includes/modules/mcp/class-rest-map.php:6299
+#: includes/modules/mcp/class-rest-map.php:6314
+#: includes/modules/mcp/class-rest-map.php:6342
+#: includes/modules/mcp/class-rest-map.php:6357
+#: includes/modules/mcp/class-rest-map.php:6372
+#: includes/modules/mcp/class-rest-map.php:6410
+#: includes/modules/mcp/class-rest-map.php:6447
+#: includes/modules/mcp/class-rest-map.php:6479
+#: includes/modules/mcp/class-rest-map.php:6524
+#: includes/modules/mcp/class-rest-map.php:6548
+#: includes/modules/mcp/class-rest-map.php:6572
+#: includes/modules/mcp/class-rest-map.php:6587
+#: includes/modules/mcp/class-rest-map.php:6626
+#: includes/modules/mcp/class-rest-map.php:6650
+#: includes/modules/mcp/class-rest-map.php:6688
 #: includes/modules/mcp/class-rest-map.php:6708
-#: includes/modules/mcp/class-rest-map.php:6728
+#: includes/modules/mcp/class-rest-map.php:6756
 #: includes/modules/mcp/class-rest-map.php:6776
-#: includes/modules/mcp/class-rest-map.php:6796
-#: includes/modules/mcp/class-rest-map.php:6836
-#: includes/modules/mcp/class-rest-map.php:6851
-#: includes/modules/mcp/class-rest-map.php:6875
-#: includes/modules/mcp/class-rest-map.php:6890
-#: includes/modules/mcp/class-rest-map.php:6905
-#: includes/modules/mcp/class-rest-map.php:6920
-#: includes/modules/mcp/class-rest-map.php:6944
-#: includes/modules/mcp/class-rest-map.php:6968
-#: includes/modules/mcp/class-rest-map.php:6983
-#: includes/modules/mcp/class-rest-map.php:7032
+#: includes/modules/mcp/class-rest-map.php:6816
+#: includes/modules/mcp/class-rest-map.php:6831
+#: includes/modules/mcp/class-rest-map.php:6855
+#: includes/modules/mcp/class-rest-map.php:6870
+#: includes/modules/mcp/class-rest-map.php:6885
+#: includes/modules/mcp/class-rest-map.php:6900
+#: includes/modules/mcp/class-rest-map.php:6924
+#: includes/modules/mcp/class-rest-map.php:6948
+#: includes/modules/mcp/class-rest-map.php:6963
+#: includes/modules/mcp/class-rest-map.php:7012
 msgid "True: change nothing, and answer what this call would send and what the site holds now."
 msgstr ""
 
@@ -12801,7 +12799,7 @@ msgstr ""
 
 #: includes/modules/mcp/class-rest-map.php:507
 #: includes/modules/mcp/class-rest-map.php:566
-#: includes/modules/mcp/class-rest-map.php:7014
+#: includes/modules/mcp/class-rest-map.php:6994
 msgid "Due date, YYYY-MM-DD."
 msgstr ""
 
@@ -13270,7 +13268,7 @@ msgid "Alert rules: {metric, when: drops|rises, by}."
 msgstr ""
 
 #: includes/modules/mcp/class-rest-map.php:1233
-#: includes/modules/mcp/class-rest-map.php:6354
+#: includes/modules/mcp/class-rest-map.php:6334
 msgid "How often, in days."
 msgstr ""
 
@@ -14442,2596 +14440,2580 @@ msgstr ""
 msgid "Stops a running copy or comparison."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3111
-msgid "Switch off the old SEO plugin"
-msgstr ""
-
-#: includes/modules/mcp/class-rest-map.php:3112
-msgid "Deactivates the old SEO plugin after a clean comparison. It can be undone."
-msgstr ""
-
-#: includes/modules/mcp/class-rest-map.php:3131
-msgid "Undo a move"
-msgstr ""
-
-#: includes/modules/mcp/class-rest-map.php:3132
-msgid "Puts back the values the move overwrote and switches the old plugin on again."
-msgstr ""
-
-#: includes/modules/mcp/class-rest-map.php:3146
+#: includes/modules/mcp/class-rest-map.php:3126
 msgid "Check that a copy is stored"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3147
+#: includes/modules/mcp/class-rest-map.php:3127
 msgid "Reads a finished copy back from the database: every setting and value it wrote must be stored before the comparison and the switch-off open."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3161
+#: includes/modules/mcp/class-rest-map.php:3141
 msgid "Read instant indexing"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3162
+#: includes/modules/mcp/class-rest-map.php:3142
 msgid "Returns the IndexNow and Google indexing state and the last submissions."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3170
+#: includes/modules/mcp/class-rest-map.php:3150
 msgid "Read the indexing log"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3171
+#: includes/modules/mcp/class-rest-map.php:3151
 msgid "Returns one page of what each search engine answered for each submitted address, the exclusion rules and which search engines are ready."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3184
+#: includes/modules/mcp/class-rest-map.php:3164
 msgid "Send failed pages again"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3185
+#: includes/modules/mcp/class-rest-map.php:3165
 msgid "Sends failed submissions again, each to the search engine it failed on; with no ids every failed row is sent."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3192
+#: includes/modules/mcp/class-rest-map.php:3172
 msgid "Log row ids; every failed row when omitted."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3204
+#: includes/modules/mcp/class-rest-map.php:3184
 msgid "Set the pages kept out of indexing"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3205
+#: includes/modules/mcp/class-rest-map.php:3185
 msgid "Saves the wildcard rules that keep matching pages out of automatic submission to search engines."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3212
+#: includes/modules/mcp/class-rest-map.php:3192
 msgid "One rule per line; * matches anything; a rule starting with / matches the path."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3224
+#: includes/modules/mcp/class-rest-map.php:3204
 msgid "Send pages to search engines"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3225
+#: includes/modules/mcp/class-rest-map.php:3205
 msgid "Sends this site's addresses to IndexNow, Bing's URL API or Google's Indexing API (job and livestream pages only); each answer is logged."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3233
+#: includes/modules/mcp/class-rest-map.php:3213
 msgid "Addresses on this site, up to 10,000."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3242
+#: includes/modules/mcp/class-rest-map.php:3222
 msgid "Where to send them: indexnow, bing and/or google."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3254
+#: includes/modules/mcp/class-rest-map.php:3234
 msgid "Inspect an address in Google"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3255
+#: includes/modules/mcp/class-rest-map.php:3235
 msgid "Asks Google's URL inspection whether an address is indexed and why (url)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3263
+#: includes/modules/mcp/class-rest-map.php:3243
 msgid "Ask search engines to index addresses"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3264
+#: includes/modules/mcp/class-rest-map.php:3244
 msgid "Sends addresses (urls) to IndexNow and, where allowed, Google."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3278
+#: includes/modules/mcp/class-rest-map.php:3258
 msgid "Read the SEO plugin status"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3279
+#: includes/modules/mcp/class-rest-map.php:3259
 msgid "Returns the Zinn® SEO version, plan, how many modules and features this build has, whether no-trace mode is on and the next setup step."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3287
+#: includes/modules/mcp/class-rest-map.php:3267
 msgid "List integrations"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3288
+#: includes/modules/mcp/class-rest-map.php:3268
 msgid "Lists the plugins Zinn® SEO works with, which are installed and which integrations are on."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3296
+#: includes/modules/mcp/class-rest-map.php:3276
 msgid "Read the local pickup points (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3297
+#: includes/modules/mcp/class-rest-map.php:3277
 msgid "Lists the site's business locations and the WooCommerce local pickup points made from them."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3305
+#: includes/modules/mcp/class-rest-map.php:3285
 msgid "Sync the local pickup points (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3306
+#: includes/modules/mcp/class-rest-map.php:3286
 msgid "Makes WooCommerce's local pickup points match the site's business locations now."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3320
+#: includes/modules/mcp/class-rest-map.php:3300
 msgid "Turn an integration on or off"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3321
+#: includes/modules/mcp/class-rest-map.php:3301
 msgid "Switches one integration (id) on or off (on)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3335
+#: includes/modules/mcp/class-rest-map.php:3315
 msgid "List the background jobs"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3336
+#: includes/modules/mcp/class-rest-map.php:3316
 msgid "Lists the plugin's background jobs with their status and progress."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3344
+#: includes/modules/mcp/class-rest-map.php:3324
 msgid "Start, pause, resume or cancel a background job"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3345
+#: includes/modules/mcp/class-rest-map.php:3325
 msgid "Runs action (start, pause, resume or cancel) on one background job (id)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3359
+#: includes/modules/mcp/class-rest-map.php:3339
 msgid "List keyword lists"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3360
+#: includes/modules/mcp/class-rest-map.php:3340
 msgid "Lists the site's keyword lists with their phrases and colour (search; limit; after: keyset)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3368
+#: includes/modules/mcp/class-rest-map.php:3348
 msgid "Create a keyword list"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3369
+#: includes/modules/mcp/class-rest-map.php:3349
 msgid "Creates a keyword list from a label, a colour and its phrases."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3383
+#: includes/modules/mcp/class-rest-map.php:3363
 msgid "Read one post's keyword lists"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3384
+#: includes/modules/mcp/class-rest-map.php:3364
 msgid "Lists the keyword lists one post or page is given to."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3392
+#: includes/modules/mcp/class-rest-map.php:3372
 msgid "Set one post's keyword lists"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3393
+#: includes/modules/mcp/class-rest-map.php:3373
 msgid "Replaces the keyword lists one post or page is given to (lists: list ids)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3407
+#: includes/modules/mcp/class-rest-map.php:3387
 msgid "Delete a keyword list"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3408
+#: includes/modules/mcp/class-rest-map.php:3388
 msgid "Deletes one keyword list; the posts it was given to are not changed."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3422
+#: includes/modules/mcp/class-rest-map.php:3402
 msgid "Change a keyword list"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3423
+#: includes/modules/mcp/class-rest-map.php:3403
 msgid "Changes one keyword list's label, colour or phrases."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3437
+#: includes/modules/mcp/class-rest-map.php:3417
 msgid "Read a keyword list's coverage"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3438
+#: includes/modules/mcp/class-rest-map.php:3418
 msgid "For each phrase of one keyword list: the topic it falls in and its Google impressions and best position over 90 days, or nothing when it still needs a page."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3446
+#: includes/modules/mcp/class-rest-map.php:3426
 msgid "List the posts of a keyword list"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3447
+#: includes/modules/mcp/class-rest-map.php:3427
 msgid "Lists the posts and pages a keyword list is given to (after: keyset)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3455
+#: includes/modules/mcp/class-rest-map.php:3435
 msgid "Give a keyword list to posts"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3456
+#: includes/modules/mcp/class-rest-map.php:3436
 msgid "Gives a keyword list to posts (add: post ids) or takes it off them (remove: post ids). Only posts the person may edit change."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3470
+#: includes/modules/mcp/class-rest-map.php:3450
 msgid "Track a keyword list's rankings"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3471
+#: includes/modules/mcp/class-rest-map.php:3451
 msgid "Adds every phrase of one keyword list to the phrases whose rankings are tracked (a paid check on the site owner's Zinn® credits); none already tracked is lost."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3485
+#: includes/modules/mcp/class-rest-map.php:3465
 msgid "Read the licence"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3486
+#: includes/modules/mcp/class-rest-map.php:3466
 msgid "Returns this site's Zinn® SEO plan, licence state, renewal date and what the plan includes."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3504
+#: includes/modules/mcp/class-rest-map.php:3484
 msgid "Disconnect from support"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3505
+#: includes/modules/mcp/class-rest-map.php:3485
 msgid "Disconnects this site from support."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3519
+#: includes/modules/mcp/class-rest-map.php:3499
 msgid "Read the support connection"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3520
+#: includes/modules/mcp/class-rest-map.php:3500
 msgid "Says whether this site is connected to Zinn Digital® support, and as whom."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3528
+#: includes/modules/mcp/class-rest-map.php:3508
 msgid "Connect to support"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3529
+#: includes/modules/mcp/class-rest-map.php:3509
 msgid "Connects this site to Zinn Digital® support (name, email, consent)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3543
+#: includes/modules/mcp/class-rest-map.php:3523
 msgid "Consent to support diagnostics"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3544
+#: includes/modules/mcp/class-rest-map.php:3524
 msgid "Records the administrator's consent to send diagnostics with support tickets."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3551
+#: includes/modules/mcp/class-rest-map.php:3531
 msgid "True records the administrator's consent to send diagnostics with support tickets."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3563
+#: includes/modules/mcp/class-rest-map.php:3543
 msgid "Read the site diagnostics"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3564
+#: includes/modules/mcp/class-rest-map.php:3544
 msgid "Returns the diagnostics a support ticket would carry: versions, active plugins, limits and recent errors."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3572
+#: includes/modules/mcp/class-rest-map.php:3552
 msgid "Open a support ticket"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3573
+#: includes/modules/mcp/class-rest-map.php:3553
 msgid "Files a support ticket (subject, message, kind, email), with this site's diagnostics when the administrator agreed. It never creates a login or sends one."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3580
+#: includes/modules/mcp/class-rest-map.php:3560
 msgid "The ticket subject (up to 200 characters)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3585
+#: includes/modules/mcp/class-rest-map.php:3565
 msgid "What happened, or the question."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3590
+#: includes/modules/mcp/class-rest-map.php:3570
 msgid "The kind of request; help when omitted."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3594
+#: includes/modules/mcp/class-rest-map.php:3574
 msgid "Reply address; the connected support email when omitted."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3598
+#: includes/modules/mcp/class-rest-map.php:3578
 msgid "Name to reply to."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3602
+#: includes/modules/mcp/class-rest-map.php:3582
 msgid "True attaches this site's diagnostics (needs the administrator's consent)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3614
+#: includes/modules/mcp/class-rest-map.php:3594
 msgid "Start the free Pro trial"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3615
+#: includes/modules/mcp/class-rest-map.php:3595
 msgid "Starts the 14-day Zinn® SEO Pro trial for this site (no payment needed)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3634
+#: includes/modules/mcp/class-rest-map.php:3614
 msgid "Read link updates"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3635
+#: includes/modules/mcp/class-rest-map.php:3615
 msgid "Returns internal links being rewritten after addresses changed."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3643
+#: includes/modules/mcp/class-rest-map.php:3623
 msgid "Rewrite links to a changed address"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3644
+#: includes/modules/mcp/class-rest-map.php:3624
 msgid "Rewrites every internal link from one address (old) to another (new) in the background."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3658
+#: includes/modules/mcp/class-rest-map.php:3638
 msgid "Add an internal link (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3659
+#: includes/modules/mcp/class-rest-map.php:3639
 msgid "Adds a link from one post (source) to another (target) on the given anchor text."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3673
+#: includes/modules/mcp/class-rest-map.php:3653
 msgid "Read automatic links (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3674
+#: includes/modules/mcp/class-rest-map.php:3654
 msgid "Returns the rules that turn a phrase into a link everywhere."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3682
+#: includes/modules/mcp/class-rest-map.php:3662
 msgid "Change automatic links (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3683
+#: includes/modules/mcp/class-rest-map.php:3663
 msgid "Replaces the automatic link rules (rules: phrase, target, limits)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3697
+#: includes/modules/mcp/class-rest-map.php:3677
 msgid "List broken links (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3698
+#: includes/modules/mcp/class-rest-map.php:3678
 msgid "Lists links that fail (verdict broken) or are blocked, with the pages they are on."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3706
+#: includes/modules/mcp/class-rest-map.php:3686
 msgid "Check links now (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3707
+#: includes/modules/mcp/class-rest-map.php:3687
 msgid "Checks every link in the background."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3721
+#: includes/modules/mcp/class-rest-map.php:3701
 msgid "Fix a broken link (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3722
+#: includes/modules/mcp/class-rest-map.php:3702
 msgid "Rechecks, ignores, unlinks or replaces (url) one broken link everywhere it appears."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3736
+#: includes/modules/mcp/class-rest-map.php:3716
 msgid "Rebuild the link index"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3737
+#: includes/modules/mcp/class-rest-map.php:3717
 msgid "Rebuilds the internal link index in the background."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3751
+#: includes/modules/mcp/class-rest-map.php:3731
 msgid "Read a page's link health (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3752
+#: includes/modules/mcp/class-rest-map.php:3732
 msgid "Returns one page's link health (0-100) with the reasons, its links in and out, its link budget, its topic's hub, and the site's score."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3760
+#: includes/modules/mcp/class-rest-map.php:3740
 msgid "Read the outbound links report (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3761
+#: includes/modules/mcp/class-rest-map.php:3741
 msgid "Lists every site the pages link to: links, pages, followed, nofollow, sponsored and ugc links, broken links, status (live, redirect with where to, broken, blocked) and flags (spam, expired); filter by search, status, rel, flag; sort by links or host; keyset pages (after, per). Also the totals and the build and check jobs."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3769
+#: includes/modules/mcp/class-rest-map.php:3749
 msgid "Build the outbound links report (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3770
+#: includes/modules/mcp/class-rest-map.php:3750
 msgid "Reads every published page again in the background (the internal-link index's own build), which fills the report. Changes no page."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3784
+#: includes/modules/mcp/class-rest-map.php:3764
 msgid "Change or remove links to a site (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3785
+#: includes/modules/mcp/class-rest-map.php:3765
 msgid "Changes links to a site (host): rel (rel words; none makes them followed), remove (unlink, the words stay) or url (to; one address). One address on one page (url and post) is applied at once as its own Fix it on autopilot run; every link to a site is proposed for review first. Each page keeps a revision; undo the run with undo-autopilot."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3799
+#: includes/modules/mcp/class-rest-map.php:3779
 msgid "Check every linked site (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3800
+#: includes/modules/mcp/class-rest-map.php:3780
 msgid "Checks each linked site once in the background (one request each, no redirect followed): live, redirect, broken or refusing checks, and flags a domain that is gone or parked for sale as expired."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3814
+#: includes/modules/mcp/class-rest-map.php:3794
 msgid "List the links to one site (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3815
+#: includes/modules/mcp/class-rest-map.php:3795
 msgid "Lists the links to one site (host): the page, its edit address, the words, the address, rel and whether it is an image; search the words or address; keyset pages (after, per)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3823
+#: includes/modules/mcp/class-rest-map.php:3803
 msgid "Mark a linked site as spam or fine (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3824
+#: includes/modules/mcp/class-rest-map.php:3804
 msgid "Marks a linked site (host) as spam, as fine (clears the automatic spam flag) or clears the mark."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3838
+#: includes/modules/mcp/class-rest-map.php:3818
 msgid "Preview a change to a link (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3839
+#: includes/modules/mcp/class-rest-map.php:3819
 msgid "Shows one page's (post) links to a site (host, url) before and after a change (action rel with rel words, remove, or url with to). Saves nothing; says why when the link cannot be changed there (made by a block or the theme, the SEO lock)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3853
+#: includes/modules/mcp/class-rest-map.php:3833
 msgid "Read the site link plan (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3854
+#: includes/modules/mcp/class-rest-map.php:3834
 msgid "Returns the link plans built for the whole site (runs), the newest run's counts by status, the plan for new pages, the site's link health score and the background jobs."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3862
+#: includes/modules/mcp/class-rest-map.php:3842
 msgid "Build a site link plan (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3863
+#: includes/modules/mcp/class-rest-map.php:3843
 msgid "Builds a new internal-link plan for the whole site in the background (hub pages and topics, every orphan linked, a link budget per page, varied natural words). Changes no page. dry: true only counts the pages it would read."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3877
+#: includes/modules/mcp/class-rest-map.php:3857
 msgid "Remove a link plan (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3878
+#: includes/modules/mcp/class-rest-map.php:3858
 msgid "Forgets a run's proposals. Refused while links of the run are on pages (undo it first)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3892
+#: includes/modules/mcp/class-rest-map.php:3872
 msgid "Read one link plan (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3893
+#: includes/modules/mcp/class-rest-map.php:3873
 msgid "Returns one run of the link plan (run 0 = links for new pages): counts by status, its topics with their hub pages, and how many links wait for the AI to choose words."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3901
+#: includes/modules/mcp/class-rest-map.php:3881
 msgid "Add the approved plan links (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3902
+#: includes/modules/mcp/class-rest-map.php:3882
 msgid "Adds a run's approved links to the pages in the background, one revision per page."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3916
+#: includes/modules/mcp/class-rest-map.php:3896
 msgid "List the links of a plan (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3917
+#: includes/modules/mcp/class-rest-map.php:3897
 msgid "Lists a run's proposed links (source page, target page, the words, the sentence, why), filtered by status, topic (cluster) or reason (kind), paged by keyset (after, per)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3925
+#: includes/modules/mcp/class-rest-map.php:3905
 msgid "Approve or reject plan links (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3926
+#: includes/modules/mcp/class-rest-map.php:3906
 msgid "Approves, rejects or resets links of a run: some (ids), a whole topic (cluster), one reason (kind) or all."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3940
+#: includes/modules/mcp/class-rest-map.php:3920
 msgid "Undo a link plan run (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3941
+#: includes/modules/mcp/class-rest-map.php:3921
 msgid "Takes every link a run added off the pages again, one revision per page; links a person changed since are kept."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3955
+#: includes/modules/mcp/class-rest-map.php:3935
 msgid "Let the AI choose link words (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3956
+#: includes/modules/mcp/class-rest-map.php:3936
 msgid "For links where the page has no natural words yet, the AI chooses the sentence and words (billed to Zinn® credits or the site's own AI key; dry: true shows how many and the price first). The results join the plan for review."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3970
+#: includes/modules/mcp/class-rest-map.php:3950
 msgid "Read a page's links"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3971
+#: includes/modules/mcp/class-rest-map.php:3951
 msgid "Returns the links into and out of one page."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3979
+#: includes/modules/mcp/class-rest-map.php:3959
 msgid "List orphan and dead-end pages"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3980
+#: includes/modules/mcp/class-rest-map.php:3960
 msgid "Lists pages nothing links to (orphan) or that link nowhere (deadend) (type; before, per)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3988
+#: includes/modules/mcp/class-rest-map.php:3968
 msgid "Read meaning-based link suggestions (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3989
+#: includes/modules/mcp/class-rest-map.php:3969
 msgid "Returns whether meaning-based link suggestions can run and how much of the site is indexed."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3997
+#: includes/modules/mcp/class-rest-map.php:3977
 msgid "Index the site for meaning-based links (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:3998
+#: includes/modules/mcp/class-rest-map.php:3978
 msgid "Builds the meaning-based link index in the background."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4012
+#: includes/modules/mcp/class-rest-map.php:3992
 msgid "Suggest links by meaning (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4013
+#: includes/modules/mcp/class-rest-map.php:3993
 msgid "Suggests pages close in meaning to one page (or its draft content)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4027
+#: includes/modules/mcp/class-rest-map.php:4007
 msgid "Suggest internal links"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4028
+#: includes/modules/mcp/class-rest-map.php:4008
 msgid "Suggests pages a page (or its draft content) should link to, with anchor text."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4042
+#: includes/modules/mcp/class-rest-map.php:4022
 msgid "Read the internal links summary"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4043
+#: includes/modules/mcp/class-rest-map.php:4023
 msgid "Counts orphan pages, dead ends and broken links."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4051
+#: includes/modules/mcp/class-rest-map.php:4031
 msgid "Read llms.txt"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4052
+#: includes/modules/mcp/class-rest-map.php:4032
 msgid "Returns the site's llms.txt (lang: one language) and how it is built."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4060
+#: includes/modules/mcp/class-rest-map.php:4040
 msgid "Rebuild llms.txt"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4061
+#: includes/modules/mcp/class-rest-map.php:4041
 msgid "Rebuilds llms.txt and llms-full.txt now."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4075
+#: includes/modules/mcp/class-rest-map.php:4055
 msgid "List locked pages (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4076
+#: includes/modules/mcp/class-rest-map.php:4056
 msgid "Lists pages whose SEO fields are locked against changes (after: keyset)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4084
+#: includes/modules/mcp/class-rest-map.php:4064
 msgid "Read a page's lock (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4085
+#: includes/modules/mcp/class-rest-map.php:4065
 msgid "Says whether a page's SEO fields are locked, and by whom."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4093
+#: includes/modules/mcp/class-rest-map.php:4073
 msgid "Lock or unlock a page (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4094
+#: includes/modules/mcp/class-rest-map.php:4074
 msgid "Locks (locked true) or unlocks a page's SEO fields."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4118
+#: includes/modules/mcp/class-rest-map.php:4098
 msgid "Read the marks on score history"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4119
+#: includes/modules/mcp/class-rest-map.php:4099
 msgid "Returns the days SEO changes were made and the score alerts that fired, for marking a score's history chart."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4127
+#: includes/modules/mcp/class-rest-map.php:4107
 msgid "List the SEO modules"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4128
+#: includes/modules/mcp/class-rest-map.php:4108
 msgid "Lists the plugin's feature modules: name, plan, whether each is on, and what it needs."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4136
+#: includes/modules/mcp/class-rest-map.php:4116
 msgid "Switch an SEO module on or off"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4137
+#: includes/modules/mcp/class-rest-map.php:4117
 msgid "Switches one module (id) on or off (enabled)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4151
+#: includes/modules/mcp/class-rest-map.php:4131
 msgid "Clear the missing pages log"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4152
+#: includes/modules/mcp/class-rest-map.php:4132
 msgid "Deletes one entry (hash) or every entry (all) of the 404 log."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4166
+#: includes/modules/mcp/class-rest-map.php:4146
 msgid "List missing pages (404s)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4167
+#: includes/modules/mcp/class-rest-map.php:4147
 msgid "Lists addresses visitors and bots asked for that do not exist (kind 404 or bots), with hits (order, search; after, per)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4175
+#: includes/modules/mcp/class-rest-map.php:4155
 msgid "Ignore a missing page"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4176
+#: includes/modules/mcp/class-rest-map.php:4156
 msgid "Stops listing one missing address."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4190
+#: includes/modules/mcp/class-rest-map.php:4170
 msgid "Redirect a missing page"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4191
+#: includes/modules/mcp/class-rest-map.php:4171
 msgid "Creates a redirect from a missing address (address) to a page (target, code)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4205
+#: includes/modules/mcp/class-rest-map.php:4185
 msgid "List notices"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4206
+#: includes/modules/mcp/class-rest-map.php:4186
 msgid "Lists the notices about checks, credits and problems."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4214
+#: includes/modules/mcp/class-rest-map.php:4194
 msgid "Dismiss notices"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4215
+#: includes/modules/mcp/class-rest-map.php:4195
 msgid "Dismisses notices (ids, or all)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4229
+#: includes/modules/mcp/class-rest-map.php:4209
 msgid "Fetch new notices"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4230
+#: includes/modules/mcp/class-rest-map.php:4210
 msgid "Fetches new notices from the Zinn® account now."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4244
+#: includes/modules/mcp/class-rest-map.php:4224
 msgid "Read the no-trace mode"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4245
+#: includes/modules/mcp/class-rest-map.php:4225
 msgid "Says whether no-trace mode (hiding that the site uses an SEO plugin) is on, whether the hosting manages it, and the last switches."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4253
+#: includes/modules/mcp/class-rest-map.php:4233
 msgid "Switch no-trace mode"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4254
+#: includes/modules/mcp/class-rest-map.php:4234
 msgid "Turns no-trace mode on or off (enabled). Run it with dry_run true first: it lists every address that would change, which search engines must be told about."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4262
+#: includes/modules/mcp/class-rest-map.php:4242
 msgid "List Zinn® services for this site"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4263
+#: includes/modules/mcp/class-rest-map.php:4243
 msgid "Lists the Zinn® services that fix what was found here (hosting, content, links), with prices."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4276
+#: includes/modules/mcp/class-rest-map.php:4256
 msgid "Search domain names"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4277
+#: includes/modules/mcp/class-rest-map.php:4257
 msgid "Checks which domain names are free and their prices (query)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4291
+#: includes/modules/mcp/class-rest-map.php:4271
 msgid "Search a Zinn® service's listings"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4292
+#: includes/modules/mcp/class-rest-map.php:4272
 msgid "Lists what one service offers (offer, product; q, max_price_minor)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4300
+#: includes/modules/mcp/class-rest-map.php:4280
 msgid "List Zinn® orders"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4301
+#: includes/modules/mcp/class-rest-map.php:4281
 msgid "Lists orders placed through Zinn® from this site, with their state."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4314
+#: includes/modules/mcp/class-rest-map.php:4294
 msgid "Tell Zinn® where an order goes"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4315
+#: includes/modules/mcp/class-rest-map.php:4295
 msgid "Gives an order the address of the page it is for (url)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4334
+#: includes/modules/mcp/class-rest-map.php:4314
 msgid "Read what the top 10 cover for a phrase"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4335
+#: includes/modules/mcp/class-rest-map.php:4315
 msgid "Returns the kept reading of the top 10 results for a phrase (phrase, location as an English country name, language code): the terms they share with how often they use them, the names, questions and heading subjects, and each page's length and headings — or state none when the phrase was never read. Nothing is spent."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4343
+#: includes/modules/mcp/class-rest-map.php:4323
 msgid "Score a post against the pages that rank"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4344
+#: includes/modules/mcp/class-rest-map.php:4324
 msgid "Scores a saved post (id) against the kept top 10 for its focus phrase (or phrase, location, language): the content score 0-100, its parts (terms, names, questions, headings, length), the terms to add, the ones used too often, unanswered questions and missing heading subjects. Nothing is spent."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4352
+#: includes/modules/mcp/class-rest-map.php:4332
 msgid "Read the top 10 results for a phrase"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4353
+#: includes/modules/mcp/class-rest-map.php:4333
 msgid "Reads the 10 pages that rank for a phrase (phrase, location, language) on the site owner's Zinn® credits — once per phrase, country and language; a kept reading is returned without spending unless again is true. post remembers the country and language for that post. Answers state pending until Zinn® has read them (follow with get-optimiser-model)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4367
+#: includes/modules/mcp/class-rest-map.php:4347
 msgid "List the phrases read for the optimiser"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4368
+#: includes/modules/mcp/class-rest-map.php:4348
 msgid "Lists the phrases whose top 10 were read and kept for the content optimiser, newest first (before, limit for the next page)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4376
+#: includes/modules/mcp/class-rest-map.php:4356
 msgid "Forget a phrase read for the optimiser"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4377
+#: includes/modules/mcp/class-rest-map.php:4357
 msgid "Deletes a kept reading of the top 10 (key, from list-optimiser-searches). The next read of that phrase is paid again."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4391
+#: includes/modules/mcp/class-rest-map.php:4371
 msgid "Check spelling, grammar and tone"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4392
+#: includes/modules/mcp/class-rest-map.php:4372
 msgid "Checks a post (post) or text for spelling and grammar mistakes, and its tone, in a language. Nothing changes."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4406
+#: includes/modules/mcp/class-rest-map.php:4386
 msgid "Add a proofreading service key"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4407
+#: includes/modules/mcp/class-rest-map.php:4387
 msgid "Stores the site owner's own key for the proofreading service (key). The key is never returned."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4421
+#: includes/modules/mcp/class-rest-map.php:4401
 msgid "List redirect conditions (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4422
+#: includes/modules/mcp/class-rest-map.php:4402
 msgid "Lists what a redirect can depend on: login, role, device, country, language, referrer, time."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4430
+#: includes/modules/mcp/class-rest-map.php:4410
 msgid "List redirects"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4431
+#: includes/modules/mcp/class-rest-map.php:4411
 msgid "Lists redirects (search, group, code, origin, problem, regex, enabled; before, per)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4439
+#: includes/modules/mcp/class-rest-map.php:4419
 msgid "Create a redirect"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4440
+#: includes/modules/mcp/class-rest-map.php:4420
 msgid "Creates a redirect: source, target, code (301, 302, 307, 308, 410, 451), regex, group, note."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4454
+#: includes/modules/mcp/class-rest-map.php:4434
 msgid "Change many redirects"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4455
+#: includes/modules/mcp/class-rest-map.php:4435
 msgid "Deletes, enables, disables or groups the redirects with these ids."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4469
+#: includes/modules/mcp/class-rest-map.php:4449
 msgid "Check redirects"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4470
+#: includes/modules/mcp/class-rest-map.php:4450
 msgid "Checks every redirect for chains and loops, and (targets) whether targets answer."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4489
+#: includes/modules/mcp/class-rest-map.php:4469
 msgid "Fix redirect chains"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4490
+#: includes/modules/mcp/class-rest-map.php:4470
 msgid "Points every chained redirect straight at its final target."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4504
+#: includes/modules/mcp/class-rest-map.php:4484
 msgid "Read redirect health"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4505
+#: includes/modules/mcp/class-rest-map.php:4485
 msgid "Counts chains, loops and redirects to missing pages."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4513
+#: includes/modules/mcp/class-rest-map.php:4493
 msgid "Read redirect import sources"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4514
+#: includes/modules/mcp/class-rest-map.php:4494
 msgid "Lists the plugins and files redirects can be imported from."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4522
+#: includes/modules/mcp/class-rest-map.php:4502
 msgid "Import redirects"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4523
+#: includes/modules/mcp/class-rest-map.php:4503
 msgid "Imports redirects from a source plugin or a pasted list (source, text)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4537
+#: includes/modules/mcp/class-rest-map.php:4517
 msgid "Preview a redirect import"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4538
+#: includes/modules/mcp/class-rest-map.php:4518
 msgid "Shows what importing from a source (source; text for a pasted list) would add. Nothing changes."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4552
+#: includes/modules/mcp/class-rest-map.php:4532
 msgid "Send a redirect list"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4553
+#: includes/modules/mcp/class-rest-map.php:4533
 msgid "Keeps a CSV or .htaccess list of redirects (content) for the import."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4567
+#: includes/modules/mcp/class-rest-map.php:4547
 msgid "Rebuild the redirect index"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4568
+#: includes/modules/mcp/class-rest-map.php:4548
 msgid "Rebuilds the fast lookup index of redirects."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4582
+#: includes/modules/mcp/class-rest-map.php:4562
 msgid "Read redirects as server rules (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4583
+#: includes/modules/mcp/class-rest-map.php:4563
 msgid "Returns the redirects as Apache and Nginx rules, for the fastest redirects."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4591
+#: includes/modules/mcp/class-rest-map.php:4571
 msgid "Export redirects as server rules (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4592
+#: includes/modules/mcp/class-rest-map.php:4572
 msgid "Returns the redirects as rules for one server (kind: apache or nginx)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4600
+#: includes/modules/mcp/class-rest-map.php:4580
 #: src/admin/discovery/RobotsTab.js:371
 #: src/admin/p5/RedirectsTab.js:267
 msgid "Test an address"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4601
+#: includes/modules/mcp/class-rest-map.php:4581
 msgid "Says which redirect an address (url) meets and where it ends."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4609
+#: includes/modules/mcp/class-rest-map.php:4589
 msgid "Delete a redirect"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4610
+#: includes/modules/mcp/class-rest-map.php:4590
 msgid "Deletes one redirect."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4624
+#: includes/modules/mcp/class-rest-map.php:4604
 msgid "Change a redirect"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4625
+#: includes/modules/mcp/class-rest-map.php:4605
 msgid "Changes one redirect's source, target, code, group, note or whether it is on."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4639
+#: includes/modules/mcp/class-rest-map.php:4619
 msgid "Read a redirect's conditions (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4640
+#: includes/modules/mcp/class-rest-map.php:4620
 msgid "Returns the conditions one redirect needs before it runs."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4648
+#: includes/modules/mcp/class-rest-map.php:4628
 msgid "Set a redirect's conditions (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4649
+#: includes/modules/mcp/class-rest-map.php:4629
 msgid "Sets when one redirect runs (match: all or any; rules: condition, operator, value). A country rule takes two-letter codes and never redirects verified search engine crawlers."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4656
+#: includes/modules/mcp/class-rest-map.php:4636
 msgid "Whether all or any rule must hold."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4661
+#: includes/modules/mcp/class-rest-map.php:4641
 msgid "The rules: {condition, operator, value}."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4673
+#: includes/modules/mcp/class-rest-map.php:4653
 msgid "Read visits from AI assistants"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4674
+#: includes/modules/mcp/class-rest-map.php:4654
 msgid "Returns visits sent by AI assistants per assistant, landing page and day, from Google Analytics and the site's own count."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4682
+#: includes/modules/mcp/class-rest-map.php:4662
 msgid "Read ad earnings per page"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4683
+#: includes/modules/mcp/class-rest-map.php:4663
 msgid "Returns each page's ad earnings in minor units beside its Google clicks and average position."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4691
+#: includes/modules/mcp/class-rest-map.php:4671
 msgid "Read a page's final SEO values"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4692
+#: includes/modules/mcp/class-rest-map.php:4672
 msgid "Returns the title, description, robots and canonical a page really gets after templates and defaults (object: post or term)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4700
+#: includes/modules/mcp/class-rest-map.php:4680
 msgid "Undo an SEO change (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4701
+#: includes/modules/mcp/class-rest-map.php:4681
 msgid "Puts back the value one history row replaced."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4715
+#: includes/modules/mcp/class-rest-map.php:4695
 msgid "Read a page's SEO change history (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4716
+#: includes/modules/mcp/class-rest-map.php:4696
 msgid "Lists every change to a page's SEO fields: when, who (a person or an AI agent), before and after."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4724
+#: includes/modules/mcp/class-rest-map.php:4704
 msgid "Read robots.txt"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4725
+#: includes/modules/mcp/class-rest-map.php:4705
 msgid "Returns the site's robots.txt, the owner's own rules and the checks on them."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4733
+#: includes/modules/mcp/class-rest-map.php:4713
 msgid "Change robots.txt"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4734
+#: includes/modules/mcp/class-rest-map.php:4714
 msgid "Stores the owner's own robots.txt rules (custom)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4748
+#: includes/modules/mcp/class-rest-map.php:4728
 msgid "Read thin-page rules"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4749
+#: includes/modules/mcp/class-rest-map.php:4729
 msgid "Returns the rules that keep thin pages (empty archives, search, attachments …) out of search, with counts."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4757
+#: includes/modules/mcp/class-rest-map.php:4737
 msgid "Bring in a real robots.txt file"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4758
+#: includes/modules/mcp/class-rest-map.php:4738
 msgid "Imports the rules of a robots.txt file on the server into the editor (import), or moves the file aside (move)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4772
+#: includes/modules/mcp/class-rest-map.php:4752
 msgid "Preview robots.txt"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4773
+#: includes/modules/mcp/class-rest-map.php:4753
 msgid "Shows the whole robots.txt and its checks with draft rules (custom). Nothing changes."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4787
+#: includes/modules/mcp/class-rest-map.php:4767
 msgid "Test robots.txt"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4788
+#: includes/modules/mcp/class-rest-map.php:4768
 msgid "Says whether a crawler (agent) may fetch an address (url), with the saved or draft rules."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4802
+#: includes/modules/mcp/class-rest-map.php:4782
 msgid "Read the SEO permissions of each role (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4803
+#: includes/modules/mcp/class-rest-map.php:4783
 msgid "Lists every role except administrator with the SEO capabilities it holds, and what each capability allows."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4811
+#: includes/modules/mcp/class-rest-map.php:4791
 msgid "Change a role's SEO permissions (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4812
+#: includes/modules/mcp/class-rest-map.php:4792
 msgid "Gives or takes SEO capabilities (caps: capability to true or false) of one role (role). Administrators only; the administrator role is never changed."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4826
+#: includes/modules/mcp/class-rest-map.php:4806
 msgid "List earlier versions"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4827
+#: includes/modules/mcp/class-rest-map.php:4807
 msgid "Lists the earlier Zinn® SEO versions this site can go back to."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4833
+#: includes/modules/mcp/class-rest-map.php:4813
 msgid "True fetches the release list again."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4846
+#: includes/modules/mcp/class-rest-map.php:4826
 msgid "List scheduled SEO changes (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4847
+#: includes/modules/mcp/class-rest-map.php:4827
 msgid "Lists SEO changes waiting for their date."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4855
+#: includes/modules/mcp/class-rest-map.php:4835
 msgid "Read a page's scheduled changes (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4856
+#: includes/modules/mcp/class-rest-map.php:4836
 msgid "Lists one page's scheduled SEO changes."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4864
+#: includes/modules/mcp/class-rest-map.php:4844
 msgid "Schedule an SEO change (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4865
+#: includes/modules/mcp/class-rest-map.php:4845
 msgid "Changes a page's SEO fields (fields) at a date (at), optionally changing them back later (revert_at), with a note."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4872
+#: includes/modules/mcp/class-rest-map.php:4852
 msgid "The SEO fields and their new values."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4877
+#: includes/modules/mcp/class-rest-map.php:4857
 msgid "When, ISO 8601 date and time."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4881
+#: includes/modules/mcp/class-rest-map.php:4861
 msgid "When to change them back, ISO 8601."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4885
+#: includes/modules/mcp/class-rest-map.php:4865
 msgid "Why."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4897
+#: includes/modules/mcp/class-rest-map.php:4877
 msgid "Cancel a scheduled change (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4898
+#: includes/modules/mcp/class-rest-map.php:4878
 msgid "Cancels one scheduled change of a page."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4912
+#: includes/modules/mcp/class-rest-map.php:4892
 msgid "Read the AI structured data fill"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4913
+#: includes/modules/mcp/class-rest-map.php:4893
 msgid "Returns the AI structured data runs (FAQ, how-to steps, product details, article details), how many suggestions wait for review per kind, the content types each kind covers, and how AI is paid (Zinn® credits or the site's own key)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4921
+#: includes/modules/mcp/class-rest-map.php:4901
 msgid "Fill structured data with AI"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4922
+#: includes/modules/mcp/class-rest-map.php:4902
 msgid "For one kind (faq, howto, product, article): mode count gives how many pages a run would cover and the cost on Zinn® credits before anything is spent; mode sample writes suggestions for the first few pages now; mode start runs the whole site in the background. Suggestions are never applied until approved."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4936
+#: includes/modules/mcp/class-rest-map.php:4916
 msgid "Use reviewed AI structured data"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4937
+#: includes/modules/mcp/class-rest-map.php:4917
 msgid "Uses the reviewed suggestions of one kind on the pages given (ids) or every one that passes the check (all), as one batch of the bulk history that bulk-undo reverses in one call."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4951
+#: includes/modules/mcp/class-rest-map.php:4931
 msgid "Check structured data details before saving"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4952
+#: includes/modules/mcp/class-rest-map.php:4932
 msgid "Checks one page's FAQ, how-to steps, product details or article details (record) against schema.org and Google's rich result rules as the page would print them; errors stop a save."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4966
+#: includes/modules/mcp/class-rest-map.php:4946
 msgid "Pause, resume or stop the AI structured data fill"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4967
+#: includes/modules/mcp/class-rest-map.php:4947
 msgid "Pauses, resumes or stops the AI structured data run (job schema-fill) or the job that uses reviewed suggestions (schema-fill-apply)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4981
+#: includes/modules/mcp/class-rest-map.php:4961
 msgid "Review AI structured data suggestions"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4982
+#: includes/modules/mcp/class-rest-map.php:4962
 msgid "Lists the suggestions waiting for one kind, each with its check against schema.org and Google's rich result rules (errors, warnings, Google's current status) and the values it would add."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4990
+#: includes/modules/mcp/class-rest-map.php:4970
 msgid "Throw away AI structured data suggestions"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:4991
+#: includes/modules/mcp/class-rest-map.php:4971
 msgid "Throws away the suggestions of one kind for the pages given (ids) or all of them (all); nothing on the pages changes."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5005
+#: includes/modules/mcp/class-rest-map.php:4985
 msgid "Read a page's structured data"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5006
+#: includes/modules/mcp/class-rest-map.php:4986
 msgid "Returns the JSON-LD graph a page (post) prints."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5014
+#: includes/modules/mcp/class-rest-map.php:4994
 msgid "Read another page's structured data (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5015
+#: includes/modules/mcp/class-rest-map.php:4995
 msgid "Reads the JSON-LD of any public address (url), to copy into a template."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5029
+#: includes/modules/mcp/class-rest-map.php:5009
 msgid "Read a page's added structured data (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5030
+#: includes/modules/mcp/class-rest-map.php:5010
 msgid "Returns the structured data added to one page by hand."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5038
+#: includes/modules/mcp/class-rest-map.php:5018
 msgid "Set a page's structured data (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5039
+#: includes/modules/mcp/class-rest-map.php:5019
 msgid "Replaces the structured data added to one page (types: type and field values)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5046
+#: includes/modules/mcp/class-rest-map.php:5026
 msgid "The structured data items: {type, fields} (the structured data builders' types)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5058
+#: includes/modules/mcp/class-rest-map.php:5038
 msgid "Read custom schema types (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5059
+#: includes/modules/mcp/class-rest-map.php:5039
 msgid "Returns the site's own structured data templates."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5067
+#: includes/modules/mcp/class-rest-map.php:5047
 msgid "Change custom schema types (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5068
+#: includes/modules/mcp/class-rest-map.php:5048
 msgid "Replaces the site's own structured data templates (templates)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5075
+#: includes/modules/mcp/class-rest-map.php:5055
 msgid "Every template: name, schema type and its properties."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5087
+#: includes/modules/mcp/class-rest-map.php:5067
 msgid "List structured data builders (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5088
+#: includes/modules/mcp/class-rest-map.php:5068
 msgid "Lists the structured data types that can be added to a page, with their fields."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5096
+#: includes/modules/mcp/class-rest-map.php:5076
 msgid "Validate structured data"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5097
+#: includes/modules/mcp/class-rest-map.php:5077
 msgid "Validates a page's graph (post) or pasted JSON-LD (json) against schema.org and Google's rich result rules."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5111
+#: includes/modules/mcp/class-rest-map.php:5091
 msgid "List a type's properties"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5112
+#: includes/modules/mcp/class-rest-map.php:5092
 msgid "Lists a schema.org type's properties (type)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5119
+#: includes/modules/mcp/class-rest-map.php:5099
 msgid "A schema.org type, e.g. Product."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5127
+#: includes/modules/mcp/class-rest-map.php:5107
 msgid "Search schema.org types"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5128
+#: includes/modules/mcp/class-rest-map.php:5108
 msgid "Finds schema.org types by name (q)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5135
+#: includes/modules/mcp/class-rest-map.php:5115
 msgid "Part of a type name."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5143
+#: includes/modules/mcp/class-rest-map.php:5123
 msgid "Read revenue from search (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5144
+#: includes/modules/mcp/class-rest-map.php:5124
 msgid "Returns Analytics sessions, conversions and revenue from organic search (days)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5152
+#: includes/modules/mcp/class-rest-map.php:5132
 msgid "Apply a title or description (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5153
+#: includes/modules/mcp/class-rest-map.php:5133
 msgid "Sets a page's (post_id) SEO title or description (field) to a value."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5167
+#: includes/modules/mcp/class-rest-map.php:5147
 #: src/search/BingTab.js:330
 msgid "Disconnect Bing"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5168
+#: includes/modules/mcp/class-rest-map.php:5148
 msgid "Disconnects Bing Webmaster Tools."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5182
+#: includes/modules/mcp/class-rest-map.php:5162
 msgid "Read Bing Webmaster Tools"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5183
+#: includes/modules/mcp/class-rest-map.php:5163
 msgid "Returns Bing clicks, impressions and crawl state (days)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5191
+#: includes/modules/mcp/class-rest-map.php:5171
 msgid "Connect Bing Webmaster Tools"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5192
+#: includes/modules/mcp/class-rest-map.php:5172
 msgid "Connects Bing with the site owner's Bing API key (key). The key is never returned."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5206
+#: includes/modules/mcp/class-rest-map.php:5186
 msgid "Set Bing's crawl rate"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5207
+#: includes/modules/mcp/class-rest-map.php:5187
 msgid "Saves how fast Bing crawls this site, hour by hour from 1 (slowest) to 10 (fastest)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5219
+#: includes/modules/mcp/class-rest-map.php:5199
 msgid "24 values, one per hour (UTC), each 1 to 10."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5223
+#: includes/modules/mcp/class-rest-map.php:5203
 msgid "Crawl boost, where Bing offers it."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5235
+#: includes/modules/mcp/class-rest-map.php:5215
 msgid "Read Bing crawl and link data"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5236
+#: includes/modules/mcp/class-rest-map.php:5216
 msgid "Returns the crawl problems Bing reported, Bing's daily crawl figures, the pages with links and, in Pro, the hourly crawl rate."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5244
+#: includes/modules/mcp/class-rest-map.php:5224
 msgid "Research a search on Bing"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5245
+#: includes/modules/mcp/class-rest-map.php:5225
 msgid "Returns weekly Bing impressions for one search in a country and language."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5253
+#: includes/modules/mcp/class-rest-map.php:5233
 msgid "Read the links to a page in Bing"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5254
+#: includes/modules/mcp/class-rest-map.php:5234
 msgid "Returns the pages Bing knows link to one of this site's pages, with their anchor text."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5262
+#: includes/modules/mcp/class-rest-map.php:5242
 msgid "Submit to Bing"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5263
+#: includes/modules/mcp/class-rest-map.php:5243
 msgid "Submits the sitemaps and recent addresses to Bing."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5277
+#: includes/modules/mcp/class-rest-map.php:5257
 msgid "Post a Business Profile update (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5278
+#: includes/modules/mcp/class-rest-map.php:5258
 msgid "Publishes an update (summary), optionally linking a post (post_id)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5292
+#: includes/modules/mcp/class-rest-map.php:5272
 msgid "Reply to a Google review (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5293
+#: includes/modules/mcp/class-rest-map.php:5273
 msgid "Posts a public reply (text) to one review (id)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5307
+#: includes/modules/mcp/class-rest-map.php:5287
 msgid "Read Google reviews (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5308
+#: includes/modules/mcp/class-rest-map.php:5288
 msgid "Lists the Business Profile's reviews (page: next page token)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5316
+#: includes/modules/mcp/class-rest-map.php:5296
 msgid "Read crawler visits (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5317
+#: includes/modules/mcp/class-rest-map.php:5297
 msgid "Lists search and AI crawler visits (bot, search) and crawl budget waste."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5325
+#: includes/modules/mcp/class-rest-map.php:5305
 msgid "Record crawler visits (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5326
+#: includes/modules/mcp/class-rest-map.php:5306
 msgid "Turns crawler logging on or off (on), with a sample rate (sample)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5340
+#: includes/modules/mcp/class-rest-map.php:5320
 msgid "Stop crawl waste (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5341
+#: includes/modules/mcp/class-rest-map.php:5321
 msgid "Turns one crawl budget fix (what) on or off (on)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5355
+#: includes/modules/mcp/class-rest-map.php:5335
 msgid "List pages losing clicks (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5356
+#: includes/modules/mcp/class-rest-map.php:5336
 msgid "Lists pages whose clicks are falling, to refresh (days)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5364
+#: includes/modules/mcp/class-rest-map.php:5344
 msgid "Disconnect Cloudflare (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5365
+#: includes/modules/mcp/class-rest-map.php:5345
 msgid "Disconnects Cloudflare and turns the edge features off."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5379
+#: includes/modules/mcp/class-rest-map.php:5359
 msgid "Read the Cloudflare connection (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5380
+#: includes/modules/mcp/class-rest-map.php:5360
 msgid "Returns whether Cloudflare is connected and which edge features are on."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5388
+#: includes/modules/mcp/class-rest-map.php:5368
 msgid "Connect Cloudflare (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5389
+#: includes/modules/mcp/class-rest-map.php:5369
 msgid "Connects Cloudflare with the owner's API token (token). The token is never returned."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5403
+#: includes/modules/mcp/class-rest-map.php:5383
 msgid "Run a Cloudflare action (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5404
+#: includes/modules/mcp/class-rest-map.php:5384
 msgid "Runs one edge action (what): purge, deploy the redirects or the crawler rules."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5418
+#: includes/modules/mcp/class-rest-map.php:5398
 #: src/search/Connect.js:395
 msgid "Disconnect Google"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5419
+#: includes/modules/mcp/class-rest-map.php:5399
 msgid "Disconnects Google Search Console and Analytics from this site."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5433
+#: includes/modules/mcp/class-rest-map.php:5413
 msgid "Read the Google connection"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5434
+#: includes/modules/mcp/class-rest-map.php:5414
 msgid "Says whether Google Search Console and Analytics are connected and which properties are used (choices: list the properties to choose from)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5442
+#: includes/modules/mcp/class-rest-map.php:5422
 msgid "Choose the Google properties"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5443
+#: includes/modules/mcp/class-rest-map.php:5423
 msgid "Chooses the Search Console property and Analytics stream this site reports on."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5449
+#: includes/modules/mcp/class-rest-map.php:5429
 msgid "The Search Console property, e.g. sc-domain:example.com."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5453
+#: includes/modules/mcp/class-rest-map.php:5433
 msgid "The Analytics property id."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5457
+#: includes/modules/mcp/class-rest-map.php:5437
 msgid "The Business Profile location id."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5474
+#: includes/modules/mcp/class-rest-map.php:5454
 msgid "Read Google index coverage"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5475
+#: includes/modules/mcp/class-rest-map.php:5455
 msgid "Returns which pages Google has indexed and why others are not (page)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5483
+#: includes/modules/mcp/class-rest-map.php:5463
 msgid "Check if Google indexed an address"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5484
+#: includes/modules/mcp/class-rest-map.php:5464
 msgid "Inspects one address in Search Console (url)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5498
+#: includes/modules/mcp/class-rest-map.php:5478
 msgid "Check the whole site's index"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5499
+#: includes/modules/mcp/class-rest-map.php:5479
 msgid "Starts, pauses, resumes or cancels inspecting every page in Search Console."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5513
+#: includes/modules/mcp/class-rest-map.php:5493
 msgid "Read Google indexing for jobs and live streams"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5514
+#: includes/modules/mcp/class-rest-map.php:5494
 msgid "Returns whether job and live stream pages are sent to Google's Indexing API."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5522
+#: includes/modules/mcp/class-rest-map.php:5502
 msgid "Send job and live stream pages to Google"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5523
+#: includes/modules/mcp/class-rest-map.php:5503
 msgid "Turns the Indexing API on or off (on) for these post types (types)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5537
+#: includes/modules/mcp/class-rest-map.php:5517
 msgid "Read business listings (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5538
+#: includes/modules/mcp/class-rest-map.php:5518
 msgid "Returns the Google Business Profile, Apple and Bing listings and their state."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5546
+#: includes/modules/mcp/class-rest-map.php:5526
 msgid "Read one business listing (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5547
+#: includes/modules/mcp/class-rest-map.php:5527
 msgid "Returns one listing's details (service)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5555
+#: includes/modules/mcp/class-rest-map.php:5535
 msgid "List search opportunities (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5556
+#: includes/modules/mcp/class-rest-map.php:5536
 msgid "Lists the biggest search wins available, with what to do."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5564
+#: includes/modules/mcp/class-rest-map.php:5544
 msgid "Read search performance"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5565
+#: includes/modules/mcp/class-rest-map.php:5545
 msgid "Returns clicks, impressions, average position and their change (days)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5573
+#: includes/modules/mcp/class-rest-map.php:5553
 msgid "Read a search report"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5574
+#: includes/modules/mcp/class-rest-map.php:5554
 msgid "Returns Search Console rows by page, query, country or device (dim, days)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5582
+#: includes/modules/mcp/class-rest-map.php:5562
 msgid "Rewrite a page for a query with AI (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5583
+#: includes/modules/mcp/class-rest-map.php:5563
 msgid "Writes a new title and description for a page (post_id) aimed at a query."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5597
+#: includes/modules/mcp/class-rest-map.php:5577
 msgid "Read submitted sitemaps"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5598
+#: includes/modules/mcp/class-rest-map.php:5578
 msgid "Lists the sitemaps Search Console knows, with errors."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5606
+#: includes/modules/mcp/class-rest-map.php:5586
 msgid "Submit the sitemaps"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5607
+#: includes/modules/mcp/class-rest-map.php:5587
 msgid "Submits the site's sitemaps to Search Console."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5621
+#: includes/modules/mcp/class-rest-map.php:5601
 msgid "Read real page speed"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5622
+#: includes/modules/mcp/class-rest-map.php:5602
 msgid "Returns the site's real-user Core Web Vitals (form: phone or desktop)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5630
+#: includes/modules/mcp/class-rest-map.php:5610
 msgid "Run a lab speed test"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5631
+#: includes/modules/mcp/class-rest-map.php:5611
 msgid "Runs a Lighthouse test of one address (url)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5645
+#: includes/modules/mcp/class-rest-map.php:5625
 msgid "Read a lab speed test"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5646
+#: includes/modules/mcp/class-rest-map.php:5626
 msgid "Returns a lab test's results."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5654
+#: includes/modules/mcp/class-rest-map.php:5634
 msgid "Read one page's speed"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5655
+#: includes/modules/mcp/class-rest-map.php:5635
 msgid "Returns one address's real-user Core Web Vitals (url, form)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5663
+#: includes/modules/mcp/class-rest-map.php:5643
 msgid "List almost-ranking searches (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5664
+#: includes/modules/mcp/class-rest-map.php:5644
 msgid "Lists queries where a page ranks just below the first page (days)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5672
+#: includes/modules/mcp/class-rest-map.php:5652
 msgid "List SEO title tests (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5673
+#: includes/modules/mcp/class-rest-map.php:5653
 msgid "Lists title and description tests with their results."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5681
+#: includes/modules/mcp/class-rest-map.php:5661
 msgid "Start an SEO title test (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5682
+#: includes/modules/mcp/class-rest-map.php:5662
 msgid "Starts a test of new titles or descriptions on pages (name, pages, phases, hours, keep)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5689
+#: includes/modules/mcp/class-rest-map.php:5669
 msgid "The test's name."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5694
+#: includes/modules/mcp/class-rest-map.php:5674
 msgid "The pages: {post_id, title_b, desc_b}."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5698
+#: includes/modules/mcp/class-rest-map.php:5678
 msgid "The phases (A then B) and their order."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5702
+#: includes/modules/mcp/class-rest-map.php:5682
 msgid "How long each phase runs."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5706
+#: includes/modules/mcp/class-rest-map.php:5686
 msgid "What to keep at the end: best, A or B."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5718
+#: includes/modules/mcp/class-rest-map.php:5698
 msgid "Find pages to test (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5719
+#: includes/modules/mcp/class-rest-map.php:5699
 msgid "Finds pages for a test (search)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5727
+#: includes/modules/mcp/class-rest-map.php:5707
 msgid "Move SEO tests on (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5728
+#: includes/modules/mcp/class-rest-map.php:5708
 msgid "Moves running tests to their next phase when it is due, and returns them."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5742
+#: includes/modules/mcp/class-rest-map.php:5722
 msgid "Delete an SEO test (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5743
+#: includes/modules/mcp/class-rest-map.php:5723
 msgid "Deletes a finished test's record."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5757
+#: includes/modules/mcp/class-rest-map.php:5737
 msgid "Stop an SEO test (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5758
+#: includes/modules/mcp/class-rest-map.php:5738
 msgid "Stops a test and keeps version A or B (keep)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5772
+#: includes/modules/mcp/class-rest-map.php:5752
 msgid "See which changes moved rankings (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5773
+#: includes/modules/mcp/class-rest-map.php:5753
 msgid "Returns SEO changes beside search performance over time (days, page)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5781
+#: includes/modules/mcp/class-rest-map.php:5761
 msgid "Mark a page to refresh or write (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5782
+#: includes/modules/mcp/class-rest-map.php:5762
 msgid "Marks a page (page) to refresh or write (kind), done or not, with a note."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5796
+#: includes/modules/mcp/class-rest-map.php:5776
 msgid "Read the topical map (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5797
+#: includes/modules/mcp/class-rest-map.php:5777
 msgid "Returns the site's topics and the gaps between them (days)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5805
+#: includes/modules/mcp/class-rest-map.php:5785
 msgid "Read .htaccess and Nginx rules (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5806
+#: includes/modules/mcp/class-rest-map.php:5786
 msgid "Returns the server rules file, its backups and whether it can be edited here."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5814
+#: includes/modules/mcp/class-rest-map.php:5794
 msgid "Change .htaccess rules (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5815
+#: includes/modules/mcp/class-rest-map.php:5795
 msgid "Saves new server rules (text) after a syntax check and a backup; the site is tested at once and the backup put back if it stops answering. accept_warnings saves despite warnings."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5821
+#: includes/modules/mcp/class-rest-map.php:5801
 msgid "True saves despite warnings (never despite errors)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5833
+#: includes/modules/mcp/class-rest-map.php:5813
 msgid "Read a server rules backup (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5834
+#: includes/modules/mcp/class-rest-map.php:5814
 msgid "Returns one backup's text."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5842
+#: includes/modules/mcp/class-rest-map.php:5822
 msgid "Check server rules (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5843
+#: includes/modules/mcp/class-rest-map.php:5823
 msgid "Checks draft server rules (text) without saving them."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5850
+#: includes/modules/mcp/class-rest-map.php:5830
 msgid "The draft rules."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5862
+#: includes/modules/mcp/class-rest-map.php:5842
 msgid "Put back a server rules backup (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5863
+#: includes/modules/mcp/class-rest-map.php:5843
 msgid "Restores one backup (backup) of the server rules."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5870
+#: includes/modules/mcp/class-rest-map.php:5850
 msgid "The backup's name (as the server rules list shows it)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5882
+#: includes/modules/mcp/class-rest-map.php:5862
 msgid "Read the SEO settings"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5883
+#: includes/modules/mcp/class-rest-map.php:5863
 msgid "Returns every site-wide SEO setting with its schema (type, default and allowed values)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5891
+#: includes/modules/mcp/class-rest-map.php:5871
 msgid "Change the SEO settings"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5892
+#: includes/modules/mcp/class-rest-map.php:5872
 msgid "Changes the settings you send (settings: key to value) and keeps the rest. Every value is checked as on the settings screen; nothing is stored when one is refused. The no-trace switch has its own tool."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5906
+#: includes/modules/mcp/class-rest-map.php:5886
 msgid "Export the SEO settings"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5907
+#: includes/modules/mcp/class-rest-map.php:5887
 msgid "Returns this site's settings as a file another site can import. Nothing secret is included."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5915
+#: includes/modules/mcp/class-rest-map.php:5895
 msgid "Import SEO settings"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5916
+#: includes/modules/mcp/class-rest-map.php:5896
 msgid "Imports a settings export from another site (document). With dry_run true (the default) it only lists what would change; with dry_run false it applies all of it, or nothing when a value is refused."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5924
+#: includes/modules/mcp/class-rest-map.php:5904
 msgid "Read the setup state"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5925
+#: includes/modules/mcp/class-rest-map.php:5905
 msgid "Returns each step of the guided setup (done, skipped or to do) and what it detected on the site: the kind of site, other SEO plugins, multilingual plugins, WooCommerce and whether search engines are discouraged."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5938
+#: includes/modules/mcp/class-rest-map.php:5918
 msgid "Clear the site search log"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5939
+#: includes/modules/mcp/class-rest-map.php:5919
 msgid "Deletes one entry (hash) or every entry (all)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5953
+#: includes/modules/mcp/class-rest-map.php:5933
 msgid "List what visitors search for"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5954
+#: includes/modules/mcp/class-rest-map.php:5934
 msgid "Lists searches made on the site, and those with no results (kind search0)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5962
+#: includes/modules/mcp/class-rest-map.php:5942
 msgid "Draft a page for a search"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5963
+#: includes/modules/mcp/class-rest-map.php:5943
 msgid "Creates a draft whose title and focus keyphrase are a phrase visitors searched for."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5977
+#: includes/modules/mcp/class-rest-map.php:5957
 msgid "Read the sitemaps"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5978
+#: includes/modules/mcp/class-rest-map.php:5958
 msgid "Returns the sitemap addresses, what they include and their state."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5986
+#: includes/modules/mcp/class-rest-map.php:5966
 msgid "List sitemap files"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5987
+#: includes/modules/mcp/class-rest-map.php:5967
 msgid "Lists every sitemap file with its address and entry count."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5995
+#: includes/modules/mcp/class-rest-map.php:5975
 msgid "Rebuild the sitemaps"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:5996
+#: includes/modules/mcp/class-rest-map.php:5976
 msgid "Rebuilds every sitemap in the background."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6010
+#: includes/modules/mcp/class-rest-map.php:5990
 msgid "Read social card images (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6011
+#: includes/modules/mcp/class-rest-map.php:5991
 msgid "Says whether the server can draw social card images and the running job."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6019
+#: includes/modules/mcp/class-rest-map.php:5999
 msgid "Draw social card images (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6020
+#: includes/modules/mcp/class-rest-map.php:6000
 msgid "Draws a social card image for every post in the background."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6034
+#: includes/modules/mcp/class-rest-map.php:6014
 msgid "Preview a social card (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6035
+#: includes/modules/mcp/class-rest-map.php:6015
 msgid "Draws one post's card with draft settings (post, settings)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6049
+#: includes/modules/mcp/class-rest-map.php:6029
 msgid "Read social link refresh"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6050
+#: includes/modules/mcp/class-rest-map.php:6030
 msgid "Returns whether shared links are refreshed on Facebook, the app id, how many pages wait and the last answers; the app secret is never returned."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6063
+#: includes/modules/mcp/class-rest-map.php:6043
 msgid "Refresh shared links now"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6064
+#: includes/modules/mcp/class-rest-map.php:6044
 msgid "Asks Facebook to read these pages of this site again so their shared card shows the latest title, text and image."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6072
+#: includes/modules/mcp/class-rest-map.php:6052
 msgid "Addresses on this site, up to 1,000."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6084
+#: includes/modules/mcp/class-rest-map.php:6064
 msgid "Read the spam page scan"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6085
+#: includes/modules/mcp/class-rest-map.php:6065
 msgid "Returns the last scan for spam pages, links and injected content."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6093
+#: includes/modules/mcp/class-rest-map.php:6073
 msgid "Mark a spam finding as normal"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6094
+#: includes/modules/mcp/class-rest-map.php:6074
 msgid "Marks one finding of the spam scan as normal for this site (key), so it is never shown or e-mailed again; restore shows every one again."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6108
+#: includes/modules/mcp/class-rest-map.php:6088
 msgid "Scan for spam pages"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6109
+#: includes/modules/mcp/class-rest-map.php:6089
 msgid "Scans the site's content for spam pages and injected links."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6123
+#: includes/modules/mcp/class-rest-map.php:6103
 msgid "Read title templates"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6124
+#: includes/modules/mcp/class-rest-map.php:6104
 msgid "Returns the title and description templates per post type, taxonomy and archive."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6132
+#: includes/modules/mcp/class-rest-map.php:6112
 msgid "Preview a title template"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6133
+#: includes/modules/mcp/class-rest-map.php:6113
 msgid "Renders a draft template (key, title, desc, sep) on a real example."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6147
+#: includes/modules/mcp/class-rest-map.php:6127
 msgid "List research tools"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6148
+#: includes/modules/mcp/class-rest-map.php:6128
 msgid "Lists every research tool (SERP, reviews, shopping, Amazon, YouTube, traffic, technology …) with its price in credits."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6156
+#: includes/modules/mcp/class-rest-map.php:6136
 msgid "Answer questions with AI (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6157
+#: includes/modules/mcp/class-rest-map.php:6137
 msgid "Writes answers to questions (questions) people ask about a phrase (phrase)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6164
+#: includes/modules/mcp/class-rest-map.php:6144
 msgid "The questions."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6168
+#: includes/modules/mcp/class-rest-map.php:6148
 msgid "The phrase they are about."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6180
+#: includes/modules/mcp/class-rest-map.php:6160
 msgid "Draft replies to reviews with AI (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6181
+#: includes/modules/mcp/class-rest-map.php:6161
 msgid "Drafts replies to reviews (reviews) in the business's voice (business)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6188
+#: includes/modules/mcp/class-rest-map.php:6168
 msgid "The reviews: {n, text, rating}."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6192
+#: includes/modules/mcp/class-rest-map.php:6172
 msgid "The business's name."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6204
+#: includes/modules/mcp/class-rest-map.php:6184
 msgid "Write a page from a brief (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6205
+#: includes/modules/mcp/class-rest-map.php:6185
 msgid "Creates a draft page from a content brief (brief)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6212
+#: includes/modules/mcp/class-rest-map.php:6192
 msgid "The content brief (from a toolbox brief run)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6224
+#: includes/modules/mcp/class-rest-map.php:6204
 msgid "Turn questions into an FAQ"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6225
+#: includes/modules/mcp/class-rest-map.php:6205
 msgid "Creates an FAQ block draft (items: question and answer; post_id or a new title)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6239
+#: includes/modules/mcp/class-rest-map.php:6219
 msgid "Find a business on the map"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6240
+#: includes/modules/mcp/class-rest-map.php:6220
 msgid "Finds businesses for the local tools (query, location, language, lat, lng)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6247
+#: includes/modules/mcp/class-rest-map.php:6227
 msgid "The business name or kind."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6251
+#: includes/modules/mcp/class-rest-map.php:6231
 msgid "A town or address."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6255
-#: includes/modules/mcp/class-rest-map.php:6536
+#: includes/modules/mcp/class-rest-map.php:6235
+#: includes/modules/mcp/class-rest-map.php:6516
 msgid "Language code, e.g. en."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6259
+#: includes/modules/mcp/class-rest-map.php:6239
 msgid "Latitude."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6263
+#: includes/modules/mcp/class-rest-map.php:6243
 msgid "Longitude."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6275
+#: includes/modules/mcp/class-rest-map.php:6255
 msgid "Read a research run"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6276
+#: includes/modules/mcp/class-rest-map.php:6256
 msgid "Returns one run's results."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6284
+#: includes/modules/mcp/class-rest-map.php:6264
 msgid "List research runs"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6285
+#: includes/modules/mcp/class-rest-map.php:6265
 msgid "Lists earlier runs (tool, watch)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6291
+#: includes/modules/mcp/class-rest-map.php:6271
 msgid "Only this tool's runs."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6295
+#: includes/modules/mcp/class-rest-map.php:6275
 msgid "Only this repeating run's runs."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6303
+#: includes/modules/mcp/class-rest-map.php:6283
 msgid "List repeating research"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6304
+#: includes/modules/mcp/class-rest-map.php:6284
 msgid "Lists tools set to run again every 1, 7 or 30 days."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6312
+#: includes/modules/mcp/class-rest-map.php:6292
 msgid "Repeat a research tool"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6313
+#: includes/modules/mcp/class-rest-map.php:6293
 msgid "Runs a tool (tool, params) again every 1, 7 or 30 days (every), on credits."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6327
+#: includes/modules/mcp/class-rest-map.php:6307
 msgid "Stop repeating research"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6328
+#: includes/modules/mcp/class-rest-map.php:6308
 msgid "Stops a repeating run."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6342
+#: includes/modules/mcp/class-rest-map.php:6322
 msgid "Change repeating research"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6343
+#: includes/modules/mcp/class-rest-map.php:6323
 msgid "Changes a repeating run (active, cadence_days, params)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6349
+#: includes/modules/mcp/class-rest-map.php:6329
 msgid "False pauses the repeat."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6358
+#: includes/modules/mcp/class-rest-map.php:6338
 msgid "The tool's values."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6370
+#: includes/modules/mcp/class-rest-map.php:6350
 msgid "Price a research tool run"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6371
+#: includes/modules/mcp/class-rest-map.php:6351
 msgid "Says what running a tool (tool) with these values (params) would cost. Nothing is spent."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6385
+#: includes/modules/mcp/class-rest-map.php:6365
 msgid "Run a research tool"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6386
+#: includes/modules/mcp/class-rest-map.php:6366
 msgid "Runs a tool (tool) with its values (params) on the site owner's Zinn® credits and returns the run."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6400
+#: includes/modules/mcp/class-rest-map.php:6380
 msgid "List the pay-per-use checks"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6401
+#: includes/modules/mcp/class-rest-map.php:6381
 msgid "Lists every check (rank, index, AI visibility, backlinks, audit, keywords, content gap, local, mentions) with its price, schedule and last result."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6409
+#: includes/modules/mcp/class-rest-map.php:6389
 msgid "List check alerts (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6410
+#: includes/modules/mcp/class-rest-map.php:6390
 msgid "Lists alerts from watched checks (ranking drops, lost links, mentions)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6418
+#: includes/modules/mcp/class-rest-map.php:6398
 msgid "Mark alerts read (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6419
+#: includes/modules/mcp/class-rest-map.php:6399
 msgid "Marks alerts read (ids)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6426
+#: includes/modules/mcp/class-rest-map.php:6406
 msgid "The alert ids."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6438
+#: includes/modules/mcp/class-rest-map.php:6418
 msgid "Read backlinks (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6439
+#: includes/modules/mcp/class-rest-map.php:6419
 msgid "Returns the site's backlinks, new and lost, and their quality."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6447
+#: includes/modules/mcp/class-rest-map.php:6427
 msgid "Draft a page for a keyword (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6448
+#: includes/modules/mcp/class-rest-map.php:6428
 msgid "Creates a draft from a keyword row (row), against a competitor (rival), as a post type (type)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6455
+#: includes/modules/mcp/class-rest-map.php:6435
 msgid "A keyword row as keyword research returns it."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6459
+#: includes/modules/mcp/class-rest-map.php:6439
 msgid "A competitor address to beat."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6463
+#: includes/modules/mcp/class-rest-map.php:6443
 msgid "The post type of the draft; post when omitted."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6475
+#: includes/modules/mcp/class-rest-map.php:6455
 msgid "Read the disavow list (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6476
+#: includes/modules/mcp/class-rest-map.php:6456
 msgid "Returns the domains and addresses to disavow."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6484
+#: includes/modules/mcp/class-rest-map.php:6464
 msgid "Change the disavow list (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6485
+#: includes/modules/mcp/class-rest-map.php:6465
 msgid "Replaces the domains and addresses to disavow (domains, urls)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6491
+#: includes/modules/mcp/class-rest-map.php:6471
 msgid "Domains to disavow."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6495
+#: includes/modules/mcp/class-rest-map.php:6475
 msgid "Single addresses to disavow."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6507
+#: includes/modules/mcp/class-rest-map.php:6487
 msgid "Make the disavow file (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6508
+#: includes/modules/mcp/class-rest-map.php:6488
 msgid "Returns the disavow file text for Google."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6516
+#: includes/modules/mcp/class-rest-map.php:6496
 msgid "Read a page's target market (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6517
+#: includes/modules/mcp/class-rest-map.php:6497
 msgid "Returns a page's keyword rows, brief and market."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6525
+#: includes/modules/mcp/class-rest-map.php:6505
 msgid "Set a page's target market (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6526
+#: includes/modules/mcp/class-rest-map.php:6506
 msgid "Sets a page's country, language and phrase for keyword research."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6532
+#: includes/modules/mcp/class-rest-map.php:6512
 msgid "Country code, e.g. gb."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6540
+#: includes/modules/mcp/class-rest-map.php:6520
 msgid "The phrase the page targets."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6552
+#: includes/modules/mcp/class-rest-map.php:6532
 msgid "Read index checks"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6553
+#: includes/modules/mcp/class-rest-map.php:6533
 msgid "Returns which pages Google has indexed according to the last checks."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6561
+#: includes/modules/mcp/class-rest-map.php:6541
 msgid "Check pages are indexed"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6562
+#: includes/modules/mcp/class-rest-map.php:6542
 msgid "Checks whether addresses (urls) are in Google's index, on credits."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6576
+#: includes/modules/mcp/class-rest-map.php:6556
 msgid "Read an index check run"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6577
+#: includes/modules/mcp/class-rest-map.php:6557
 msgid "Returns one index run's progress and results."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6585
+#: includes/modules/mcp/class-rest-map.php:6565
 msgid "Check every page is indexed"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6586
+#: includes/modules/mcp/class-rest-map.php:6566
 msgid "Starts, pauses, resumes or cancels an index check of every page, on credits."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6600
+#: includes/modules/mcp/class-rest-map.php:6580
 msgid "Stop local rank tracking (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6601
+#: includes/modules/mcp/class-rest-map.php:6581
 msgid "Stops tracking local rankings."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6615
+#: includes/modules/mcp/class-rest-map.php:6595
 msgid "Read local rank tracking (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6616
+#: includes/modules/mcp/class-rest-map.php:6596
 msgid "Returns the business and towns tracked for local rankings."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6624
+#: includes/modules/mcp/class-rest-map.php:6604
 msgid "Set up local rank tracking (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6625
+#: includes/modules/mcp/class-rest-map.php:6605
 msgid "Sets the business, keywords and towns for local rankings."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6632
+#: includes/modules/mcp/class-rest-map.php:6612
 msgid "The business: {name, cid, address, category, domain}."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6637
+#: includes/modules/mcp/class-rest-map.php:6617
 msgid "The searches to track."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6642
+#: includes/modules/mcp/class-rest-map.php:6622
 msgid "The towns: {geo_id, name, country, device}."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6654
+#: includes/modules/mcp/class-rest-map.php:6634
 msgid "Find the business for local tracking (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6655
+#: includes/modules/mcp/class-rest-map.php:6635
 msgid "Finds the business on the map to track."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6662
+#: includes/modules/mcp/class-rest-map.php:6642
 msgid "The business name."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6666
+#: includes/modules/mcp/class-rest-map.php:6646
 msgid "A town id, as the town search returns it."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6678
+#: includes/modules/mcp/class-rest-map.php:6658
 msgid "Search towns (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6679
+#: includes/modules/mcp/class-rest-map.php:6659
 msgid "Finds towns and areas in a country (country, q)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6687
+#: includes/modules/mcp/class-rest-map.php:6667
 msgid "List brand mentions (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6688
+#: includes/modules/mcp/class-rest-map.php:6668
 msgid "Lists mentions of the brand and copies of the content (phrase, tone; limit, offset)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6696
+#: includes/modules/mcp/class-rest-map.php:6676
 msgid "Set the phrases to watch (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6697
+#: includes/modules/mcp/class-rest-map.php:6677
 msgid "Sets the brand phrases watched for mentions (phrases)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6704
+#: includes/modules/mcp/class-rest-map.php:6684
 msgid "The brand phrases to watch."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6716
+#: includes/modules/mcp/class-rest-map.php:6696
 msgid "Watch a page for copies (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6717
+#: includes/modules/mcp/class-rest-map.php:6697
 msgid "Watches one page (post) for copies of its content on other sites, on the site owner's Zinn® credits."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6724
+#: includes/modules/mcp/class-rest-map.php:6704
 msgid "The page whose content is watched for copies."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6736
+#: includes/modules/mcp/class-rest-map.php:6716
 msgid "List pages for index checks"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6737
+#: includes/modules/mcp/class-rest-map.php:6717
 msgid "Lists pages with their last index check (search, state; before)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6745
+#: includes/modules/mcp/class-rest-map.php:6725
 msgid "Find keywords worth writing for (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6746
+#: includes/modules/mcp/class-rest-map.php:6726
 msgid "Finds keywords for a seed (seed, country, language), on credits."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6752
+#: includes/modules/mcp/class-rest-map.php:6732
 msgid "keywords (ideas for a seed) or gap (what a competitor ranks for)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6756
+#: includes/modules/mcp/class-rest-map.php:6736
 msgid "The seed phrase."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6760
+#: includes/modules/mcp/class-rest-map.php:6740
 msgid "A competitor domain (gap)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6764
+#: includes/modules/mcp/class-rest-map.php:6744
 msgid "A page to find keywords for."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6768
+#: includes/modules/mcp/class-rest-map.php:6748
 msgid "Country code."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6772
+#: includes/modules/mcp/class-rest-map.php:6752
 msgid "Language code."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6784
+#: includes/modules/mcp/class-rest-map.php:6764
 msgid "Track keywords (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6785
+#: includes/modules/mcp/class-rest-map.php:6765
 msgid "Adds keyword rows (rows) to rank tracking."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6792
+#: includes/modules/mcp/class-rest-map.php:6772
 msgid "Keyword rows as keyword research returns them."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6804
+#: includes/modules/mcp/class-rest-map.php:6784
 msgid "Read a check run"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6805
+#: includes/modules/mcp/class-rest-map.php:6785
 msgid "Returns one run's state and results."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6813
+#: includes/modules/mcp/class-rest-map.php:6793
 msgid "Change the site's check profile"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6814
+#: includes/modules/mcp/class-rest-map.php:6794
 msgid "Changes the brand, category, market and how often scheduled checks run (cadence_days)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6820
+#: includes/modules/mcp/class-rest-map.php:6800
 msgid "The brand name checks look for."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6824
+#: includes/modules/mcp/class-rest-map.php:6804
 msgid "What the business does."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6828
+#: includes/modules/mcp/class-rest-map.php:6808
 msgid "The country and language checked, e.g. gb-en."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6832
+#: includes/modules/mcp/class-rest-map.php:6812
 msgid "How often scheduled checks run, in days."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6844
+#: includes/modules/mcp/class-rest-map.php:6824
 msgid "Set what a check tracks"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6845
+#: includes/modules/mcp/class-rest-map.php:6825
 msgid "Sets the keywords, pages or competitors a check tracks (items)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6859
+#: includes/modules/mcp/class-rest-map.php:6839
 msgid "Read a check's results"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6860
+#: includes/modules/mcp/class-rest-map.php:6840
 msgid "Returns the latest results of one check (tool)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6868
+#: includes/modules/mcp/class-rest-map.php:6848
 msgid "Run a check now"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6869
+#: includes/modules/mcp/class-rest-map.php:6849
 msgid "Runs one check (tool: rank, index, ai, links, audit, keywords, gap …) on the site owner's Zinn® credits (seed, page_url where the check takes one). Each check's price is in the list of checks."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6883
+#: includes/modules/mcp/class-rest-map.php:6863
 msgid "Schedule a check"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6884
+#: includes/modules/mcp/class-rest-map.php:6864
 msgid "Turns a check's repeat schedule on or off (on)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6898
+#: includes/modules/mcp/class-rest-map.php:6878
 msgid "Let search engines index the site, or not"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6899
+#: includes/modules/mcp/class-rest-map.php:6879
 msgid "Changes WordPress's own Reading setting (public: true lets search engines index the site). Administrators only."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6913
+#: includes/modules/mcp/class-rest-map.php:6893
 msgid "Save a written draft as a post"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6914
+#: includes/modules/mcp/class-rest-map.php:6894
 msgid "Saves a reviewed draft as a draft post: draft holds title, excerpt, intro paragraphs, sections (heading and paragraphs), seo_title and seo_desc; options hold post_type, phrase and kwlist. Nothing is published."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6928
+#: includes/modules/mcp/class-rest-map.php:6908
 msgid "List the content plan (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6929
+#: includes/modules/mcp/class-rest-map.php:6909
 msgid "Lists the ideas in the content plan with their state (status; after: keyset)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6937
+#: includes/modules/mcp/class-rest-map.php:6917
 msgid "Add ideas to the content plan (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6938
+#: includes/modules/mcp/class-rest-map.php:6918
 msgid "Adds up to 100 ideas to the content plan. Each idea has a working title, and may have a phrase, an angle, a kind, a due date (YYYY-MM-DD), a keyword list, a length in words and a voice."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6952
+#: includes/modules/mcp/class-rest-map.php:6932
 msgid "Read the drafting job (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6953
+#: includes/modules/mcp/class-rest-map.php:6933
 msgid "Returns the progress of the background job writing drafts from the plan."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6961
+#: includes/modules/mcp/class-rest-map.php:6941
 msgid "Write drafts from planned ideas (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6962
+#: includes/modules/mcp/class-rest-map.php:6942
 msgid "Writes a draft post for each chosen idea (ids, up to 500) in the background, on the site owner's AI. Nothing is published."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6976
+#: includes/modules/mcp/class-rest-map.php:6956
 msgid "Delete an idea from the content plan (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6977
+#: includes/modules/mcp/class-rest-map.php:6957
 msgid "Deletes one idea from the plan; a draft already written from it stays."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6991
+#: includes/modules/mcp/class-rest-map.php:6971
 msgid "Change an idea in the content plan (Pro)"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6992
+#: includes/modules/mcp/class-rest-map.php:6972
 msgid "Changes one idea's working title, phrase, angle, kind, due date, keyword list, length or voice."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:6998
+#: includes/modules/mcp/class-rest-map.php:6978
 msgid "The working title."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:7002
+#: includes/modules/mcp/class-rest-map.php:6982
 msgid "The search phrase it targets."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:7006
+#: includes/modules/mcp/class-rest-map.php:6986
 msgid "The angle: what makes this piece different."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:7010
+#: includes/modules/mcp/class-rest-map.php:6990
 msgid "The kind of piece, e.g. guide, list or review."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:7018
+#: includes/modules/mcp/class-rest-map.php:6998
 msgid "The keyword list it belongs to (0: none)."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:7023
+#: includes/modules/mcp/class-rest-map.php:7003
 msgid "Length in words."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:7028
+#: includes/modules/mcp/class-rest-map.php:7008
 msgid "The voice to write in."
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:7040
+#: includes/modules/mcp/class-rest-map.php:7020
 msgid "Read what the writer knows about the site"
 msgstr ""
 
-#: includes/modules/mcp/class-rest-map.php:7041
+#: includes/modules/mcp/class-rest-map.php:7021
 msgid "Returns what the AI writer is told about the site when it suggests ideas: its name, its main categories and its recent post titles."
 msgstr ""
 
@@ -30064,6 +30046,10 @@ msgid "%d menu item"
 msgid_plural "%d menu items"
 msgstr[0] ""
 msgstr[1] ""
+
+#: src/admin/x1a/LinkUpdatesTab.js:179
+msgid "Some links were left as they are, because the person who asked for this change is not allowed to edit those posts or menus."
+msgstr ""
 
 #: src/admin/x1a/RobotsDefaultsTab.js:19
 msgid "Password-protected posts"

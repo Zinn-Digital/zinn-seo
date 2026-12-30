@@ -217,6 +217,30 @@ final class Capabilities {
 	}
 
 	/**
+	 * Is this request made from the site's own admin screens, by somebody signed in there?
+	 *
+	 * True needs both the browser's sign-in cookie for the current user and the REST nonce those
+	 * screens send. An application password, or any other way of signing in to the REST API,
+	 * brings neither. Routes that switch or replace plugins ask this on top of the capability.
+	 *
+	 * @return bool
+	 */
+	public static function in_admin_screens(): bool {
+		$user = get_current_user_id();
+		if ( $user < 1 || (int) wp_validate_auth_cookie( '', 'logged_in' ) !== $user ) {
+			return false;
+		}
+		$nonce = '';
+		if ( isset( $_REQUEST['_wpnonce'] ) ) {
+			$nonce = sanitize_text_field( wp_unslash( $_REQUEST['_wpnonce'] ) );
+		} elseif ( isset( $_SERVER['HTTP_X_WP_NONCE'] ) ) {
+			$nonce = sanitize_text_field( wp_unslash( $_SERVER['HTTP_X_WP_NONCE'] ) );
+		}
+
+		return false !== wp_verify_nonce( $nonce, 'wp_rest' );
+	}
+
+	/**
 	 * May the current user edit the SEO fields of this post?
 	 *
 	 * @param int $post_id Post ID.
