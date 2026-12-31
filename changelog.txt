@@ -4,6 +4,9 @@ Every release of Zinn® SEO, newest first. readme.txt lists the latest 10.
 
 == Changelog ==
 
+= 1.0.14 =
+* Dependency security update (Renovate).
+
 = 1.0.13 =
 * Tighter permission checks.
 
