@@ -13,6 +13,7 @@ function proNames() {
 		autopilot: __( 'Fix it on autopilot', 'zinn-seo' ),
 		linkplan: __( 'Link plan', 'zinn-seo' ),
 		guard: __( 'Safe updates', 'zinn-seo' ),
+		care: __( 'Site care', 'zinn-seo' ),
 		referrals: __( 'AI visitors and earnings', 'zinn-seo' ),
 		pages: __( 'Pages from a sheet', 'zinn-seo' ),
 		reports: __( 'Client reports', 'zinn-seo' ),
