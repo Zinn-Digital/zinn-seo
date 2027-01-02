@@ -7,7 +7,7 @@ Tags: seo, search engine optimization, ai visibility, performance, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.15
+Stable tag: 1.0.16
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -854,6 +854,9 @@ They are answered before your theme loads, from small index files, so a redirect
 
 == Changelog ==
 
+= 1.0.16 =
+* Dependency security update (Renovate).
+
 = 1.0.15 =
 * Fix: the Site care menu entry shows its name again.
 
@@ -895,8 +898,5 @@ They are answered before your theme loads, from small index files, so a redirect
 
 = 1.0.5 =
 * The SEO agent in the editor replies in your own admin language, while the title, description and focus phrase it proposes stay in the page's language.
-
-= 1.0.4 =
-* The plan comparison lists redirecting visitors by country as its own feature.
 
 The full history of every release is in changelog.txt, in the plugin's folder.
